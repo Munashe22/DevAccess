@@ -1,0 +1,408 @@
+{
+  "label": "evidence-translated",
+  "timestamp_utc": "20261118T045541Z",
+  "summary": {
+    "n": 3,
+    "successes": 2,
+    "score": 0.6666666666666666,
+    "confidence": 0.95,
+    "ci_low": 0.2076549551264879,
+    "ci_high": 0.9385096847238394,
+    "latency_p50_s": 37.893,
+    "latency_p95_s": 79.533,
+    "detail": {
+      "indicator_ok": null,
+      "value_ok": null,
+      "gap_ok": null,
+      "source_ok": {
+        "n": 3,
+        "rate": 0.6666666666666666,
+        "ci_low": 0.2076549551264879,
+        "ci_high": 0.9385096847238394
+      },
+      "rating_ok": {
+        "n": 1,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.7934567085261071
+      },
+      "mean_source_precision": 0.6666666666666666,
+      "mean_lesson_coverage": 0.3333333333333333,
+      "mean_steps": 4.333333333333333,
+      "mean_cost_usd": 0.004685333333333333,
+      "total_cost_usd": 0.014055999999999999,
+      "stop_reasons": {
+        "reported": 3
+      },
+      "errors": 0
+    }
+  },
+  "records": [
+    {
+      "id": "q-011",
+      "input": "Je, mradi wa \"Agricultural Sector Development Project\" nchini Tanzania ulifikia matokeo yake?",
+      "expected": [
+        {
+          "id": "27420049",
+          "title": "Tanzania - Agricultural Sector Development Project",
+          "doc_type": "Implementation Completion and Results Report",
+          "date": "2017-03-27",
+          "rating": "moderately unsatisfactory",
+          "rating_sentence": "Ratings of Agricultural Sector Development Project for Tanzania were as follows: outcomes were moderately unsatisfactory, risk to development outcome was high, Bank performance was moderately unsatisfactory, and Borrower performance was mod",
+          "rating_verified": false,
+          "lessons": [
+            "Some of the  lessons learned included: (i) It is important to design the M&E system prior to project appraisal; (ii) For projects mainstreamed into Government Systems, the Government\u2019s patterns for budget discussions and release of funds sh"
+          ]
+        }
+      ],
+      "output": {
+        "answer_sw": "Mradi wa \"Agricultural Sector Development Project\" (P085752) nchini Tanzania ulikadiriwa kuwa na matokeo \"Unsatisfactory\" (haukuridhisha) kulingana na tathmini ya Independent Evaluation Group (IEG) ya mwaka 2017. Tathmini hiyo ilibainisha kuwa mradi ulikuwa na mapungufu katika usanifu wake, mfumo duni wa ufuatiliaji na tathmini (M&E), na changamoto katika uratibu wa wafadhili, jambo lililofanya iwe vigumu kupima athari zake katika tija, faida, na mapato ya wakulima.",
+        "evidence_missing": false,
+        "missing_reason": "none",
+        "passages": [
+          {
+            "passage_id": "27617650:32",
+            "doc_id": "27617650",
+            "title": "Tanzania - Agricultural Sector Development Project",
+            "doc_type": "Implementation Completion Report Review",
+            "date": "2017-06-15",
+            "section": "Outcome",
+            "text": "h a poor M&E system makes assessing the impact of project activities on\r\nproductivity, profitability and farm incomes not possible. Therefore, outcome of this objective is rated modest.\r\nThe project activities impacted the following areas:\n\n\u2022 Access to knowledge and technology. According to the ICR (p. 10, para 31) adopters of improved\r\n  technologies enjoyed income gains of about US$396 over non-adopters due to multiple factors, including\n\nPage 9 of 22\r\n\f  Independent Evaluation Group (IEG)                             Implementation Completion Report (ICR) Review\r\n  TZ-Agr Sec Dev (FY06) (P085752)",
+            "score": 0.5822
+          },
+          {
+            "passage_id": "27617650:49",
+            "doc_id": "27617650",
+            "title": "Tanzania - Agricultural Sector Development Project",
+            "doc_type": "Implementation Completion Report Review",
+            "date": "2017-06-15",
+            "section": "6. Outcome",
+            "text": "Page 13 of 22\r\n\f        Independent Evaluation Group (IEG)                                Implementation Completion Report (ICR) Review\r\n        TZ-Agr Sec Dev (FY06) (P085752)\n\na.     Outcome Rating\r\n       Unsatisfactory",
+            "score": 0.5809
+          }
+        ],
+        "sources": [
+          {
+            "doc_id": "27617650",
+            "title": "Tanzania - Agricultural Sector Development Project",
+            "doc_type": "Implementation Completion Report Review",
+            "date": "2017-06-15",
+            "rating": "unsatisfactory"
+          }
+        ],
+        "unknown_passage_ids": [],
+        "unknown_source_ids": [],
+        "route": "translated",
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001974,
+        "prompt_tokens": 6066,
+        "completion_tokens": 305,
+        "latency_s": 75.037,
+        "tool_trace": [
+          {
+            "name": "search_documents",
+            "arguments": {
+              "query": "Agricultural Sector Development Project",
+              "country": "Tanzania"
+            },
+            "error": null
+          },
+          {
+            "name": "read_passages",
+            "arguments": {
+              "focus": "outcome rating of the Agricultural Sector Development Project P085752",
+              "doc_ids": "27617650"
+            },
+            "error": null
+          }
+        ],
+        "expected_sources": [
+          "27420049"
+        ],
+        "score": {
+          "correct": false,
+          "source_ok": false,
+          "rating_ok": false,
+          "source_precision": 0.0,
+          "lesson_coverage": 0.0,
+          "lessons_found": 0,
+          "lessons_total": 1
+        }
+      },
+      "correct": false,
+      "latency_s": 79.533,
+      "error": null
+    },
+    {
+      "id": "q-014",
+      "input": "Awamu ya Pili ya mradi wa \"Arid Lands Resource Management Project\" nchini Kenya ilijifunza nini?",
+      "expected": [
+        {
+          "id": "16432412",
+          "title": "Kenya - Second Phase of the Arid Lands Resource Management Project (ALRMP II)",
+          "doc_type": "Implementation Completion and Results Report",
+          "date": "2012-06-30",
+          "rating": "moderately satisfactory",
+          "rating_sentence": "Ratings for the Second Phase of the Arid Lands Resource Management Project (ALRMP II) for Kenya were as follows: outcomes were moderately satisfactory, the risk to development outcome was moderate, the Bank performance was moderately unsati",
+          "rating_verified": false,
+          "lessons": [
+            "Some lessons learned included: putting in place flexible institutional arrangements that development partners can use to channel support quickly, before climate emergencies occur, can help to improve coordination and efficiency.",
+            "Implementation arrangements need to allow climate-stressed communities 'time out' to cope with emergencies."
+          ]
+        }
+      ],
+      "output": {
+        "answer_sw": "Mradi wa Awamu ya Pili wa \"Arid Lands Resource Management Project\" (ALRMP II) nchini Kenya ulijifunza masomo kadhaa muhimu kuhusu usimamizi wa ukame na maendeleo ya jamii. Masomo hayo ni pamoja na: umuhimu wa kuwa na mipango ya kitaasisi inayonyumbulika ili washirika wa maendeleo waweze kutoa msaada haraka kabla ya dharura za hali ya hewa; haja ya kuwapa jamii zilizoathiriwa na hali ya hewa muda wa kutosha wa kukabiliana na dharura; na umuhimu wa mifumo ya onyo la mapema (EWS) inayozingatia jamii, inayoshirikisha wadau wengi, na inayotumia data zinazofaa kwa wafugaji. Mradi pia ulijifunza kuwa ni muhimu kuwa na mikakati ya kutambua vyanzo vya migogoro na kuijengea uwezo Kamati za Amani za Wilaya (DPCs) ili kuzuia na kutatua migogoro badala ya kuitikia tu baada ya kutokea. Mradi huu ulikadiriwa kuwa na matokeo ya kuridhisha kiasi (moderately satisfactory).",
+        "evidence_missing": false,
+        "missing_reason": "none",
+        "passages": [
+          {
+            "passage_id": "16432412:55",
+            "doc_id": "16432412",
+            "title": "Kenya - Second Phase of the Arid Lands Resource Management Project (ALRMP II)",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2012-06-30",
+            "section": "1.       The Arid Lands Resource Management Project Phase Two (ALRMP II) was the",
+            "text": "latest stage in a nearly two-decades long partnership between International Development\r\nAssociation (IDA) and the Government of Kenya (GoK) to strengthen drought\r\nmanagement and reduce vulnerability of pastoralists and small farmers in Kenya\u2019s very\r\npoor and fragile arid and semi-arid lands (ASALs). The partnership evolved from: (i)\r\nemergency support after a severe drought in the early 1990s (Emergency Drought\r\nRecovery Project, EDRP1); to (ii) the development under the first phase of ALRMP2 of a\r\ncommunity-based drought early warning system (EWS) for the arid districts; contingency\r\nplanning at the district level; institutional and financial arrangements to reduce response\r\ntimes and improve drought management; small investments to reduce livelihoods\r\nvulnerability; and finally (iii) to ALRMP II, which aimed to continue working in the arid\r\ndistricts while extending parts of the program to the semi-arid districts, enhance and\r\nsubstantially scale up the EWS and other institutional, financial and inter-agency\r\ncoordination arrangements, expand investments to improve livelihoods, and intensify\r\nadvocacy for a much stronger policy focus on the ASALs.",
+            "score": 0.6872
+          },
+          {
+            "passage_id": "16432412:152",
+            "doc_id": "16432412",
+            "title": "Kenya - Second Phase of the Arid Lands Resource Management Project (ALRMP II)",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2012-06-30",
+            "section": "3.5    Overarching Themes, Other Outcomes and Impacts",
+            "text": "88.      Drawing on lessons from the ALRMP II mid-term review, the project increased\nthe emphasis mechanisms that would be proactive in identifying sources of conflict and\nconflict resolution strategies, rather than simply reacting to conflicts that had already\nbroken out. The results framework in the PAD had as an output indicator that \u201cconflict\nmanagement mechanisms for NRM established at potential flashpoints\ufffd?. The revised\nresults framework adopted in connection with the AF in 2006 strengthened the indicator:\n\u201cKey potential conflict flashpoints identified in each district and conflict management\ninitiatives strengthened.\ufffd? Following the post-election violence in 2008, the PCU hired a\nconflict officer who focused on capacity building and on establishing and empowering\nDistrict Peace Committees (DPCs). The DPCs sought to link traditional and formal\nmechanisms for conflict prevention, resolution and management by bringing together\nstakeholders who work on peace and security issues in their districts. Unlike traditional\nconflict management that typically targets higher-level authorities, ALRMP II focused\nassistance on local level conflict management, including using the CDC to prov",
+            "score": 0.6152
+          },
+          {
+            "passage_id": "16432412:210",
+            "doc_id": "16432412",
+            "title": "Kenya - Second Phase of the Arid Lands Resource Management Project (ALRMP II)",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2012-06-30",
+            "section": "122. Lessons from Kenya\u2019s Drought Early Warning System may be useful for",
+            "text": "other countries. The effectiveness of the ALRMP II Early Warning System provides\nlessons for countries/regions, particularly in the Africa region, in designing or improving\ntheir own EWS. These include: (a) its incorporation of data and indicators relevant to\npastoralist communities; (b) its community-based nature with communities providing\nreal-time information that can be acted on; (c) its multi-sectoral nature - looking at a\nbroad set of inter-related food security indicators; and (d) the institutional set up,\nparticularly at the field level, that integrates EWS and other relevant information\navailable and involves and coordinates with all relevant stakeholders engaged in\npreparedness, emergency relief/management and recovery.",
+            "score": 0.6079
+          },
+          {
+            "passage_id": "16432412:330",
+            "doc_id": "16432412",
+            "title": "Kenya - Second Phase of the Arid Lands Resource Management Project (ALRMP II)",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2012-06-30",
+            "section": "2.     The second round of consultations involved three field-level stakeholder",
+            "text": "ation helped their work very much and had important impact\r\non local populations. Creation of DPCs and cross border peace committees,\r\ntogether with training and facilitated meetings among communities had\r\nimportant impacts in reducing conflicts, particularly those related to access\r\nto water and pastures. ALRMP II had proved that food relief can be reduced,\r\nand communities can increase their level of self-sufficiency. Concerns\r\nexpressed included: (i) limited resources; (ii) the need for sustainability of\r\npresent institutional arrangements; (iii) the need for additional staff in line\r\nagencies to supervise projects on the ground; and (iv) the need to expand\r\ntraining of communities to ensure maintenance and sustainability of micro-\r\nprojects.\n\n78\r\n\f                  Annex 6.       Borrower's Comments on Draft IL-ICR19\n\n[The following comments were submitted to IDA by the\r\n       Borrower\u2019s Ministry of Finance on December 20, 2011.]\n\nArid Lands Resource Management Project Phase Two",
+            "score": 0.6787
+          }
+        ],
+        "sources": [
+          {
+            "doc_id": "16432412",
+            "title": "Kenya - Second Phase of the Arid Lands Resource Management Project (ALRMP II)",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2012-06-30",
+            "rating": "moderately satisfactory"
+          }
+        ],
+        "unknown_passage_ids": [],
+        "unknown_source_ids": [],
+        "route": "translated",
+        "stop_reason": "reported",
+        "steps": 4,
+        "cost_usd": 0.004004,
+        "prompt_tokens": 12924,
+        "completion_tokens": 515,
+        "latency_s": 25.979,
+        "tool_trace": [
+          {
+            "name": "search_documents",
+            "arguments": {
+              "country": "Kenya",
+              "query": "Arid Lands Resource Management Project II",
+              "doc_type": "icr"
+            },
+            "error": null
+          },
+          {
+            "name": "read_passages",
+            "arguments": {
+              "focus": "lessons learned from Arid Lands Resource Management Project II",
+              "doc_ids": "16432412"
+            },
+            "error": null
+          },
+          {
+            "name": "read_passages",
+            "arguments": {
+              "doc_ids": "16432412",
+              "focus": "lessons learned from ALRMP II"
+            },
+            "error": null
+          }
+        ],
+        "expected_sources": [
+          "16432412"
+        ],
+        "score": {
+          "correct": true,
+          "source_ok": true,
+          "rating_ok": null,
+          "source_precision": 1.0,
+          "lesson_coverage": 0.0,
+          "lessons_found": 0,
+          "lessons_total": 2
+        }
+      },
+      "correct": true,
+      "latency_s": 25.98,
+      "error": null
+    },
+    {
+      "id": "q-015",
+      "input": "Ni mafunzo gani yaliripotiwa na mradi wa \"Accelerated Food Security Project\" nchini Tanzania?",
+      "expected": [
+        {
+          "id": "23130031",
+          "title": "Tanzania - Accelerated Food Security Project",
+          "doc_type": "Implementation Completion and Results Report",
+          "date": "2014-12-23",
+          "rating": "moderately satisfactory",
+          "rating_sentence": "The outcome of the project was rated moderately satisfactory with the Bank performing moderately satisfactory and the Borrower performing moderately unsatisfactory.",
+          "rating_verified": false,
+          "lessons": [
+            "Four key lessons were learned from the implementation of this project.",
+            "Firstly, successful implementation of emergency operations significantly benefits from careful advance planning, especially procurement."
+          ]
+        }
+      ],
+      "output": {
+        "answer_sw": "Mradi wa \"Accelerated Food Security Project\" (P114291) nchini Tanzania, ambao ulikadiriwa kuwa na matokeo ya \"kuridhisha kiasi\" (moderately satisfactory), uliibua mafunzo kadhaa muhimu kuhusu utekelezaji wa miradi ya dharura na mipango ya ruzuku ya pembejeo za kilimo:\n\n*   **Umuhimu wa mipango ya mapema:** Utekelezaji wa mafanikio wa operesheni za dharura unahitaji mipango ya kina ya mapema, hasa katika ununuzi (procurement). Kuchelewa kwa ununuzi wa vitu kama mifumo ya umwagiliaji na huduma za tathmini kulisababisha baadhi ya kazi kutokamilika ndani ya muda wa mradi.\n*   **Utekelezaji kupitia wizara husika:** Ingawa kutumia mfumo wa wizara (mainstreaming) kunasaidia kutumia rasilimali zilizopo, kunaweza kuwa na mapungufu katika ufuatiliaji na ununuzi. Inashauriwa kutafuta suluhu za kiutendaji kama vile kuajiri wataalamu wa nje kwa kazi maalum ili kuepuka kuchelewa kwa mradi.\n*   **Usimamizi wa programu za ruzuku:** Programu za vocha za pembejeo zinaweza kuongeza tija, lakini ni ngumu kuzisimamia. Mafunzo yaliyopendekezwa ni pamoja na:\n    *   Kujumuisha ufuatiliaji huru wa nje tangu mwanzo.\n    *   Kutumia teknolojia ya simu za mkononi katika utekelezaji.\n    *   Kushirikiana na taasisi za fedha ndogo ili kusaidia wakulima maskini.\n    *   Kuhakikisha huduma za ugani zinapatikana ili kuongeza athari za mradi.\n*   **Ujenzi wa miundombinu:** Kujumuisha kazi kubwa za ujenzi (kama miundombinu ya umwagiliaji) katika miradi ya dharura bila mipango ya haraka ya ununuzi kunaweza kupoteza mwelekeo na kuchelewesha utekelezaji.",
+        "evidence_missing": false,
+        "missing_reason": "none",
+        "passages": [
+          {
+            "passage_id": "23130031:89",
+            "doc_id": "23130031",
+            "title": "Tanzania - Accelerated Food Security Project",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2014-12-23",
+            "section": "6. Lessons Learned",
+            "text": "52.     Five key lessons were learned from the implementation of this project. Firstly,\nsuccessful implementation of emergency operations significantly benefits from careful\nadvance planning, especially procurement. In order to expedite voucher procurement for the\nfirst year, the project rightfully provided for retroactive financing in order for the vouchers to be\nready for the August/September 2009 rains, even though the project only became effective in late\nAugust, 2009. However, the project could have benefited from advance planning regarding the\nprocurement of other items, such as the service providers for the baseline and other assessments,\nthe irrigation systems, etc. From the project\u2019s concept review in December 2008, to its\neffectiveness in August 2009, critical procurement documentation could have been prepared for\nthese items (e.g. TORs and technical specifications). Several of these items were ultimately not\nprocured or completed within the project implementation period, even after three project\nextensions.\n53.    Secondly, mainstreaming projects in line ministries works best when complemented\nby pragmatic solutions to implementation issues as they arise. Mainstreaming t",
+            "score": 0.5536
+          },
+          {
+            "passage_id": "23130031:90",
+            "doc_id": "23130031",
+            "title": "Tanzania - Accelerated Food Security Project",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2014-12-23",
+            "section": "6. Lessons Learned",
+            "text": "his project\u2019s\nimplementation in the Ministry allowed leveraging some of the public administration strengths,\nranging from drawing heavily from Government\u2019s experience in implementing the pilot voucher\nprogram, to taking advantage of the extensive public administration network that went all the\nway to the village level which, among other things, accelerated project start up. However, this",
+            "score": 0.5124
+          },
+          {
+            "passage_id": "23130031:91",
+            "doc_id": "23130031",
+            "title": "Tanzania - Accelerated Food Security Project",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2014-12-23",
+            "section": "6. Lessons Learned",
+            "text": "15\n\farrangement also exhibited several weaknesses, especially in monitoring and procurement.\nPragmatic solutions, such as outsourcing certain discrete tasks (like writing TORs and drawing\ntechnical specifications for irrigation systems that might require specialized expertise), should\nhave been considered, especially for small tasks with lower procurement thresholds, hence\nfalling under Government\u2019s expedited approval provisions (Director or Permanent Secretary\nlevel). Such complementary actions do not go against the mainstreaming principle but are a\nrecognition of some of its limitations in situations of especially emergency, when speedy\neffective action is critical. Yet, such actions would have gone a long way in expediting project\nimplementation, instead of expecting that each and every task be done Ministry staff, which led\nto protracted delays.\n54.      Thirdly, agricultural input voucher programs can significantly increase\nproductivity, but remain difficult to administer. As already noted, the voucher program had\nsignificant positive impact on production and productivity among program participants. But the\nprogram was hamstrung by challenges that had plagued such past program",
+            "score": 0.5377
+          },
+          {
+            "passage_id": "23130031:92",
+            "doc_id": "23130031",
+            "title": "Tanzania - Accelerated Food Security Project",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2014-12-23",
+            "section": "6. Lessons Learned",
+            "text": "s (including the pilot\naround which it was modeled). To the extent that a voucher program might be considered the\nmost viable option for supporting smallholders at a given point in time, some of the\nenhancements that might merit consideration, drawing on this program\u2019s experience, include: (i)\nintegrating independent external monitoring in the design and arranging that such services be\navailable early on through advance procurement planning; (ii) elevating the dialogue on\nenforcing the program\u2019s exit strategy beyond the project, given its bearing on the broader sector\nstrategy and the country fiscal\u2019s situation; (iii) leveraging cell phone technology in program\ndesign and implementation; (iv) partnering with the microfinance institutions in order to\nfacilitate financing poor farmers that might have potentially viable farming propositions but\ncannot raise the requisite top-up funds; and (v) incorporating in the design a more structured\ncollaboration with/availability of extension services to amplify impact. In addition, since voucher\nprograms require a lot of advance preparation like poverty and asset profiling, third party\nmonitoring arrangements etc., they are inherently unsuitabl",
+            "score": 0.5182
+          },
+          {
+            "passage_id": "23130031:93",
+            "doc_id": "23130031",
+            "title": "Tanzania - Accelerated Food Security Project",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2014-12-23",
+            "section": "6. Lessons Learned",
+            "text": "e under emergency operations of this\nnature.\n55.      Lastly, a final lesson learned is that inclusion of major civil works (e.g., the irrigation\ninfrastructure) without expedited procurement arrangements, while well meaning, may not be\nbest suited for these type of emergency operations. Such longer gestation investments could\ndivert focus and contribute to implementation delays.",
+            "score": 0.5662
+          }
+        ],
+        "sources": [
+          {
+            "doc_id": "23130031",
+            "title": "Tanzania - Accelerated Food Security Project",
+            "doc_type": "Implementation Completion and Results Report",
+            "date": "2014-12-23",
+            "rating": "moderately satisfactory"
+          }
+        ],
+        "unknown_passage_ids": [],
+        "unknown_source_ids": [],
+        "route": "translated",
+        "stop_reason": "reported",
+        "steps": 6,
+        "cost_usd": 0.008078,
+        "prompt_tokens": 23475,
+        "completion_tokens": 1473,
+        "latency_s": 37.889,
+        "tool_trace": [
+          {
+            "name": "search_documents",
+            "arguments": {
+              "country": "Tanzania",
+              "doc_type": "icr",
+              "query": "Accelerated Food Security Project"
+            },
+            "error": null
+          },
+          {
+            "name": "read_passages",
+            "arguments": {
+              "doc_ids": "23130031",
+              "focus": "lessons learned from the Accelerated Food Security Project in Tanzania"
+            },
+            "error": null
+          },
+          {
+            "name": "read_passages",
+            "arguments": {
+              "focus": "lessons learned, conclusions, recommendations from the Accelerated Food Security Project in Tanzania",
+              "doc_ids": "23130031"
+            },
+            "error": null
+          },
+          {
+            "name": "read_passages",
+            "arguments": {
+              "doc_ids": "23130031",
+              "focus": "lessons learned, lessons, conclusion, recommendation"
+            },
+            "error": null
+          }
+        ],
+        "expected_sources": [
+          "23130031"
+        ],
+        "score": {
+          "correct": true,
+          "source_ok": true,
+          "rating_ok": null,
+          "source_precision": 1.0,
+          "lesson_coverage": 1.0,
+          "lessons_found": 2,
+          "lessons_total": 2
+        }
+      },
+      "correct": true,
+      "latency_s": 37.893,
+      "error": null
+    }
+  ]
+}

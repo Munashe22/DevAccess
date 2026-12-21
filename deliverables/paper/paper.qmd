@@ -1,0 +1,364 @@
+---
+title: "Uliza: Cited Swahili Answers from English Development Data"
+subtitle: "Georgetown University, DSAN 6725, Fall 2026"
+author:
+  - name: Bo Zhu
+  - name: Jing Tan
+  - name: Munashe Mhlanga
+  - name: Yanmin Gui
+abstract: |
+  Development evidence for Tanzania and Kenya is distributed across English-language reports and statistical portals, creating barriers for Swahili-speaking users. Uliza, implemented as DevAccess, addresses this problem by generating cited Swahili answers from UN Sustainable Development Goal indicators, World Bank climate data and English project reports. A LangGraph Supervisor resolves follow-up questions, routes requests to data and document workers, and verifies draft claims before presenting answers. Numeric checks validate calculations and evidence identifiers, while a model-based verifier assesses whether retrieved evidence supports each claim.
+
+  The evaluation comprises 100 single questions and 30 conversations, with all 176 Swahili prompts reviewed by a speaker. Under frozen source conditions, the Supervisor is compared with a direct language-model baseline and two retrieval-augmented generation (RAG) baselines. The RAG routes differ in whether BGE-M3 ranks passages using an English translation or the original Swahili question.
+
+  On 50 held-out questions, the updated Supervisor passes 43/50 (86.0%, 95% Wilson CI 73.8–93.0%), compared with 36/50 (72.0%, 58.3–82.5%) for each RAG baseline and 2/50 (4.0%, 1.1–13.5%) for the direct baseline. Following a structured-drafting change, invalid-draft stops fall from 21/50 to 0/50. Median Supervisor latency is 41.0 seconds, with an estimated model cost of USD 0.0113 per question. These results measure structured task completion rather than full semantic correctness. The final rerun reuses held-out questions after their initial results informed implementation changes, and conversations were not reevaluated. The findings identify structured generation as a practical bottleneck and motivate evaluation on fresh questions with independent human review of answer correctness and evidence support.
+bibliography: references.bib
+link-citations: true
+lang: en
+number-sections: true
+format:
+  pdf:
+    pdf-engine: xelatex
+    documentclass: article
+    fontsize: 11pt
+    mainfont: texgyretermes
+    mainfontoptions:
+      - Extension=.otf
+      - UprightFont=*-regular
+      - BoldFont=*-bold
+      - ItalicFont=*-italic
+      - BoldItalicFont=*-bolditalic
+    papersize: letter
+    geometry: margin=1in
+    linestretch: 1.0
+    indent: true
+    toc: false
+    colorlinks: false
+    fig-pos: ht!
+    keep-tex: false
+    include-in-header:
+      text: |
+        \usepackage{microtype}
+        \usepackage{caption}
+        \captionsetup{font=small,labelfont=bf,labelsep=period,justification=raggedright,singlelinecheck=false,skip=8pt}
+        \newenvironment{tablenote}{\par\vspace{6pt}\begingroup\small\setlength{\parindent}{0pt}}{\par\endgroup\vspace{8pt}}
+        \usepackage{xurl}
+        \usepackage{etoolbox}
+        \emergencystretch=2em
+        \widowpenalty=10000
+        \clubpenalty=10000
+        \makeatletter
+        \renewcommand{\section}{\@startsection{section}{1}{\z@}{-2.5ex \@plus -0.5ex \@minus -0.2ex}{1ex \@plus 0.2ex}{\normalfont\Large\bfseries}}
+        \renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}{-2ex \@plus -0.5ex \@minus -0.2ex}{0.7ex \@plus 0.2ex}{\normalfont\large\bfseries}}
+        \makeatother
+        \raggedbottom
+        \renewcommand{\topfraction}{0.9}
+        \renewcommand{\bottomfraction}{0.8}
+        \renewcommand{\textfraction}{0.1}
+        \setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+        \setlength{\intextsep}{14pt plus 2pt minus 2pt}
+        \AtBeginEnvironment{longtable}{\footnotesize\setlength{\LTpre}{12pt}\setlength{\LTpost}{12pt}}
+        \AtBeginEnvironment{CSLReferences}{\fontsize{10pt}{11pt}\selectfont}
+---
+
+# Introduction
+
+Much of the public record on development in Tanzania and Kenya is published in English: national indicators, climate series, and project completion reports that say what worked and what did not. A person who works in Swahili, such as a local official, an extension worker, a journalist or a student, has to find the right source, read it in a second language, and often combine a number from one place with a finding from another. The information is open, but it is not equally usable.
+
+Existing tools close only part of this gap. Keyword search over an English catalogue returns little for a Swahili query. Translation helps retrieval: on AfriQA, machine-translating Swahili queries into English raised Recall@10 from 20.9 to 60.9 [@ogundepo2023]. Retrieval leaves the reader only with documents but not an answer. A language model can write that answer in fluent Swahili, but without retrieved evidence it cannot show where a figure came from, and even systems that cite sources often fail to support their sentences with them [@liu2023]. For development questions this matters, because a wrong year, a wrong country or an invented project rating can look as credible as a correct one.
+
+Development questions also differ from standard question answering. Some need a statistic, some need a passage from a report, and some need both. Follow-up questions such as "What about Kenya?" will depend on what was asked before.
+
+We built DevAccess, a system that answers Swahili questions about Tanzania and Kenya with cited evidence from the UN SDG database, the World Bank Climate Change Knowledge Portal and World Bank project reports, with optional IATI project results. A Supervisor coordinates four agents that plan the request, retrieve data and documents, and check each drafted claim before it reaches the user. We ask four questions:
+
+1. Does agentic routing and claim verification pass more questions than simpler fixed pipelines?
+2. Given the same candidate passages, does ranking them from the original Swahili question match ranking them from an English translation?
+3. Can the system carry place, domain and topic across follow-up turns?
+4. What does the added machinery cost in latency and money?
+
+We compare the Supervisor with three baselines (a direct model answer, Translation RAG and Multilingual RAG) on 50 held-out single questions, and test the Supervisor on 15 held-out conversations. In the final run the Supervisor passed 43 of 50 questions (86%, 95% CI 73.8-93.0) and each RAG baseline passed 36 (72%, 95% CI 58.3-82.5).
+
+# Related Work
+
+## Cross-lingual Retrieval for Low-resource Languages
+
+Swahili is a low-resource language for NLP. @joshi2020 place it in class 2 of their six-class taxonomy, a group with only a small set of labeled datasets. Cross-lingual open-retrieval QA studies how to answer a question in one language from documents in another. XOR QA [@asai2021] defines the task for seven languages whose own Wikipedias lack the answer, and finds that query translation errors carry through to the final answer. Two resources extend this setting to African languages. AfriCLIRMatrix [@ogundepo2022] pairs English queries with documents in 15 African languages, mined from Wikipedia inter-language links. AfriQA [@ogundepo2023] collects more than 12,000 cross-lingual questions in 10 African languages, Swahili included. On AfriQA, Swahili queries machine-translated to English and retrieved with mDPR reach 60.9 Recall@10. The original Swahili queries reach 20.9 [@ogundepo2023, Table 4].
+
+Two lines of work try to close this gap. The first improves translation. @artetxe2023 show that, with a stronger MT system, translating the input first can beat zero-shot multilingual models on classification. The second makes the retriever multilingual. MIRACL [@zhang2023] finds that a BM25 and mDPR hybrid is a strong zero-shot baseline across 18 languages, Swahili among them. BGE-M3 [@chen2024] offers dense, sparse and multi-vector retrieval in one model and scores 79.6 nDCG@10 on Swahili MIRACL. That result is monolingual, though. BGE-M3's cross-lingual test on MKQA does not include Swahili.
+
+## Agentic Systems for Grounded Answers
+
+Retrieval-augmented generation [@lewis2020] pairs a generator with a document index, so answers can draw on external evidence and point back to it. Later work makes retrieval a decision rather than a fixed step. ReAct [@yao2023] interleaves reasoning with tool calls. On HotpotQA, hallucination causes 56% of chain-of-thought failures and none of ReAct's. IRCoT [@trivedi2023] retrieves again at each reasoning step and improves retrieval by up to 21 points on multi-step questions. Self-RAG [@asai2024] trains the model to decide when to retrieve and to judge whether its own output is supported.
+
+Retrieval alone does not make an answer grounded. @liu2023 find that only 51.5% of sentences from commercial generative search engines are fully supported by their citations, and only 74.5% of citations support their sentence. RARR [@gao2023rarr] retrieves evidence for each claim and revises unsupported text. ALCE [@gao2023alce] scores citation recall and precision with an NLI model. It finds that about half of ChatGPT and GPT-4 answers on ELI5 lack full citation support. Other methods check a draft after it is written. Chain-of-Verification [@dhuliawala2024] plans verification questions, answers each one on its own, and then rewrites the draft. For multi-turn use, @elgohary2019 rewrite follow-up questions that depend on context into standalone ones.
+
+The cross-lingual benchmarks above retrieve from Wikipedia. Our work retrieves from World Bank reports and compares two routes that rank the same BM25 shortlist. The routes differ only in what BGE-M3 embeds: an English translation of the question, or the original Swahili question. The agentic and verification methods use one text source in one language, mostly in single turns. Our work sends each Swahili turn to documents, to UN SDG and World Bank climate APIs, or to both. It checks each draft claim against the evidence and drops claims that stay unsupported. It also rewrites follow-ups into standalone requests using conversation state.
+
+# System Architecture
+
+## System Overview
+
+The system combines structured statistical data with unstructured project reports. The former describes the current state of development and how it has changed, whilst the latter provides details on project implementation, evaluation results and lessons learnt. As a single query may relate to both types of information, the system needs to select a retrieval path based on the user’s information needs and integrate evidence from different sources into a single response.
+
+As shown in @fig-architecture, DevAccess uses a LangGraph-based multi-agent architecture, where the Supervisor orchestrates the Query Agent, Data Agent, Evidence Agent and Verification Agent. The Query Agent (\nolinkurl{src/devaccess/agents/query_agent.py}) understands the question and plans the task. The Data Agent (\nolinkurl{src/devaccess/agents/data_agent.py}) and Evidence Agent (\nolinkurl{src/devaccess/agents/evidence_agent.py}) pull statistical data and documentary evidence, respectively. The Verification Agent (\nolinkurl{src/devaccess/agents/verification_agent.py}) checks the conclusions of the candidate answers. The Supervisor (\nolinkurl{src/devaccess/agents/supervisor.py}) is responsible for scheduling tasks, managing state transitions, and execution budgets, and making decisions on whether to revise the draft, perform additional retrieval, or terminate the process, based on the outcome of the verification. At each stage tasks, evidence and verification results are exchanged through structured interfaces.
+
+![DevAccess system architecture. The Supervisor coordinates query planning, sequential worker execution, draft generation, and claim-level verification. Conversation state informs query planning, while revision and additional retrieval are subject to the remaining execution budget.](figures/architecture.png){#fig-architecture width="100%"}
+
+## Supervisor and Conversation State
+
+The natural language queries of users are usually not directly mappable to the specific data interfaces or project reports. First, the Query Agent generates a standalone English-language request according to the current question and conversational context. It then determines the location, domain, topic and time frame, and converts the information need into an executable task. Numerical queries are assigned to the Data Agent, and queries regarding project experience, report content or project outcome ratings are assigned to the Evidence Agent. For hybrid queries (e.g., electricity access in Tanzania and related project experience), the system creates separate tasks for data queries and document retrieval.
+
+In multi-turn dialogs, follow-up questions may omit previously established information. For example, if a user replies with ‘What about Kenya?’ the system needs to maintain the original topic but change the location. The conversation state includes the location, domain, topic, time range, a limited-length history of questions and answers, and source identifiers. The Query Agent uses this information to resolve the request, asking the user for clarification only when context and default rules do not resolve significant ambiguities. The state of each conversation is separately maintained and stored in process memory.
+
+When the planning is done, the Supervisor calls the corresponding workers one after another according to the task list. Thus, the two retrieval branches in @fig-architecture represent a division of labor rather than parallel execution within a single turn. The dialog history is used to understand the current request, but not used as direct evidence to support new conclusions.
+
+## Worker Agents
+
+The Data Agent uses the UN SDG Global Database and the World Bank Climate Change Knowledge Portal to identify indicators and retrieve observations, retaining any available information on geographic scope, time, units and sources. For example, long-term climate averages can’t be interpreted as current weather, and missing observations can’t be treated as zero values. The system stores valid observations and data gaps separately. The latter only support statements that the requested data are unavailable.
+
+The Evidence Agent searches for relevant reports using the World Bank Documents API and retrieves summaries or report passages based on the task requirements. BM25 is first used to filter the candidates and BGE-M3 ranks the candidates according to semantic similarity. Both retrieval routes share the same English-language retrieval plan. The only difference is whether vector ranking uses the English query or the original query in Swahili. The system also supports re-use of previously computed passage vectors. However, persistent passage-vector caching was disabled in the final comparative experiments.
+
+The Supervisor takes observations, data gaps, summaries and passages returned by tools and converts them into evidence records with unique identifiers. This common form of evidence allows candidate conclusions to cite various kinds of raw evidence without treating worker-generated summaries as facts.
+
+## Verification and Answer Generation
+
+The system groups the retrieved evidence into a set of candidate conclusions. Each candidate conclusion also includes the Swahili text and its corresponding evidence identifiers. Conclusions based on structured numeric evidence have also to include the verification operations and inputs, from direct value checks to derived calculations. For conclusions based on outcome ratings, the document identifier and original rating are maintained in correspondence. This allows the system to check each individual statement and discard content that lacks evidential backing rather than checking the whole response. Gemini in JSON mode creates drafts. The output is then checked against the schema and duplicate conclusion identifiers are checked.
+
+Verification is a combination of semantic judgment and deterministic programmatic checks. The Verification Agent determines whether the evidence cited supports the corresponding conclusion. It also highlights information needs that remain poorly supported by evidence. The Python code in \nolinkurl{src/devaccess/agents/verification_agent.py} separately checks evidence identifiers and numerical operations such as direct value checks, averages, differences, minimums, maximums and ranking. These are programmatic checks on invalid citations and inconsistent results of calculations.
+
+If some conclusions do not pass verification and sufficient model calls remain, the Supervisor can revise the draft once based on the verification feedback. It can also trigger further retrieval tasks suggested by verification, as long as these tasks have not been attempted yet and sufficient calls and budget are available (\nolinkurl{src/devaccess/agents/supervisor.py}). The shared call and budget checks are implemented (\nolinkurl{src/devaccess/agents/loop.py}).
+
+The final renderer combines only those conclusions that pass verification and have valid references and adds the source labels. After verification, there is no further free-form rewriting by the model, preventing new claims from being introduced through model rewriting during rendering. When there are no supported conclusions, the system states that there is not enough evidence. A partial answer is followed by a note that some information requested could not be verified. This mechanism constrains answer generation, but does not ensure that all verified conclusions are correct.
+
+## Termination and Budget Control
+
+Since task planning, retrieval, verification, and revision may all generate additional model calls, the system implements unified resource management across the entire workflow. Each stage shares the same metering client, which accumulates the number of model calls, token usage, and estimated costs. The defaults are defined in `src/devaccess/agents/supervisor.py`: 16 model calls and an estimated USD 0.05 per turn. Both limits can be configured.
+
+Supervisor reserves model call quotas for draft generation and verification and, by default, sets aside 25% of the total estimated budget to prevent the retrieval phase from exhausting subsequent resources. Duplicate retrieval tasks are filtered out, and revisions and supplementary retrievals are executed only when remaining resources permit.
+
+Some exceptions from tools or workers are logged, and the system can continue processing based on the evidence already obtained. However, errors or resource constraints that cannot be recovered at the current stage may terminate the process. Regardless of the reason for termination, unverified drafts are never presented directly to users. The cause of termination and execution logs are retained to support the evaluation of whether an issue stems from answer quality or a system failure.
+
+Since actual token usage cannot be determined until after a call is completed, the final call may still cause the estimated cost to exceed the threshold. Therefore, this budget mechanism is used to constrain iterative overhead rather than to provide a strict billing cap.
+
+# Data and Evaluation
+
+## Data Sources
+
+DevAccess draws on three public sources for Kenya and Tanzania. The UN Global SDG Indicators Database supplies annual observations such as school completion, health coverage and poverty rates. We retained indicator codes, years, units and the relevant population filters, which usually select national totals. The World Bank Climate Change Knowledge Portal supplies ERA5 mean monthly rainfall and temperature for 1991–2020. The evaluation covers both countries and the Dodoma region of Tanzania. The World Bank Documents & Reports catalogue supplies English project evidence, including Implementation Completion and Results Reports and related reviews.
+
+The October 28 numeric snapshot covers 36 country-indicator pairs and six geography-variable pairs. The December 1 frozen archive contains 360 catalogue records and 357 report texts. The replay keeps metadata searchable for records with unavailable text and prioritizes exact English project-title matches. The retrieval pipeline splits reports into passages with section headings. The retrieval methods used this archive with IATI disabled. Before the first model call, the source audit resolved all 80 numeric references and all 42 report references across the held-out questions and conversations, with zero misses.
+
+## Evaluation Set and Ground Truth
+
+The dataset contains 100 single questions and 30 two- or three-turn conversations across agriculture, health, education, infrastructure and poverty. The single questions cover country comparisons, trends, regional climate and known data gaps. The conversations test whether the system carries forward or updates the country and topic across follow-ups. A domain-stratified split (seed 6725) assigns 10 single questions and three conversations per domain to each split. The held-out set includes 18 data-only, 17 report-only and 15 mixed single questions, plus 38 turns across 15 conversations.
+
+The team directed a Claude-assisted draft of the prompts and evidence plans. Deng Akech reviewed all 176 Swahili prompts and revised 45. The dataset builder takes numeric references from the archived API responses and records catalogue IDs, abstract-derived outcome ratings and lesson excerpts for project reports. Each conversation turn has a reference place, domain and topic. Two team members each checked 15 different validation questions. The audited numeric values and project ratings matched their sources. The reviewers also flagged ambiguous wording, truncated lessons and questions about which rainfall months the scorer should require. The system received the Swahili questions, and the scorer used the frozen draft reference fields to evaluate the outputs.
+
+## Metrics, Baselines and Judge Agreement
+
+A response passed if it included text in the Swahili answer field and met every applicable evidence check. For SDG data, the scorer checks the indicator, country, year and value. For climate data, it checks the place, variable and values for every reference month. Values must match within a 0.5% relative or 0.05 absolute tolerance. For known data gaps, the response must flag the gap and omit a value for the missing observation. Report questions require every reference document ID to appear in the cited sources or retrieved passages. Questions that ask for an outcome rating also require the matching rating. Mixed questions must meet both data and report checks. Conversation turns also check whether the resolved place, domain and topic match the reference token sets. A conversation passes when every turn passes. The scorer records lesson-term overlap as a diagnostic.
+
+All four methods used Gemini 3.5 Flash-Lite. Direct LLM made one call with no retrieval. Both RAG baselines used the same lookup plan, numeric retrieval, English catalogue search and BM25 shortlist. Translation RAG ranked that shortlist with the English query, and Multilingual RAG ranked it with the original Swahili question. Both used BGE-M3 for ranking and generated the final answer in Swahili. The Supervisor used the translated retrieval route with a limit of 16 model calls and an estimated budget ceiling of USD 0.05 per turn.
+
+An independent GPT-5.6 Luna judge assessed correctness using the original Swahili answer, its reference and the cited evidence. The sample contained 30 saved Supervisor validation answers, including 14 data-only, seven report-only and nine mixed answers. A human reviewer passed all 30. The judge agreed on 24/30 (80.0%, 95% Wilson CI 62.7–90.5%), so the estimate applies to answers the human reviewer approved.
+
+## Results
+
+Each method attempted the same 50 held-out single questions in both runs. @tbl-original and @tbl-rerun give passes over attempts, pass rates and 95% Wilson confidence intervals in brackets. The denominators include errors and abstentions.
+
+| Method | Overall | Data only | Reports only | Data + reports |
+|:---|:---:|:---:|:---:|:---:|
+| Direct LLM | 2/50 (4.0%) [1.1–13.5%] | 2/18 (11.1%) [3.1–32.8%] | 0/17 (0.0%) [0.0–18.4%] | 0/15 (0.0%) [0.0–20.4%] |
+| Translation RAG | 38/50 (76.0%) [62.6–85.7%] | 14/18 (77.8%) [54.8–91.0%] | 15/17 (88.2%) [65.7–96.7%] | 9/15 (60.0%) [35.7–80.2%] |
+| Multilingual RAG | 33/50 (66.0%) [52.2–77.6%] | 13/18 (72.2%) [49.1–87.5%] | 14/17 (82.4%) [59.0–93.8%] | 6/15 (40.0%) [19.8–64.3%] |
+| Supervisor | 26/50 (52.0%) [38.5–65.2%] | 18/18 (100.0%) [82.4–100.0%] | 2/17 (11.8%) [3.3–34.3%] | 6/15 (40.0%) [19.8–64.3%] |
+
+: Original held-out single-question results from December 1, 2026. {#tbl-original tbl-colwidths="[20,20,20,20,20]"}
+
+Translation RAG led the first run with 38/50 passes. It passed six of the seven questions on which the two RAG routes disagreed (85.7%, 95% Wilson CI 48.7–97.4%). The comparison replayed 614 source requests with zero misses.
+
+For the December 7 rerun (US Eastern time), the updated Supervisor used Gemini JSON mode for drafting and checked for duplicate claim IDs. The rerun kept the same held-out questions, frozen source archive and scoring rules, with four workers and a limit of 45 model requests per minute. The persistent passage-vector cache and optional turn deadline were disabled.
+
+| Method | Overall | Data only | Reports only | Data + reports |
+|:---|:---:|:---:|:---:|:---:|
+| Direct LLM | 2/50 (4.0%) [1.1–13.5%] | 2/18 (11.1%) [3.1–32.8%] | 0/17 (0.0%) [0.0–18.4%] | 0/15 (0.0%) [0.0–20.4%] |
+| Translation RAG | 36/50 (72.0%) [58.3–82.5%] | 13/18 (72.2%) [49.1–87.5%] | 14/17 (82.4%) [59.0–93.8%] | 9/15 (60.0%) [35.7–80.2%] |
+| Multilingual RAG | 36/50 (72.0%) [58.3–82.5%] | 13/18 (72.2%) [49.1–87.5%] | 15/17 (88.2%) [65.7–96.7%] | 8/15 (53.3%) [30.1–75.2%] |
+| Supervisor | 43/50 (86.0%) [73.8–93.0%] | 18/18 (100.0%) [82.4–100.0%] | 16/17 (94.1%) [73.0–99.0%] | 9/15 (60.0%) [35.7–80.2%] |
+
+: Held-out single-question results from the December 7, 2026 rerun (US Eastern time). {#tbl-rerun tbl-colwidths="[20,20,20,20,20]"}
+
+The Supervisor passed 17 more questions in the rerun, including 14 more report-only questions and three more mixed questions. Its 43/50 was the highest observed pass count, and the two RAG baselines tied at 36/50. The rerun replayed 621 source requests with zero misses.
+
+In the separate December 1 Supervisor evaluation, 8/15 full conversations passed (53.3%, 95% Wilson CI 30.1–75.2%). At the turn level, 31/38 passed (81.6%, 95% Wilson CI 66.6–90.8%). The turn-level interval is descriptive because turns in the same conversation share context.
+
+## Error Analysis
+
+In the December 1 runs, invalid structured drafts stopped the Supervisor on 21/50 single questions (42.0%, 95% Wilson CI 29.4–55.8%) and 6/38 conversation turns (15.8%, 95% Wilson CI 7.4–30.4%). The single-question rerun had zero invalid structured draft stops (0/50, 95% Wilson CI 0.0–7.1%). The Supervisor passed q-012 and q-037 on the rerun after failing both in the first run.
+
+All seven rerun failures involved report evidence. On q-016, the Supervisor found one of two required reports. On q-017, it cited different reports from the references. For q-019, q-055 and q-057, it returned the required numeric values and omitted the reference reports. For q-039, it recorded a moderately satisfactory outcome where the reference says satisfactory. For q-050, it cited the expected report and missed its highly satisfactory overall outcome rating. In the separate December 1 conversation run, the final turn of c-027 asked about Tanzania, and the plan retained both countries.
+
+# Models and Technologies
+
+## Model Selection
+
+All agents share one hosted model, Gemini 3.5 Flash-Lite (gemini/gemini-3.5-flash-lite), called through LiteLLM. We chose it with a blind Swahili pilot. Three candidates from three providers (Gemini 3.5 Flash-Lite, GPT-5.6 Luna and DeepSeek Flash) answered the same 20 validation questions from the same source excerpts. A Swahili speaker rated the 60 shuffled answers for fluency and terminology on 1 to 5 scales. Gemini averaged 5.00 on both scales, and the other two models averaged 4.90 and 4.85. The three models tied on 19 of 20 questions. The gap came from English terms left in two answers to one question, so we treat the result as a tie-breaker rather than evidence of a large quality difference. All four compared methods use the same model, so differences in Section 4 reflect the architecture rather than the model.
+
+The judge is GPT-5.6 Luna, from a different provider than the answer model, to avoid self-preference. All six disagreements were answers the judge failed and the human passed. Since the human reviewer passed all 30 answers, this sample does not establish the judge’s ability to detect incorrect answers.
+
+For retrieval we use BGE-M3 (BAAI/bge-m3, pinned revision 5617a9f), run locally. It embeds Swahili queries and English passages in one vector space, which the multilingual RAG route requires. It also runs on a CPU and has no per-call cost. We deferred the planned bge-reranker-v2-m3 reranker.
+
+## Frameworks and Retrieval Stack
+
+LangGraph runs the Supervisor as an explicit graph: query planning, data retrieval, evidence retrieval, claim verification and answer rendering. LiteLLM gives one interface to all three providers, so changing the model is a configuration change, and it returns token usage for per-call cost accounting.
+
+Document retrieval has two stages. Reports are split into section-aware passages, a BM25 index (rank-bm25) shortlists candidates, and BGE-M3 cosine similarity ranks the shortlist. The keyword stage keeps the number of passages that must be embedded on a CPU small. Numeric tools call the UN SDG API, the World Bank Climate Change Knowledge Portal and the World Bank Documents API over HTTP. IATI project results are optional. Langfuse tracing is available as an optional dependency.
+
+## Infrastructure and Deployment
+
+The system runs as a Python command-line application (Python 3.11 to 3.13, managed with uv) with conversation memory held in the process. Language-model calls go to hosted APIs, and embedding runs on the local CPU. Benchmarks ran on Windows 11 with a 16-logical-CPU AMD machine and eight OpenMP threads. Source API responses are cached on disk. For held-out evaluation we froze all sources: an October 28 numeric snapshot and an 11.7 MB archive of World Bank report texts, replayed through the same tools. A run manifest records the model, dataset hash, source-archive hash and runtime settings, allowing the evaluation conditions to be reproduced, although model outputs may vary between runs. A Gradio web interface in `app.py` shows the source logos and accepts typed or spoken questions. A recording is sent to ElevenLabs Scribe v3 with the language fixed to Swahili, and the transcript fills the question box so the user can correct it before asking. We did not evaluate transcription accuracy on our questions.
+
+## Latency, Throughput and Cost
+
+We define one task as one user question submitted to the Supervisor with empty conversation state. @tbl-bench reports a benchmark of the Supervisor at a concurrency of 4 on 12 validation questions, four each of data, document and mixed questions. Only six of the 12 questions received an answer. Five stopped on an invalid model report and one stopped for insufficient evidence. We therefore report throughput and cost both per submitted and per answered question. The median latency exceeded our 30-second target, and the slowest question took 231 s before stopping on an invalid draft. Langfuse traces matched the logged totals for all 12 questions and 94 model calls.
+
+| p50 (s) | p95 (s) | Questions/min | Model calls/question | Input tokens/question | Output tokens/question | Cost/question (USD) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 49.7 | 231.2 | 3.11 (1.56 answered) | 7.83 | 22,490 | 1,290 | 0.0100 (0.0199 per answered) |
+
+: Supervisor benchmark on 12 validation questions at concurrency 4, before the structured-draft fix. {#tbl-bench tbl-colwidths="[9,9,18,14,14,14,22]"}
+
+```{=latex}
+\begin{tablenote}
+```
+
+**Note.** Gemini 3.5 Flash-Lite; BGE-M3 on CPU (Windows 11, 16 logical CPUs, 8 OpenMP threads); cold embedding cache.
+
+```{=latex}
+\end{tablenote}
+```
+
+@tbl-latency compares all four methods on the 50 held-out questions under the same settings. The Supervisor makes about four times as many model calls as the RAG baselines and costs about five times as much per question. The cause of the latency gap between the two RAG methods has not been confirmed, so these measurements do not establish an inherent speed advantage for either route.
+
+| Method | p50 (s) | p95 (s) | Model calls/question | Cost/question (USD) |
+|:---|:---:|:---:|:---:|:---:|
+| Direct answer | 5.3 | 8.0 | 1.0 | 0.0004 |
+| Translation RAG | 59.0 | 77.5 | 2.0 | 0.0022 |
+| Multilingual RAG | 5.3 | 6.3 | 2.0 | 0.0022 |
+| Supervisor | 41.0 | 80.7 | 7.8 | 0.0113 |
+
+: Latency and cost of the four methods on 50 held-out questions at concurrency 4 in the December 7, 2026 rerun (US Eastern time). {#tbl-latency tbl-colwidths="[28,14,14,24,20]"}
+
+```{=latex}
+\begin{tablenote}
+```
+
+**Note.** Costs cover hosted model calls only and exclude local CPU time and the judge.
+
+```{=latex}
+\end{tablenote}
+```
+
+# Responsible AI
+
+DevAccess is a research prototype for finding information. It does not replace the original sources or expert advice.
+
+## Hallucination Mitigation
+
+The Supervisor treats the model's draft as a set of claims to check. Each claim must cite identifiers of evidence that a tool returned in that turn. Code checks those identifiers and recomputes numeric operations such as direct values, differences, averages and rankings, and a Verification Agent judges whether the evidence supports each claim. Only claims that pass are rendered, with no further model rewriting. When evidence is missing, the answer indicates that the claim could not be verified.
+
+These checks reduce unsupported statements but do not remove them. The verifier uses the same model that writes the draft, so it is not an independent check. Our pass metric tests values, source identifiers and ratings, not whether every sentence is supported, and we did not complete a human review of evidence support. We therefore make no groundedness claim. The RAG baselines do not check claims at all, and this includes Translation RAG, the default method in our web interface.
+
+## Bias and Fairness
+
+Our sources reflect what large institutions measure and fund. Completion reports are largely the lender's own account of its projects, and say little about work outside that portfolio or about the experience of affected communities. National totals hide differences by region, sex, area and income. Regional climate data covers only Dodoma, and only the prompts stop the system from answering a question about another region with a national figure.
+
+Language quality is a second source of unfairness. One speaker reviewed all 176 Swahili questions and turns and corrected 45 of the LLM drafts, and one rater scored the Swahili of the candidate models. We did not test dialects, colloquial phrasing or code-switching, so users whose Swahili differs from the reviewed questions may get worse answers.
+
+## Privacy and Data Use
+
+The system uses public sources and needs no account or personal information. It does send user text to third parties: questions and recent conversation history go to the hosted model provider, and search terms go to the source APIs. Voice input adds a third recipient: a recording goes to ElevenLabs for transcription, and the page says so next to the recorder. We did not find a zero-retention option on the plan we use, so ElevenLabs may keep the audio and a voice is personal data. Our evaluation also sent saved answers to a second provider for judging. Conversation memory stays in the running process and is lost on restart, but server logs can contain search queries derived from questions. The system does not detect or redact personal data, so users should not type or speak any. A real deployment would need a stated retention policy and a review of the provider's data terms.
+
+## Safety, Guardrails and Ethics
+
+The Supervisor declines questions outside development in Tanzania and Kenya, asks for clarification when a request is ambiguous, and never shows an unchecked draft after a failure. The web interface limits question length, recordings and total questions per process, supports an access code, and shows only the error type when something fails.
+
+We did not test resistance to adversarial input, including instructions hidden in retrieved documents. The scope check relies on the model's judgment. The main ethical risk is misplaced trust: a fluent, cited Swahili answer can seem authoritative to a reader who cannot check the English source. The interface tells users that answers can be wrong and to check the cited sources, and any decision with consequences should rest on the original documents.
+
+# Findings and Discussion
+
+## Key Findings
+
+In the final experiment, the Supervisor had the highest observed pass rate at 43/50 (86.0 per cent [95 per cent Wilson CI: 73.8 per cent–93.0 per cent]). This was higher than the corresponding rates of 36/50, or 72.0 per cent (95 per cent Wilson CI: 58.3 per cent–82.5 per cent), attained by Translation RAG and Multilingual RAG. All four methods used the same model, the same test questions and the same frozen source conditions. This means that we need to assess the actual gains from task decomposition and answer checking in relation to the particular implementations and stability of their performance, but one run is not enough to show a stable gain.
+
+The last experiment showed the same pass rate of Translation RAG and Multilingual RAG. Both routes used an English retrieval plan, the only difference being the use of the English query versus the original Swahili question for BGE-M3 ranking. But end-to-end pass rate is a function of both retrieval and answer generation. Thus these results are not enough to show that either route has a consistent benefit, or to show directly which route has better retrieval quality.
+
+The error analysis also identifies a gap between the availability of evidence and task completion. In the first experiment, 21 of the 50 Supervisor attempts were terminated because of invalid structured drafts, but there were no unmatched source requests in the frozen-source replay. In the final experiment this dropped to 0 out of 50. Coverage of sources does not guarantee that the correct or adequate evidence is selected. The generation interface can be a bottleneck as well in the system. If any turn fails, the whole conversation fails the evaluation. Therefore, the failures of multi-turn tasks cannot be attributed to the memory mechanism alone.
+
+## Changes After Reading the Scores
+
+Early validation results revealed issues in task planning, document selection, and handling follow-up questions. Based on these failures, we adjusted the scope of subtasks, retrieval prompts, and verification feedback, and subsequently refined our context processing. As shown in @tbl-development, single-question passes rose from 18/50 to 49/50 and full-conversation passes from 0/15 to 11/15 during task, retrieval and context refinement. After the implementation fixes, these counts fell to 48/50 and 9/15, respectively.
+
+| Development stage | Single questions (n = 50) | Conversations (n = 15) |
+|:---|:---:|:---:|
+| Initial run[^dev-initial] | 18/50, 36.0% [24.1, 49.9] | 0/15, 0.0% [0.0, 20.4] |
+| Task and retrieval refinement[^dev-retrieval] | 43/50, 86.0% [73.8, 93.0] | 5/15, 33.3% [15.2, 58.3] |
+| Context refinement[^dev-context] | 49/50, 98.0% [89.5, 99.6] | 11/15, 73.3% [48.0, 89.1] |
+| Implementation fixes[^dev-fixes] | 48/50, 96.0% [86.5, 98.9] | 9/15, 60.0% [35.7, 80.2] |
+
+: Supervisor performance across development runs. {#tbl-development tbl-colwidths="[34,33,33]"}
+
+```{=latex}
+\begin{tablenote}
+```
+
+**Note.** Brackets indicate 95% Wilson confidence intervals in percentage units. All runs used the OpenAI `gpt-5-mini` Supervisor on the same validation questions and reference answers. The initial run used minimal reasoning; the later runs used low reasoning, with medium reasoning for verification. Changes therefore include reasoning configuration as well as implementation changes. These are development results rather than independent held-out comparisons.
+
+```{=latex}
+\end{tablenote}
+```
+
+[^dev-initial]: Initial run. Results: \nolinkurl{evals/results/supervisor-openai-validation-20261122T033444Z.json}.
+
+[^dev-retrieval]: Task and retrieval refinement. Results: \nolinkurl{evals/results/supervisor-validation-remediated.json}.
+
+[^dev-context]: Context refinement. Results: \nolinkurl{evals/results/supervisor-openai-validation-context-fixed-20261122T052813Z.json}.
+
+[^dev-fixes]: Implementation fixes. Results: \nolinkurl{evals/results/supervisor-pr6-review-fixes-20261122T160437Z.json}.
+
+Issues identified during subsequent code reviews included the failure to collect the results from the last tool run, the absence of a reserved answer budget during the retrieval phase, and numerical validation errors that rejected reasonable rounding. Although the fixed, targeted regression tests passed, the pass rate for the full validation suite actually decreased. This result indicates that improvements to the targeted regression tests were insufficient to ensure a corresponding increase in the end-to-end pass rate. In subsequent Gemini experiments, the issues with structured drafts that emerged during the initial testing further prompted us to refine the generation interface. The updated version utilises JSON mode for Gemini draft generation and checks for duplicate conclusion identifiers during the draft validation stage.
+
+## Trade-offs
+
+Supervisor provides finer-grained task control and evidence verification, but the additional model-driven phase increases the number of calls, execution overhead, and potential failure paths. In the latest comparison, Supervisor achieved a higher observed pass rate than the two RAG baselines; however, whether this is sufficient to offset the additional overhead remains to be determined by considering the cost and latency of the corresponding versions.
+
+There is also a trade-off between answer completeness and evidence constraints. However, the incomplete requests in the  initial experiments also include errors in structured drafts prior to verification. Therefore, they cannot be entirely attributed to overly strict verification. Future improvements should prioritize enhancing the stability of structured generation and the accuracy of evidence usage, rather than relaxing verification requirements.
+
+## Threats to Validity
+
+Repeatedly tuning systems on the development set can lead to overfitting. The first held-out experiment reduced this risk, but the final re-run reused the same test set after the results had informed changes in implementation.
+
+Structured scoring validates numeric values, source identifiers, project outcome ratings and conversation state. It is not exhaustive in terms of semantic correctness and informational coverage. Thus, this paper reports task pass rates under specified scoring rules, not the accuracy of the answers themselves. The Swahili pilot is intended primarily to test fluency in the language and use of terminology. Our sample of human-model agreement includes only those responses that were judged as passing by the human reviewer. Thus this sample does not permit us to assess the judge’s ability to detect wrong answers.
+
+Finally, frozen data sources provide more control over experiments, but they do not accurately reflect the data timeliness, API stability, and source coverage of real-time services. The performance benchmark is small and includes unsuccessful requests. Therefore, the results of its measurement cannot be used directly as stable service metrics for the successful responses.
+
+# Conclusion and Future Work
+
+## Summary of Contributions
+
+We built and evaluated DevAccess, which answers Swahili development questions from English reports and structured data. We contribute: (1) a Supervisor architecture that routes each turn to data, documents or both and checks claims before rendering them; (2) a set of 100 single questions and 30 conversations with Swahili reviewed by a speaker; and (3) a comparison against three baselines on frozen sources. On 50 held-out questions the final Supervisor passed 43 (86%, 95% CI 73.8-93.0) against 36 (72%, 95% CI 58.3-82.5) for each RAG baseline. Against Translation RAG, 11 questions passed only with the Supervisor and 4 only with the baseline (exact McNemar test, p = 0.12), so one run does not establish a reliable gain. The draft format mattered: after we changed it, invalid-draft stops fell from 21 to 0 and passes rose from 26 to 43.
+
+## Limitations
+
+The final run reused the held-out questions after their first results had informed the fix. The scorer checks structured fields, not full answer correctness. The labels began as LLM drafts and only a sample was source-checked. The judge comparison contained only answers a human had passed. Conversations were evaluated before the fix, where 8 of 15 passed (53.3%, 95% CI 30.1-75.2). The Supervisor took a median of 41 seconds per question and cost about five times as much as a RAG baseline. IATI was not evaluated, and neither was voice input.
+
+## Future Work
+
+First, evaluate the fixed system on a new set of questions and rerun the conversations. Second, have several Swahili speakers rate whole answers for correctness and evidence support. Third, reduce latency with precomputed passage vectors and measure the effect. Fourth, add regional data for Tanzania and Kenya and block national substitution in code. Fifth, measure speech-to-text accuracy on Swahili questions, including Kenyan Swahili mixed with English, because we have only the vendor's own figures. Voice input is built but untested with users, so we also need to learn whether people who prefer speaking to typing find it usable.
+
+{{< pagebreak >}}
+
+# References {.unnumbered}
+
+::: {#refs}
+:::

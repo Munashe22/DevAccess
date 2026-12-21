@@ -1,0 +1,39 @@
+{
+  "format": 2,
+  "assembled_at_utc": "2026-12-01T05:27:59.968872+00:00",
+  "gzip_sha256": "7c71d31fc2071c76a18de1d1a6ea7d67483b4acfb46c78f84218df2ca5e5a6bd",
+  "gzip_bytes": 11732844,
+  "numeric_source_sha256": "be96634cda28fb489b4b35b8b5ab6ce12a2279857a8cbc90f9ca78067a4a4512",
+  "numeric_source_pulled_at_utc": "2026-10-28T04:43:15.908519+00:00",
+  "sdg_series_descriptions_sha256": "a8d0f65927f8e9a4d84320afb393b39baa29fa87fa9b12ad63f19935d1be5cc9",
+  "sdg_series_country_pairs": 36,
+  "cckp_geography_variable_pairs": 6,
+  "world_bank_catalogue_sha256": "78624fa13b37133f8e304105bc9e562995b5356b8b602d9e2a0d0199d8060417",
+  "world_bank_catalogue_records": 360,
+  "world_bank_catalogue_placeholders": 2,
+  "world_bank_text_origins": {
+    "World Bank HTTPS": 320,
+    "existing World Bank tool cache": 37
+  },
+  "world_bank_texts": 357,
+  "world_bank_unavailable_texts": {
+    "http://documents.worldbank.org/curated/en/239371475069787934/text/000020051-20140624162125.txt": {
+      "canonical_url": "https://documents1.worldbank.org/curated/en/239371475069787934/txt/000020051-20140624162125.txt",
+      "reason": "HTTP 404",
+      "document_ids": [
+        "19706058"
+      ]
+    },
+    "http://documents.worldbank.org/curated/en/415321474398330846/text/000020051-20140528122003.txt": {
+      "canonical_url": "https://documents1.worldbank.org/curated/en/415321474398330846/txt/000020051-20140528122003.txt",
+      "reason": "HTTP 404",
+      "document_ids": [
+        "19579891"
+      ]
+    }
+  },
+  "optional_tools": {
+    "iati": false
+  },
+  "archive_file": "devaccess-sources-20261201.json.gz"
+}

@@ -1,0 +1,173 @@
+{
+  "dataset": "evals/dataset/eval_set.jsonl",
+  "dataset_sha256": "73c0b04c8aab603bee45bb56edcb0d19c266efede3a4712b6c9c9f4d879f997f",
+  "split": "validation",
+  "models": [
+    "gemini/gemini-3.5-flash-lite",
+    "openai/gpt-5.6-luna",
+    "deepseek/deepseek-flash"
+  ],
+  "system_prompt": "Answer the question in natural Kiswahili using the supplied material. Use up to three sentences and use clear development terminology. Keep official project names in English. If the supplied material leaves part of the question unanswered, say so. Cite only sources in the supplied material.",
+  "questions": [
+    {
+      "id": "q-003",
+      "domain": "agriculture",
+      "country": "Kenya",
+      "question_sw": "Ni miezi gani ni mikavu zaidi nchini Kenya kwa wastani?",
+      "question_en": "Which months are the driest in Kenya on average?",
+      "user_prompt": "Ni miezi gani ni mikavu zaidi nchini Kenya kwa wastani?\n\nReference material (English)\nWorld Bank Climate Change Knowledge Portal. Kenya, national. mean monthly rainfall (mm), 1991-2020 average. Oct 66.38, Nov 106.43, Dec 62.68, Jan 35.73, Feb 24.16, Mar 59.38, Apr 108.83, May 75.35, Jun 42.37, Jul 42.28, Aug 44.6, Sep 32.85."
+    },
+    {
+      "id": "q-006",
+      "domain": "agriculture",
+      "country": "Tanzania",
+      "question_sw": "Ni asilimia ngapi ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa hivi karibuni?",
+      "question_en": "What share of Tanzanians faced moderate or severe food insecurity most recently?",
+      "user_prompt": "Ni asilimia ngapi ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa hivi karibuni?\n\nReference material (English)\nUN SDG database (AG_PRD_FIESMS). moderate or severe food insecurity in Tanzania. 57% in 2024."
+    },
+    {
+      "id": "q-011",
+      "domain": "agriculture",
+      "country": "Tanzania",
+      "question_sw": "Je, mradi wa \"Agricultural Sector Development Project\" nchini Tanzania ulifikia matokeo yake?",
+      "question_en": "Did the Tanzania Agricultural Sector Development Project reach its outcomes?",
+      "user_prompt": "Je, mradi wa \"Agricultural Sector Development Project\" nchini Tanzania ulifikia matokeo yake?\n\nReference material (English)\nWorld Bank report 27420049. Tanzania - Agricultural Sector Development Project. Ratings of Agricultural Sector Development Project for Tanzania were as follows: outcomes were moderately unsatisfactory, risk to development outcome was high, Bank performance was moderately unsatisfactory, and Borrower performance was mod Some of the  lessons learned included: (i) It is important to design the M&E system prior to project appraisal; (ii) For projects mainstreamed into Government Systems, the Government’s patterns for budget discussions and release of funds sh"
+    },
+    {
+      "id": "q-020",
+      "domain": "agriculture",
+      "country": "Kenya",
+      "question_sw": "Kiwango cha uhaba wa chakula Kenya ni kipi, na kwa nini mradi wa \"Enhancing Agricultural Productivity Project\" haukufikia lengo?",
+      "question_en": "What is Kenya's food insecurity level, and why did the Enhancing Agricultural Productivity Project fall short?",
+      "user_prompt": "Kiwango cha uhaba wa chakula Kenya ni kipi, na kwa nini mradi wa \"Enhancing Agricultural Productivity Project\" haukufikia lengo?\n\nReference material (English)\nUN SDG database (AG_PRD_FIESMS). moderate or severe food insecurity in Kenya. 71.7% in 2024.\nWorld Bank report 17702753. Kenya - Enhancing Agricultural Productivity Project. Ratings for the Enhancing Agricultural Productivity Project (EAPP) for Kenya were as follows: outcomes were moderately unsatisfactory, risk to development outcome was moderate, Bank performance was moderately satisfactory, and Grantee perfo Some lessons learned included: in-country systems input distribution, agricultural credit; diversification support should adequately support emergency operations. In the future, more attention should be focused on appraising and supporting capacity building as an important success factor."
+    },
+    {
+      "id": "q-023",
+      "domain": "health",
+      "country": "Tanzania",
+      "question_sw": "Ni asilimia ngapi ya watoto wa Tanzania walipata dozi tatu za chanjo ya DTP?",
+      "question_en": "What share of Tanzanian children received three doses of the DTP vaccine?",
+      "user_prompt": "Ni asilimia ngapi ya watoto wa Tanzania walipata dozi tatu za chanjo ya DTP?\n\nReference material (English)\nUN SDG database (SH_ACS_DTP3). DTP3 immunization coverage in Tanzania. 83% in 2024."
+    },
+    {
+      "id": "q-027",
+      "domain": "health",
+      "country": "Kenya",
+      "question_sw": "Ni asilimia ngapi ya kujifungua nchini Kenya kunahudhuriwa na wahudumu wa afya wenye ujuzi?",
+      "question_en": "What share of births in Kenya are attended by skilled health staff?",
+      "user_prompt": "Ni asilimia ngapi ya kujifungua nchini Kenya kunahudhuriwa na wahudumu wa afya wenye ujuzi?\n\nReference material (English)\nUN SDG database (SH_STA_BRTC). births attended by skilled staff in Kenya. 89.3% in 2022."
+    },
+    {
+      "id": "q-032",
+      "domain": "health",
+      "country": "Kenya",
+      "question_sw": "Mradi wa \"Health Sector Support Project\" nchini Kenya ulipewa daraja gani?",
+      "question_en": "How was the Kenya Health Sector Support Project rated?",
+      "user_prompt": "Mradi wa \"Health Sector Support Project\" nchini Kenya ulipewa daraja gani?\n\nReference material (English)\nWorld Bank report 31045861. Kenya - Health Sector Support Project. Ratings of Health Sector Support Project for Kenya were as follows: outcome was moderately satisfactory, Bank performance was moderately satisfactory, and monitoring and evaluation quality was modest. Some of the lessons learned include: (i) The challenge of projects responding to major government reforms; (ii) Implementation of both the Health Sector Services Fund (HSSF) and Results‐Based Financing (RBF) programs faltered in Kenya; (iii"
+    },
+    {
+      "id": "q-040",
+      "domain": "health",
+      "country": "Tanzania",
+      "question_sw": "Ni asilimia ngapi ya kujifungua nchini Tanzania kunahudhuriwa na wahudumu wa afya wenye ujuzi, na kwa nini mradi wa \"Basic Health Services Project\" haukufikia lengo?",
+      "question_en": "How many Tanzanian births have skilled attendants, and why did the Basic Health Services Project fall short?",
+      "user_prompt": "Ni asilimia ngapi ya kujifungua nchini Tanzania kunahudhuriwa na wahudumu wa afya wenye ujuzi, na kwa nini mradi wa \"Basic Health Services Project\" haukufikia lengo?\n\nReference material (English)\nUN SDG database (SH_STA_BRTC). births attended by skilled staff in Tanzania. 85% in 2022.\nWorld Bank report 27412472. Tanzania - Basic Health Services Project. Ratings for the Basic Health Services Project for Tanzania were as follows: outcomes were moderately unsatisfactory, risk to development outcome was moderate, Bank performance was unsatisfactory, and Borrower performance was moderately unsa Some lessons learned included: the route to change performance based financing (PBF) was long, tortuous, and expensive. It also emphasizes the importance of perseverance in soliciting for stakeholders’ consensus, allowing for adequate space for dialogue, and flexibility for changes to evolve over time."
+    },
+    {
+      "id": "q-045",
+      "domain": "education",
+      "country": "Kenya",
+      "question_sw": "Ushiriki wa elimu ya awali nchini Kenya ulikuwa kiasi gani mwaka 2009?",
+      "question_en": "What was pre-primary participation in Kenya in 2009?",
+      "user_prompt": "Ushiriki wa elimu ya awali nchini Kenya ulikuwa kiasi gani mwaka 2009?\n\nReference material (English)\nUN SDG database (SE_PRE_PARTN). pre-primary participation in Kenya. 47.05388% in 2009."
+    },
+    {
+      "id": "q-047",
+      "domain": "education",
+      "country": "Tanzania",
+      "question_sw": "Kiwango cha kumaliza shule ya msingi nchini Tanzania kimebadilikaje tangu mwaka 2002?",
+      "question_en": "How has primary completion in Tanzania changed since 2002?",
+      "user_prompt": "Kiwango cha kumaliza shule ya msingi nchini Tanzania kimebadilikaje tangu mwaka 2002?\n\nReference material (English)\nUN SDG database (SE_TOT_CPLR). primary completion rate in Tanzania. 59.70567% in 2002 and 74.45085% in 2022."
+    },
+    {
+      "id": "q-051",
+      "domain": "education",
+      "country": "Tanzania",
+      "question_sw": "Kwa nini mradi wa \"Zanzibar Basic Education Improvement\" ulipewa daraja la kutoridhisha kwa kiasi?",
+      "question_en": "Why was the Zanzibar Basic Education Improvement Project rated moderately unsatisfactory?",
+      "user_prompt": "Kwa nini mradi wa \"Zanzibar Basic Education Improvement\" ulipewa daraja la kutoridhisha kwa kiasi?\n\nReference material (English)\nWorld Bank report 19904998. Tanzania - Zanzibar Basic Education Improvement Project. Ratings for the Zanzibar Basic Education Improvement Project for Tanzania were as follows: outcomes were moderately unsatisfactory, the risk to global environment outcome was substantial, the Bank performance was moderately unsatisfactory,  Some lessons learned included: revisit assumptions made during appraisal on a regular basis, listen to feed-back and, in response, restructure rather early than late. There were feed-back loops, and red flags did in fact show indicating that results achievement was not on track - but they were put aside in favor of other priorities: The challenges the project faced in matching the anticipated results cha"
+    },
+    {
+      "id": "q-056",
+      "domain": "education",
+      "country": "Kenya",
+      "question_sw": "Kiwango cha kumaliza shule ya msingi Kenya ni kipi, na mradi wa \"Free Primary Education Support Project\" ulibaini nini?",
+      "question_en": "What is Kenya's primary completion rate, and what did the Free Primary Education Support Project find?",
+      "user_prompt": "Kiwango cha kumaliza shule ya msingi Kenya ni kipi, na mradi wa \"Free Primary Education Support Project\" ulibaini nini?\n\nReference material (English)\nUN SDG database (SE_TOT_CPLR). primary completion rate in Kenya. 90.77656% in 2024.\nWorld Bank report 9799527. Kenya - Free Primary Education Support Project. Ratings for the Free Primary Education Support Project for Kenya were as follows: outcomes were satisfactory; the risk to development outcome was moderate; the Bank performance was satisfactory; and the Borrower performance was satisfactory Some lessons learned included: Vigilant follow-up needs to take place at the school level. The Ministry of Education (MoE) should provide ongoing capacity building to teachers and school heads in the principles of accountability and transparency."
+    },
+    {
+      "id": "q-063",
+      "domain": "infrastructure",
+      "country": "Kenya",
+      "question_sw": "Je, upatikanaji wa umeme ni mkubwa zaidi Kenya au Tanzania?",
+      "question_en": "Is electricity access higher in Kenya or in Tanzania?",
+      "user_prompt": "Je, upatikanaji wa umeme ni mkubwa zaidi Kenya au Tanzania?\n\nReference material (English)\nUN SDG database (EG_ACS_ELEC). access to electricity in Kenya. 77% in 2024.\nUN SDG database (EG_ACS_ELEC). access to electricity in Tanzania. 52.4% in 2024."
+    },
+    {
+      "id": "q-064",
+      "domain": "infrastructure",
+      "country": "Tanzania",
+      "question_sw": "Ni asilimia ngapi ya Watanzania hutumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama?",
+      "question_en": "What share of Tanzanians use safely managed sanitation?",
+      "user_prompt": "Ni asilimia ngapi ya Watanzania hutumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama?\n\nReference material (English)\nUN SDG database (SH_SAN_SAFE). safely managed sanitation in Tanzania. 28.46079254% in 2024."
+    },
+    {
+      "id": "q-071",
+      "domain": "infrastructure",
+      "country": "Tanzania",
+      "question_sw": "Mradi wa \"Central Transport Corridor Project\" nchini Tanzania ulipewa daraja gani?",
+      "question_en": "How was the Central Transport Corridor Project in Tanzania rated?",
+      "user_prompt": "Mradi wa \"Central Transport Corridor Project\" nchini Tanzania ulipewa daraja gani?\n\nReference material (English)\nWorld Bank report 12633736. Tanzania - Central Transport Corridor Project. Ratings for the Central Transport Corridor Project for Tanzania were as follows: outcomes were moderately satisfactory, the risk to development outcome was substantial, the Bank performance was moderately satisfactory, and the Borrower perf Some lessons learned included: the monitoring and evaluation framework should be comprehensive and indicative, showing the path to the project development objectives. The output and intermediate indicators should closely link and be fully reflective to outcome indicators so that the project progress could be closely monitored, correct actions could be adopted when necessary."
+    },
+    {
+      "id": "q-079",
+      "domain": "infrastructure",
+      "country": "Kenya",
+      "question_sw": "Ni asilimia ngapi ya Wakenya hutumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama, na mfuko wa \"Urban Water and Sanitation OBA Fund\" ulifanyaje?",
+      "question_en": "What share of Kenyans use safely managed sanitation, and how did the Urban Water and Sanitation OBA Fund perform?",
+      "user_prompt": "Ni asilimia ngapi ya Wakenya hutumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama, na mfuko wa \"Urban Water and Sanitation OBA Fund\" ulifanyaje?\n\nReference material (English)\nUN SDG database (SH_SAN_SAFE). safely managed sanitation in Kenya. 35.82696533% in 2024.\nWorld Bank report 33129276. Kenya - Urban Water and Sanitation OBA Fund for Low Income Areas Project. Ratings for the Urban Water and Sanitation Output Based Aid (OBA) Fund for Low Income Areas Project for Kenya were as follows: outcome and Bank performance was satisfactory and monitoring and evaluation (M and E) quality was substantial. Some lessons learned included: in delivering water supply and sanitation services to low-income urban areas through a blended finance model, the project supported the World Bank’s maximizing finance for development (MFD) and private capital A legal and regulatory framework that supports financially sound autonomous utilities is essential for attracting private capital to the sector."
+    },
+    {
+      "id": "q-082",
+      "domain": "poverty",
+      "country": "Kenya",
+      "question_sw": "Ni asilimia ngapi ya Wakenya wanaishi chini ya mstari wa umaskini wa kimataifa kulingana na data ya hivi karibuni?",
+      "question_en": "What share of Kenyans live below the international poverty line, according to the latest data?",
+      "user_prompt": "Ni asilimia ngapi ya Wakenya wanaishi chini ya mstari wa umaskini wa kimataifa kulingana na data ya hivi karibuni?\n\nReference material (English)\nUN SDG database (SI_POV_DAY1). below international poverty line in Kenya. 45.5% in 2022."
+    },
+    {
+      "id": "q-083",
+      "domain": "poverty",
+      "country": "Tanzania",
+      "question_sw": "Ni asilimia ngapi ya Watanzania wanaishi chini ya mstari wa umaskini wa kitaifa?",
+      "question_en": "What share of Tanzanians live below the national poverty line?",
+      "user_prompt": "Ni asilimia ngapi ya Watanzania wanaishi chini ya mstari wa umaskini wa kitaifa?\n\nReference material (English)\nUN SDG database (SI_POV_NAHC). below national poverty line in Tanzania. 26.4% in 2018."
+    },
+    {
+      "id": "q-092",
+      "domain": "poverty",
+      "country": "Kenya",
+      "question_sw": "Ni mafunzo gani yaliripotiwa na mradi wa \"Cash Transfer for Orphans and Vulnerable Children\" nchini Kenya?",
+      "question_en": "What lessons did the Cash Transfer for Orphans and Vulnerable Children project in Kenya report?",
+      "user_prompt": "Ni mafunzo gani yaliripotiwa na mradi wa \"Cash Transfer for Orphans and Vulnerable Children\" nchini Kenya?\n\nReference material (English)\nWorld Bank report 31205928. Kenya - Cash Transfer for Orphans and Vulnerable Children Project. Ratings of Cash Transfer (CT) for Orphans and Vulnerable Children Project for Kenya were as follows: outcome was satisfactory, Bank performance was satisfactory, and monitoring and evaluation quality was substantial. Some of the lessons learned include: (i) A good design at preparation that takes into account lessons from other similar operations inside and outside the country is important. However, continuous investments in upgrading and improving delivery systems is equally critical to ensure effective implementation; (ii) Involving community representatives in the targeting processes for CTs increases ownership and communit"
+    },
+    {
+      "id": "q-098",
+      "domain": "poverty",
+      "country": "Tanzania",
+      "question_sw": "Watanzania wangapi wanapokea msaada wa kijamii, na mradi wa \"Productive Social Safety Net\" ulifanyaje?",
+      "question_en": "How many Tanzanians receive social assistance, and how did the Productive Social Safety Net Project perform?",
+      "user_prompt": "Watanzania wangapi wanapokea msaada wa kijamii, na mradi wa \"Productive Social Safety Net\" ulifanyaje?\n\nReference material (English)\nUN SDG database (SI_COV_SOCAST). social assistance coverage in Tanzania. 11% in 2014.\nWorld Bank report 40103707. Tanzania - Second Phase of the Productive Social Safety Net Project : Additional Financing\n. Ratings of the Tanzania Productive Social Safety Net Project II for United Republic of Tanzania were as follows: outcome was satisfactory; Bank performance was satisfactory; M&E quality was substantial. Lessons and recommendations are as follows. First, secure the full financing architecture before approval to ensure continuity of benefits and incentivize domestic ownership; for large, multi-year social protection programs, consider a Multiphase Programmatic Approach to reduce gaps "
+    }
+  ]
+}

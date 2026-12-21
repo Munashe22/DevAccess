@@ -1,0 +1,3650 @@
+{
+ "pulled_at": "2026-10-28T04:43:15.908519+00:00",
+ "sdg": {
+  "SH_STA_MORT:Tanzania": {
+   "series": "SH_STA_MORT",
+   "country": "Tanzania",
+   "filters": {},
+   "n_rows_returned": 24,
+   "values": [
+    {
+     "year": 2000,
+     "value": 567.50587,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2001,
+     "value": 492.57694,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2002,
+     "value": 453.54429,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2003,
+     "value": 396.89093,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2004,
+     "value": 365.3352,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2005,
+     "value": 349.69717,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2006,
+     "value": 365.83221,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2007,
+     "value": 452.76937,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2008,
+     "value": 510.533,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2009,
+     "value": 501.78204,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2010,
+     "value": 486.04611,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2011,
+     "value": 474.61393,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2012,
+     "value": 447.9779,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2013,
+     "value": 479.06785,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2014,
+     "value": 453.59561,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2015,
+     "value": 433.19211,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2016,
+     "value": 395.54966,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2017,
+     "value": 345.29482,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2018,
+     "value": 318.9423,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2019,
+     "value": 291.67755,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2020,
+     "value": 159.85126,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2021,
+     "value": 162.14062,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2022,
+     "value": 151.65302,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2023,
+     "value": 275.84379,
+     "units": "PER_100000_LIVE_BIRTHS"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "maternal mortality ratio"
+  },
+  "SH_STA_MORT:Kenya": {
+   "series": "SH_STA_MORT",
+   "country": "Kenya",
+   "filters": {},
+   "n_rows_returned": 24,
+   "values": [
+    {
+     "year": 2000,
+     "value": 445.12015,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2001,
+     "value": 433.37642,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2002,
+     "value": 436.41866,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2003,
+     "value": 428.75281,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2004,
+     "value": 426.03902,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2005,
+     "value": 433.57038,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2006,
+     "value": 449.63442,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2007,
+     "value": 474.91814,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2008,
+     "value": 483.96396,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2009,
+     "value": 498.30713,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2010,
+     "value": 498.38003,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2011,
+     "value": 494.75072,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2012,
+     "value": 496.62397,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2013,
+     "value": 485.11647,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2014,
+     "value": 471.91453,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2015,
+     "value": 453.38932,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2016,
+     "value": 440.93398,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2017,
+     "value": 427.55692,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2018,
+     "value": 427.99848,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2019,
+     "value": 414.88359,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2020,
+     "value": 421.1587,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2021,
+     "value": 420.85372,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2022,
+     "value": 388.4454,
+     "units": "PER_100000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2023,
+     "value": 378.79578,
+     "units": "PER_100000_LIVE_BIRTHS"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "maternal mortality ratio"
+  },
+  "SH_DYN_MORT:Tanzania": {
+   "series": "SH_DYN_MORT",
+   "country": "Tanzania",
+   "filters": {
+    "Sex": "BOTHSEX"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 128.0475206,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2001,
+     "value": 120.2536618,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2002,
+     "value": 112.3936302,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2003,
+     "value": 104.9970682,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2004,
+     "value": 98.34495859,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2005,
+     "value": 92.18630884,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2006,
+     "value": 86.69658632,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2007,
+     "value": 81.26183234,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2008,
+     "value": 76.61991613,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2009,
+     "value": 71.98535354,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2010,
+     "value": 68.15936621,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2011,
+     "value": 64.58941065,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2012,
+     "value": 61.66687267,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2013,
+     "value": 59.03146621,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2014,
+     "value": 56.32685184,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2015,
+     "value": 54.29033831,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2016,
+     "value": 52.01566904,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2017,
+     "value": 49.80025332,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2018,
+     "value": 47.59264903,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2019,
+     "value": 45.55940926,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2020,
+     "value": 43.75678936,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2021,
+     "value": 41.72426845,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2022,
+     "value": 40.11449654,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2023,
+     "value": 38.48650169,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2024,
+     "value": 36.99925027,
+     "units": "PER_1000_LIVE_BIRTHS"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "under-5 mortality rate"
+  },
+  "SH_DYN_MORT:Kenya": {
+   "series": "SH_DYN_MORT",
+   "country": "Kenya",
+   "filters": {
+    "Sex": "BOTHSEX"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 95.19243149,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2001,
+     "value": 90.52104856,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2002,
+     "value": 85.64291009,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2003,
+     "value": 80.83480545,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2004,
+     "value": 76.09869758,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2005,
+     "value": 71.19500815,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2006,
+     "value": 66.84906137,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2007,
+     "value": 62.90701741,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2008,
+     "value": 57.97105134,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2009,
+     "value": 55.19503287,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2010,
+     "value": 53.14315713,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2011,
+     "value": 51.67127016,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2012,
+     "value": 50.66404077,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2013,
+     "value": 49.44151143,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2014,
+     "value": 48.28294884,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2015,
+     "value": 46.78631485,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2016,
+     "value": 45.46179092,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2017,
+     "value": 44.72295955,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2018,
+     "value": 43.67677519,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2019,
+     "value": 42.70811138,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2020,
+     "value": 42.09492585,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2021,
+     "value": 41.29701685,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2022,
+     "value": 40.54448683,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2023,
+     "value": 39.62486532,
+     "units": "PER_1000_LIVE_BIRTHS"
+    },
+    {
+     "year": 2024,
+     "value": 38.84781015,
+     "units": "PER_1000_LIVE_BIRTHS"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "under-5 mortality rate"
+  },
+  "SH_ACS_DTP3:Tanzania": {
+   "series": "SH_ACS_DTP3",
+   "country": "Tanzania",
+   "filters": {},
+   "n_rows_returned": 25,
+   "values": [
+    {
+     "year": 2000,
+     "value": 79.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 87.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 89.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 95.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 95.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 90.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 90.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 83.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 86.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 85.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 91.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 90.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 92.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 91.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 97.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 96.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 92.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 90.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 89.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 91.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 91.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 86.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 87.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 83.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 83.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "DTP3 immunization coverage"
+  },
+  "SH_ACS_DTP3:Kenya": {
+   "series": "SH_ACS_DTP3",
+   "country": "Kenya",
+   "filters": {},
+   "n_rows_returned": 25,
+   "values": [
+    {
+     "year": 2000,
+     "value": 82.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 80.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 84.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 73.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 73.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 76.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 80.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 81.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 88.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 88.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 90.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 96.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 94.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 87.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 92.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 89.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 88.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 81.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 91.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 93.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 93.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 95.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 94.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 93.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 91.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "DTP3 immunization coverage"
+  },
+  "SH_HIV_INCD:Tanzania": {
+   "series": "SH_HIV_INCD",
+   "country": "Tanzania",
+   "filters": {
+    "Sex": "BOTHSEX",
+    "Age": "15-49"
+   },
+   "n_rows_returned": 325,
+   "values": [
+    {
+     "year": 2000,
+     "value": 5.16046,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2001,
+     "value": 4.82385,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2002,
+     "value": 4.63527,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2003,
+     "value": 4.39401,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2004,
+     "value": 4.11504,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2005,
+     "value": 3.9566,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2006,
+     "value": 3.76665,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2007,
+     "value": 3.48321,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2008,
+     "value": 3.32509,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2009,
+     "value": 3.42393,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2010,
+     "value": 3.39413,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2011,
+     "value": 3.47431,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2012,
+     "value": 3.36318,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2013,
+     "value": 3.24191,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2014,
+     "value": 3.1509,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2015,
+     "value": 3.03024,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2016,
+     "value": 3.10083,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2017,
+     "value": 2.94909,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2018,
+     "value": 2.83751,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2019,
+     "value": 2.59345,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2020,
+     "value": 2.1829,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2021,
+     "value": 2.00003,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2022,
+     "value": 1.73881,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2023,
+     "value": 1.48513,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2024,
+     "value": 1.13294,
+     "units": "PER_1000_UNINFECTED_POP"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "new HIV infections, ages 15-49"
+  },
+  "SH_HIV_INCD:Kenya": {
+   "series": "SH_HIV_INCD",
+   "country": "Kenya",
+   "filters": {
+    "Sex": "BOTHSEX",
+    "Age": "15-49"
+   },
+   "n_rows_returned": 325,
+   "values": [
+    {
+     "year": 2000,
+     "value": 6.00264,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2001,
+     "value": 5.4047,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2002,
+     "value": 4.87643,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2003,
+     "value": 4.49089,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2004,
+     "value": 4.12461,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2005,
+     "value": 3.8369,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2006,
+     "value": 3.55064,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2007,
+     "value": 3.28683,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2008,
+     "value": 3.06987,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2009,
+     "value": 2.836,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2010,
+     "value": 2.58628,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2011,
+     "value": 2.3094,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2012,
+     "value": 2.03376,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2013,
+     "value": 1.81292,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2014,
+     "value": 1.59251,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2015,
+     "value": 1.37248,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2016,
+     "value": 1.13987,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2017,
+     "value": 0.95572,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2018,
+     "value": 0.82779,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2019,
+     "value": 0.78659,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2020,
+     "value": 0.73865,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2021,
+     "value": 0.69139,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2022,
+     "value": 0.65761,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2023,
+     "value": 0.56203,
+     "units": "PER_1000_UNINFECTED_POP"
+    },
+    {
+     "year": 2024,
+     "value": 0.52579,
+     "units": "PER_1000_UNINFECTED_POP"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "new HIV infections, ages 15-49"
+  },
+  "SH_STA_BRTC:Tanzania": {
+   "series": "SH_STA_BRTC",
+   "country": "Tanzania",
+   "filters": {},
+   "n_rows_returned": 5,
+   "values": [
+    {
+     "year": 2005,
+     "value": 43.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 48.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 59.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 63.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 85.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "births attended by skilled staff"
+  },
+  "SH_STA_BRTC:Kenya": {
+   "series": "SH_STA_BRTC",
+   "country": "Kenya",
+   "filters": {},
+   "n_rows_returned": 6,
+   "values": [
+    {
+     "year": 2000,
+     "value": 42.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 41.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 43.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 61.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 70.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 89.3,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "health",
+   "label": "births attended by skilled staff"
+  },
+  "SI_POV_DAY1:Tanzania": {
+   "series": "SI_POV_DAY1",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA",
+    "Sex": "BOTHSEX",
+    "Age": "ALLAGE"
+   },
+   "n_rows_returned": 19,
+   "values": [
+    {
+     "year": 1991,
+     "value": 73.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2000,
+     "value": 86.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 61.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 51.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 51.3,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "poverty",
+   "label": "below international poverty line"
+  },
+  "SI_POV_DAY1:Kenya": {
+   "series": "SI_POV_DAY1",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA",
+    "Sex": "BOTHSEX",
+    "Age": "ALLAGE"
+   },
+   "n_rows_returned": 43,
+   "values": [
+    {
+     "year": 1992,
+     "value": 32.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1994,
+     "value": 32.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1997,
+     "value": 32.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 44.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 37.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 44.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 46.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 45.5,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "poverty",
+   "label": "below international poverty line"
+  },
+  "SI_POV_NAHC:Tanzania": {
+   "series": "SI_POV_NAHC",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 5,
+   "values": [
+    {
+     "year": 1991,
+     "value": 38.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2000,
+     "value": 35.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 34.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 28.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 26.4,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "poverty",
+   "label": "below national poverty line"
+  },
+  "SI_POV_NAHC:Kenya": {
+   "series": "SI_POV_NAHC",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 8,
+   "values": [
+    {
+     "year": 1992,
+     "value": 57.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1994,
+     "value": 40.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1997,
+     "value": 52.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 46.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 36.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 42.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 38.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 39.8,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "poverty",
+   "label": "below national poverty line"
+  },
+  "SI_COV_SOCAST:Tanzania": {
+   "series": "SI_COV_SOCAST",
+   "country": "Tanzania",
+   "filters": {
+    "Quantile": "_T"
+   },
+   "n_rows_returned": 8,
+   "values": [
+    {
+     "year": 2008,
+     "value": 9.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 16.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 19.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 11.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "poverty",
+   "label": "social assistance coverage"
+  },
+  "SI_COV_SOCAST:Kenya": {
+   "series": "SI_COV_SOCAST",
+   "country": "Kenya",
+   "filters": {
+    "Quantile": "_T"
+   },
+   "n_rows_returned": 6,
+   "values": [
+    {
+     "year": 2005,
+     "value": 20.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 26.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 5.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "poverty",
+   "label": "social assistance coverage"
+  },
+  "SH_H2O_SAFE:Tanzania": {
+   "series": "SH_H2O_SAFE",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 1.283958435,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 1.320755124,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 1.358354926,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 1.408219337,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 2.14076376,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 2.925730228,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 4.032494545,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 5.610234737,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 7.295202255,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 9.086988449,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 10.98666954,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 12.99389744,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 15.10941505,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 17.3326683,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 19.60310555,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 21.03910255,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 22.5149765,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 24.02912712,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 25.57936668,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 27.16330147,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 28.56866074,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 29.26124954,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 29.95175934,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 30.63973236,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 31.3253994,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "safely managed drinking water"
+  },
+  "SH_H2O_SAFE:Kenya": {
+   "series": "SH_H2O_SAFE",
+   "country": "Kenya",
+   "filters": {},
+   "n_rows_returned": 0,
+   "values": [],
+   "gap": true,
+   "domain": "infrastructure",
+   "label": "safely managed drinking water"
+  },
+  "SP_ACS_BSRVH2O:Tanzania": {
+   "series": "SP_ACS_BSRVH2O",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 28.61153221,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 29.86776161,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 31.12412643,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 32.47579956,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 33.94711685,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 35.42835236,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 36.91950607,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 38.41959763,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 39.92905807,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 41.44548798,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 42.97022247,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 44.50135422,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 46.03922653,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 47.58197021,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 49.12777328,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 50.67616653,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 52.22585678,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 53.77681351,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 55.32818604,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 56.87874603,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 58.42887115,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 59.97698975,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 61.52310181,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 63.06608963,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 64.60596466,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "basic drinking water"
+  },
+  "SP_ACS_BSRVH2O:Kenya": {
+   "series": "SP_ACS_BSRVH2O",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 45.3600235,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 46.23004913,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 47.09798431,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 47.96372223,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 48.82714844,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 49.68723297,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 50.54483032,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 51.39982605,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 52.25211716,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 53.10072708,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 53.94644165,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 54.79127884,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 55.63460922,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 56.47706223,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 57.31760025,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 58.15642548,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 58.99333191,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 59.82810211,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 60.66090393,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 61.49076462,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 62.3182106,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 63.14266968,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 63.9642601,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 64.7820816,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 65.59659576,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "basic drinking water"
+  },
+  "SH_SAN_SAFE:Tanzania": {
+   "series": "SH_SAN_SAFE",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 2.923578739,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 4.145267963,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 5.367612362,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 6.614067554,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 7.878625393,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 9.142228127,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 10.40558434,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 11.66917133,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 12.93386841,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 14.13439846,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 15.21349716,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 16.31777763,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 17.29179764,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 18.17171097,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 19.05814362,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 19.95197105,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 20.85380173,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 21.76467133,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 22.6853466,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 23.61644936,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 24.55919838,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 25.51406479,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 26.48213387,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 27.46401024,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 28.46079254,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "safely managed sanitation"
+  },
+  "SH_SAN_SAFE:Kenya": {
+   "series": "SH_SAN_SAFE",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 20.20280457,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 20.82589912,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 21.49199295,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 22.15878677,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 22.82622147,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 23.49428558,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 24.16287613,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 24.83193207,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 25.46551323,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 26.09280777,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 26.7178936,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 27.34164619,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 27.96395683,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 28.58457184,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 29.2034359,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 29.82033539,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 30.51572227,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 31.21276665,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 31.90626907,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 32.59701157,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 33.28705597,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 33.97623444,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 34.66365051,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 35.24742126,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 35.82696533,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "safely managed sanitation"
+  },
+  "EG_ACS_ELEC:Tanzania": {
+   "series": "EG_ACS_ELEC",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 8.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 9.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 10.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 11.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 11.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 13.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 14.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 15.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 11.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 11.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 14.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 14.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 15.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 16.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 23.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 26.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 32.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 32.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 34.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 37.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 39.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 42.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 45.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 48.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 52.4,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "access to electricity"
+  },
+  "EG_ACS_ELEC:Kenya": {
+   "series": "EG_ACS_ELEC",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA"
+   },
+   "n_rows_returned": 75,
+   "values": [
+    {
+     "year": 2000,
+     "value": 15.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 17.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 18.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 16.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 22.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 24.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 26.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 28.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 30.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 23.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 19.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 36.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 38.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 40.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 36.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 41.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 53.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 55.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 61.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 69.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 71.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 76.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 76.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 76.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 77.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "access to electricity"
+  },
+  "EG_FEC_RNEW:Tanzania": {
+   "series": "EG_FEC_RNEW",
+   "country": "Tanzania",
+   "filters": {},
+   "n_rows_returned": 34,
+   "values": [
+    {
+     "year": 1990,
+     "value": 93.31,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1991,
+     "value": 93.58,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1992,
+     "value": 93.72,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1993,
+     "value": 94.13,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1994,
+     "value": 95.19,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1995,
+     "value": 93.35,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1996,
+     "value": 92.11,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1997,
+     "value": 92.67,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1998,
+     "value": 93.12,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1999,
+     "value": 94.21,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2000,
+     "value": 93.65,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 93.11,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 92.41,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 92.37,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 91.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 90.34,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 89.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 90.57,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 90.31,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 90.96,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 89.41,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 87.63,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 85.25,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 84.47,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 84.72,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 83.04,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 81.76,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 82.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 81.36,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 80.84,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 81.89,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 79.61,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 78.05,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 78.06,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "renewable share of final energy"
+  },
+  "EG_FEC_RNEW:Kenya": {
+   "series": "EG_FEC_RNEW",
+   "country": "Kenya",
+   "filters": {},
+   "n_rows_returned": 34,
+   "values": [
+    {
+     "year": 1990,
+     "value": 76.58,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1991,
+     "value": 77.88,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1992,
+     "value": 78.43,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1993,
+     "value": 79.15,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1994,
+     "value": 79.36,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1995,
+     "value": 78.15,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1996,
+     "value": 77.22,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1997,
+     "value": 78.08,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1998,
+     "value": 77.87,
+     "units": "PERCENT"
+    },
+    {
+     "year": 1999,
+     "value": 77.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2000,
+     "value": 76.82,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2001,
+     "value": 78.38,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 78.93,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 81.79,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 80.53,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 79.49,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 78.06,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 78.62,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 78.64,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 76.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 74.71,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 75.39,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 76.81,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 75.46,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 73.27,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 70.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 69.53,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 69.25,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 68.94,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 68.33,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 69.32,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 67.81,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 68.29,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 68.6,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "infrastructure",
+   "label": "renewable share of final energy"
+  },
+  "SE_TOT_CPLR:Tanzania": {
+   "series": "SE_TOT_CPLR",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA",
+    "Sex": "BOTHSEX",
+    "Quantile": "_T",
+    "Education level": "PRIMAR"
+   },
+   "n_rows_returned": 648,
+   "values": [
+    {
+     "year": 2002,
+     "value": 59.70567,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 57.86576,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 71.18529,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 79.655,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 79.56451,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 74.04855,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 74.45085,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "education",
+   "label": "primary completion rate"
+  },
+  "SE_TOT_CPLR:Kenya": {
+   "series": "SE_TOT_CPLR",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA",
+    "Sex": "BOTHSEX",
+    "Quantile": "_T",
+    "Education level": "PRIMAR"
+   },
+   "n_rows_returned": 770,
+   "values": [
+    {
+     "year": 2000,
+     "value": 63.11,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 55.18279,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 78.43454,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 59.18861,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 84.14092,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 80.4322,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 77.74045,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 77.5458,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 85.32026,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 90.77656,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "education",
+   "label": "primary completion rate"
+  },
+  "SE_ADT_EDUCTRN:Tanzania": {
+   "series": "SE_ADT_EDUCTRN",
+   "country": "Tanzania",
+   "filters": {
+    "Sex": "BOTHSEX"
+   },
+   "n_rows_returned": 59,
+   "values": [
+    {
+     "year": 2001,
+     "value": 9.27229,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 28.74464,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 0.84448,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 33.27848,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 1.42825,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 24.17505,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 0.65766,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "education",
+   "label": "adults in education or training"
+  },
+  "SE_ADT_EDUCTRN:Kenya": {
+   "series": "SE_ADT_EDUCTRN",
+   "country": "Kenya",
+   "filters": {
+    "Sex": "BOTHSEX"
+   },
+   "n_rows_returned": 45,
+   "values": [
+    {
+     "year": 2005,
+     "value": 21.66207,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 54.42302,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 20.66378,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 58.37259,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 20.91507,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "education",
+   "label": "adults in education or training"
+  },
+  "SE_PRE_PARTN:Tanzania": {
+   "series": "SE_PRE_PARTN",
+   "country": "Tanzania",
+   "filters": {
+    "Sex": "BOTHSEX"
+   },
+   "n_rows_returned": 54,
+   "values": [
+    {
+     "year": 2004,
+     "value": 28.56293,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 20.45003,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 21.14924,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 29.26727,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 40.7236,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 50.82098,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 49.23691,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 47.65775,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 44.03828,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 47.03839,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 56.45107,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 57.23752,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 56.80087,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 56.14775,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 58.11321,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 62.26182,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 64.93713,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 67.96568,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "education",
+   "label": "pre-primary participation"
+  },
+  "SE_PRE_PARTN:Kenya": {
+   "series": "SE_PRE_PARTN",
+   "country": "Kenya",
+   "filters": {
+    "Sex": "BOTHSEX"
+   },
+   "n_rows_returned": 30,
+   "values": [
+    {
+     "year": 2001,
+     "value": 47.40714,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 45.49507,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 47.39524,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 46.06953,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 45.7998,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 45.52892,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 46.171,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 43.42461,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 47.05388,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 92.1214,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "education",
+   "label": "pre-primary participation"
+  },
+  "AG_PRD_FIESMS:Tanzania": {
+   "series": "AG_PRD_FIESMS",
+   "country": "Tanzania",
+   "filters": {
+    "Location": "ALLAREA",
+    "Sex": "BOTHSEX",
+    "Age": "ALLAGE"
+   },
+   "n_rows_returned": 33,
+   "values": [
+    {
+     "year": 2015,
+     "value": 48.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 55.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 56.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 56.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 56.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 57.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 58.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 58.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 58.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 57.0,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "agriculture",
+   "label": "moderate or severe food insecurity"
+  },
+  "AG_PRD_FIESMS:Kenya": {
+   "series": "AG_PRD_FIESMS",
+   "country": "Kenya",
+   "filters": {
+    "Location": "ALLAREA",
+    "Sex": "BOTHSEX",
+    "Age": "ALLAGE"
+   },
+   "n_rows_returned": 33,
+   "values": [
+    {
+     "year": 2015,
+     "value": 50.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 54.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 60.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 64.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 67.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 69.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 72.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 72.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 73.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 71.7,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "agriculture",
+   "label": "moderate or severe food insecurity"
+  },
+  "SN_ITK_DEFC:Tanzania": {
+   "series": "SN_ITK_DEFC",
+   "country": "Tanzania",
+   "filters": {},
+   "n_rows_returned": 25,
+   "values": [
+    {
+     "year": 2001,
+     "value": 32.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 33.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 32.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 31.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 28.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 27.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 25.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 25.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 24.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 23.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 22.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 21.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 21.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 21.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 21.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 22.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 22.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 23.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 23.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 23.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 23.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 21.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 20.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 19.1,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "agriculture",
+   "label": "prevalence of undernourishment"
+  },
+  "SN_ITK_DEFC:Kenya": {
+   "series": "SN_ITK_DEFC",
+   "country": "Kenya",
+   "filters": {},
+   "n_rows_returned": 25,
+   "values": [
+    {
+     "year": 2001,
+     "value": 31.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2002,
+     "value": 33.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2003,
+     "value": 34.5,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2004,
+     "value": 31.7,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2005,
+     "value": 28.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2006,
+     "value": 26.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2007,
+     "value": 27.1,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2008,
+     "value": 27.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2009,
+     "value": 24.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2010,
+     "value": 22.3,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2011,
+     "value": 20.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2012,
+     "value": 19.9,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2013,
+     "value": 19.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2014,
+     "value": 19.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2015,
+     "value": 21.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2016,
+     "value": 23.0,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2017,
+     "value": 24.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2018,
+     "value": 24.6,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2019,
+     "value": 25.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2020,
+     "value": 28.8,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2021,
+     "value": 33.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2022,
+     "value": 36.2,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2023,
+     "value": 36.4,
+     "units": "PERCENT"
+    },
+    {
+     "year": 2024,
+     "value": 34.9,
+     "units": "PERCENT"
+    }
+   ],
+   "gap": false,
+   "domain": "agriculture",
+   "label": "prevalence of undernourishment"
+  }
+ },
+ "cckp": {
+  "TZA:pr": {
+   "code": "TZA",
+   "country": "Tanzania",
+   "region": "national",
+   "variable": "pr",
+   "label": "mean monthly rainfall (mm)",
+   "period": "1991-2020 average",
+   "months": {
+    "01": 169.62,
+    "02": 140.99,
+    "03": 175.82,
+    "04": 138.54,
+    "05": 49.82,
+    "06": 12.52,
+    "07": 8.2,
+    "08": 14,
+    "09": 18.81,
+    "10": 47.76,
+    "11": 104.69,
+    "12": 164.03
+   }
+  },
+  "TZA:tas": {
+   "code": "TZA",
+   "country": "Tanzania",
+   "region": "national",
+   "variable": "tas",
+   "label": "mean monthly temperature (C)",
+   "period": "1991-2020 average",
+   "months": {
+    "01": 23.27,
+    "02": 23.46,
+    "03": 23.23,
+    "04": 22.61,
+    "05": 22.24,
+    "06": 21.35,
+    "07": 20.89,
+    "08": 21.78,
+    "09": 23.05,
+    "10": 24.02,
+    "11": 24.03,
+    "12": 23.5
+   }
+  },
+  "KEN:pr": {
+   "code": "KEN",
+   "country": "Kenya",
+   "region": "national",
+   "variable": "pr",
+   "label": "mean monthly rainfall (mm)",
+   "period": "1991-2020 average",
+   "months": {
+    "01": 35.73,
+    "02": 24.16,
+    "03": 59.38,
+    "04": 108.83,
+    "05": 75.35,
+    "06": 42.37,
+    "07": 42.28,
+    "08": 44.6,
+    "09": 32.85,
+    "10": 66.38,
+    "11": 106.43,
+    "12": 62.68
+   }
+  },
+  "KEN:tas": {
+   "code": "KEN",
+   "country": "Kenya",
+   "region": "national",
+   "variable": "tas",
+   "label": "mean monthly temperature (C)",
+   "period": "1991-2020 average",
+   "months": {
+    "01": 25.91,
+    "02": 26.76,
+    "03": 26.93,
+    "04": 25.95,
+    "05": 25.34,
+    "06": 24.52,
+    "07": 23.77,
+    "08": 24,
+    "09": 24.9,
+    "10": 25.43,
+    "11": 24.83,
+    "12": 25.19
+   }
+  },
+  "TZA.25748359:pr": {
+   "code": "TZA.25748359",
+   "country": "Tanzania",
+   "region": "Dodoma",
+   "variable": "pr",
+   "label": "mean monthly rainfall (mm)",
+   "period": "1991-2020 average",
+   "months": {
+    "01": 125.6,
+    "02": 98.5,
+    "03": 109.31,
+    "04": 65.73,
+    "05": 18.64,
+    "06": 3.14,
+    "07": 2.22,
+    "08": 2.7,
+    "09": 2.24,
+    "10": 9.26,
+    "11": 38.74,
+    "12": 97.32
+   }
+  },
+  "TZA.25748359:tas": {
+   "code": "TZA.25748359",
+   "country": "Tanzania",
+   "region": "Dodoma",
+   "variable": "tas",
+   "label": "mean monthly temperature (C)",
+   "period": "1991-2020 average",
+   "months": {
+    "01": 23.33,
+    "02": 23.44,
+    "03": 23.26,
+    "04": 22.68,
+    "05": 21.86,
+    "06": 20.44,
+    "07": 19.67,
+    "08": 20.51,
+    "09": 21.91,
+    "10": 23.42,
+    "11": 24.24,
+    "12": 23.94
+   }
+  }
+ }
+}

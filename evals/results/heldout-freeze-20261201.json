@@ -1,0 +1,124 @@
+{
+  "frozen_at_utc": "2026-12-01T05:59:33.151949+00:00",
+  "code_base_commit": "5c9d144e20cb36c9e70654d482e2ff47d1371cb2",
+  "workspace_file_sha256": {
+    "evals/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evals/baseline.py": "be885a0c2f354295943a01da217a07faac9087828ebbfa0720847d10f9bf37a7",
+    "evals/builders/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "evals/builders/build_eval_set.py": "c7212839fa75bb9b3b16dab0704d9d5028f7ab88d2e647042b5326b624cec1be",
+    "evals/builders/fetch_report_texts.py": "8a071df62fda82ee676c7ebb0e0e0c62b2f42a334a2106d0d7dc02a611abede8",
+    "evals/builders/freeze_catalogue.py": "2d5b315ef04942e9baeb382129b38313ccedb7753f7ae2b7aec4f588c2c1f90d",
+    "evals/builders/pull_data.py": "ca6b642bf635364be2421b90481cc8064523db8e871db5a67b75341ead5e12ef",
+    "evals/builders/pull_documents.py": "c2fb8ef276d67396360cc147991c14953d5f58ecbfd0fcc189b22d2a25c8a6e2",
+    "evals/builders/review_swahili.py": "d4eb7161eeff602a75f0e682dd40e633a421cb5faddbfc6ea3c840f4235b3b41",
+    "evals/builders/seed_items.py": "88db456c3c097137a4a58cc790753073b442ec0aa55eca15278c46163c47df81",
+    "evals/check_frozen_sources.py": "2db33fe56c6500625802276a23c10dfbaa0d0416db48af70a84e486d7a2e0ce6",
+    "evals/compare.py": "90e723b1187bd479b953d2b791657cf3502ca9c6228f193333f62abc34e68f67",
+    "evals/data_scoring.py": "fd387ed4bf01e05e3b6b68e55a4a07685f0e2c90fa973d6272d05a54e88c9f6b",
+    "evals/evidence_scoring.py": "07124fbe1127e1464cd6c2ca841b62bfb0496ffa7974daaeeeaa01afa55446f5",
+    "evals/harness.py": "69da5eb73e92c597925e521d7beaee8cc1de9d1bbd5990b5b44f957993171f3d",
+    "evals/judge.py": "f86581e957285d4275f4507eb64c8b7004b94fdbaaaa11c407edd04680df2bf0",
+    "evals/pilot.py": "c3a688e8e1d0d85c9596c1e3331fe875fcf1e96eae3f7ce7f1e7042188314258",
+    "evals/schema.py": "99773d031b76ec54c20ebf0047a8cd705c841e84f97dea18f5e1e71d64586a46",
+    "evals/snapshot.py": "85d717f972e638ec5b8b1d898f0a31ae7e67f3b26f0d426760c931403968ef36",
+    "evals/system_scoring.py": "c20e40dbddc102916873239f3e65785505810e55c086c494cdfdc310a56be331",
+    "pyproject.toml": "3d7ab1fc0994f31845038d347d88849fbfb6304ab6cf62b472f7cb1443a7f473",
+    "src/devaccess/__init__.py": "c52c4885f3d347f053aa9621286c56234e10a9dc7f4a023aed06cc5e005bf08d",
+    "src/devaccess/agents/__init__.py": "6c28e44a0a6c15989309dc0ba33b9288072b2e768e3382bc0eb7d91f63d4d2b8",
+    "src/devaccess/agents/answer_generation.py": "ba59ff4f6fc585d7a9f428a7a78401c75b1f71011dfb0b99f212cba140a0dbe0",
+    "src/devaccess/agents/contracts.py": "f23e631bb89bfb2ab1355ca36c390cd3236d1f59614a6899889cd514a03b388f",
+    "src/devaccess/agents/data_agent.py": "64f376b3aab93c941d014081e8fa7ca8e86dc77353d90c11979cad1d077d11fb",
+    "src/devaccess/agents/evidence_agent.py": "6a36898fc5a9ab6cb2dbb39b6bd46e295115e57b70d0827e40c039cac632d72d",
+    "src/devaccess/agents/loop.py": "f3f1dc3188bfc2425edcf5abc346e30b370dd8802af28c59f4d89a7932637d2e",
+    "src/devaccess/agents/model.py": "0f4a5fd602a6844952006f873e36edd855d08e6eb1785f88da53fb6dd08b2b0d",
+    "src/devaccess/agents/query_agent.py": "bc0cd778e7411b7e8184988aef9a51d5b1579f7e2e2d0fee008d89ef784f05bf",
+    "src/devaccess/agents/supervisor.py": "6fbb3f67669964e3e4a628f41c0ed51501ec08478ee1a7d1c6d521c7ac6dea24",
+    "src/devaccess/agents/verification_agent.py": "3013becc72bd0776d16f3c76308561d80cb8006dbbaacab7c7b7bb12a35ff633",
+    "src/devaccess/main.py": "f6ff1a0638acfb4f408879f763ca63a2c7fce4353d27a9b899304dbacf487ee2",
+    "src/devaccess/retrieval/__init__.py": "ddcc4a7bc3cfa210f89da1af3ee93b53cbc373832b4d17568337e3857b842dbf",
+    "src/devaccess/retrieval/chunking.py": "af83a988c803f5ecba6456e5ff8a61381eca1b64821baed581004e63175ed22b",
+    "src/devaccess/retrieval/embedder.py": "a6896af32e2a23da457925748b64030c274727594da6a91ee537db89a36fd03c",
+    "src/devaccess/retrieval/ranking.py": "63567853eba9676a7592d4401992c67984432545e6a5d61b6f8b2607e444b8de",
+    "src/devaccess/tools/__init__.py": "0260856624e67134d4c451decef8bdff318d5867cbfa537230379e386c5d38ef",
+    "src/devaccess/tools/catalogue_replay.py": "5fd663a4af975a2a63d3cda15bb459e32c1e94e8cc346b4fb781ab54bd6468c7",
+    "src/devaccess/tools/data.py": "484d0d460a88a858f13130e0c03653c12b2f40e1040392c44fc392dd653bf0bf",
+    "src/devaccess/tools/documents.py": "b00506123cc204a60fa6489a614380b890b9a858577411b898b0ddbdd710ed22",
+    "src/devaccess/tools/evidence_store.py": "f600c7654d1e7842a5284b67ec80e85176f71060a211faca4b0becf6b7f428cd",
+    "src/devaccess/tools/iati.py": "5ceccba371c2e3411ff7b312bf293ca97046893a12f7fb83853d481d8cde51f7",
+    "src/devaccess/tools/registry.py": "d1567572980333dbc7c9e28fc9937fed995b7abab89cf45e51251d2ce442b620",
+    "src/devaccess/tools/snapshot.py": "6b0519151f74c8f7ff7217d48ec2c7c7e95699fed43cefd3c24d8d767f0473c6",
+    "uv.lock": "e23c411f37f415d5e0e07de15e7ed622bbaed009a29d769a5e0f547a7c599c90"
+  },
+  "configuration": {
+    "model": "gemini/gemini-3.5-flash-lite",
+    "supervisor_route": "translated",
+    "max_iterations": 16,
+    "max_budget_usd": 0.05,
+    "workers": 4,
+    "model_max_rpm": 45,
+    "embedding_model": "BAAI/bge-m3",
+    "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "embedding_cache_size": 2048,
+    "confidence": 0.95,
+    "embedding_device": "cpu",
+    "embedding_batch_size": 16,
+    "omp_num_threads": 8,
+    "embedding_network": "offline",
+    "reasoning_effort": null,
+    "verification_reasoning_effort": null,
+    "gemini_temperature": 0.0,
+    "iati_enabled": false,
+    "source_replay": "catalogue",
+    "baseline_max_calls": {
+      "direct": 1,
+      "translation-rag": 2,
+      "multilingual-rag": 2
+    }
+  },
+  "runtime": {
+    "litellm": "1.106.6",
+    "sentence-transformers": "6.3.0",
+    "torch": "2.15.0",
+    "langgraph": "1.2.18",
+    "rank-bm25": "0.2.2",
+    "numpy": "2.5.5"
+  },
+  "dataset": {
+    "path": "evals/dataset/eval_set.jsonl",
+    "sha256": "387fe18fb63bad9549f6af854f992747d66e045e090335909eafd4471c8b2d53"
+  },
+  "source_snapshot": {
+    "file": "devaccess-sources-20261201.json.gz",
+    "sha256": "7c71d31fc2071c76a18de1d1a6ea7d67483b4acfb46c78f84218df2ca5e5a6bd",
+    "manifest": "evals/results/source-snapshot-catalogue-20261201.json"
+  },
+  "validation": {
+    "comparison": "evals/results/comparison-gemini-frozen-validation-20261201.json",
+    "comparison_sha256": "b7d3d2d7b8409a3599b5305747f2249266b63361059b17299b60f33eb30e7c15",
+    "source_coverage": "evals/results/source-coverage-validation-20261201.json",
+    "source_coverage_sha256": "56cc3f095bfae3cdfcff8a424cbd3f6a11dec53e6cd46dcc1dfd07de94090092",
+    "scores": {
+      "direct": {
+        "correct": 0,
+        "n": 50
+      },
+      "translation-rag": {
+        "correct": 40,
+        "n": 50
+      },
+      "multilingual-rag": {
+        "correct": 38,
+        "n": 50
+      },
+      "supervisor": {
+        "correct": 27,
+        "n": 50
+      }
+    }
+  },
+  "test": {
+    "single_rows_per_method": 50,
+    "supervisor_conversations": 15
+  },
+  "scoring": "Existing worker scorers and Supervisor context-token check. Keep every reference rainfall month."
+}

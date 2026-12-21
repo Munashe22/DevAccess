@@ -1,0 +1,148 @@
+{
+  "pilot_round": 1,
+  "reviewed_by": "Deng Akech",
+  "review_received_on": "2026-11-29",
+  "source_workbook": {
+    "name": "Swahili Pilot Review.xlsm",
+    "sheet": "Blind review",
+    "range": "A10:H69",
+    "sha256": "74d7d76e0ca9d62488be7a905d4c49766afb9041191b6c976d13a7ee31e17d9c"
+  },
+  "pilot_run": {
+    "path": "evals/results/swahili-pilot-round1-20261122.json",
+    "sha256": "e25d3d78baaa1766005372f32d53b0fe4c0d89484d6dcfb09afc17d829c33c91"
+  },
+  "questions": 20,
+  "reviewed_answers": 60,
+  "rating_scale": {
+    "minimum": 1,
+    "maximum": 5
+  },
+  "selected_answer_model": "gemini/gemini-3.5-flash-lite",
+  "selection_basis": "Highest mean on each of the two rated criteria on the same 20 questions",
+  "question_ids_with_score_below_five": [
+    "q-011"
+  ],
+  "models": [
+    {
+      "model": "gemini/gemini-3.5-flash-lite",
+      "n": 20,
+      "fluency_mean": 5,
+      "terminology_mean": 5,
+      "fluency_counts": {
+        "5": 20
+      },
+      "terminology_counts": {
+        "5": 20
+      },
+      "finish_reasons": {
+        "stop": 20
+      },
+      "prompt_tokens": 3602,
+      "completion_tokens": 1862,
+      "estimated_pilot_cost_usd": 0.0057356
+    },
+    {
+      "model": "openai/gpt-5.6-luna",
+      "n": 20,
+      "fluency_mean": 4.9,
+      "terminology_mean": 4.85,
+      "fluency_counts": {
+        "3": 1,
+        "5": 19
+      },
+      "terminology_counts": {
+        "2": 1,
+        "5": 19
+      },
+      "finish_reasons": {
+        "stop": 20
+      },
+      "prompt_tokens": 3513,
+      "completion_tokens": 1757,
+      "estimated_pilot_cost_usd": 0.002811
+    },
+    {
+      "model": "deepseek/deepseek-flash",
+      "n": 20,
+      "fluency_mean": 4.9,
+      "terminology_mean": 4.85,
+      "fluency_counts": {
+        "3": 1,
+        "5": 19
+      },
+      "terminology_counts": {
+        "2": 1,
+        "5": 19
+      },
+      "finish_reasons": {
+        "stop": 20
+      },
+      "prompt_tokens": 3553,
+      "completion_tokens": 2345,
+      "estimated_pilot_cost_usd": 0.0038799
+    }
+  ],
+  "ratings": [
+    {"response_id": "P001", "question_id": "q-003", "fluency": 5, "terminology": 5},
+    {"response_id": "P002", "question_id": "q-003", "fluency": 5, "terminology": 5},
+    {"response_id": "P003", "question_id": "q-003", "fluency": 5, "terminology": 5},
+    {"response_id": "P004", "question_id": "q-006", "fluency": 5, "terminology": 5},
+    {"response_id": "P005", "question_id": "q-006", "fluency": 5, "terminology": 5},
+    {"response_id": "P006", "question_id": "q-006", "fluency": 5, "terminology": 5},
+    {"response_id": "P007", "question_id": "q-011", "fluency": 3, "terminology": 2},
+    {"response_id": "P008", "question_id": "q-011", "fluency": 3, "terminology": 2},
+    {"response_id": "P009", "question_id": "q-011", "fluency": 5, "terminology": 5},
+    {"response_id": "P010", "question_id": "q-020", "fluency": 5, "terminology": 5},
+    {"response_id": "P011", "question_id": "q-020", "fluency": 5, "terminology": 5},
+    {"response_id": "P012", "question_id": "q-020", "fluency": 5, "terminology": 5},
+    {"response_id": "P013", "question_id": "q-023", "fluency": 5, "terminology": 5},
+    {"response_id": "P014", "question_id": "q-023", "fluency": 5, "terminology": 5},
+    {"response_id": "P015", "question_id": "q-023", "fluency": 5, "terminology": 5},
+    {"response_id": "P016", "question_id": "q-027", "fluency": 5, "terminology": 5},
+    {"response_id": "P017", "question_id": "q-027", "fluency": 5, "terminology": 5},
+    {"response_id": "P018", "question_id": "q-027", "fluency": 5, "terminology": 5},
+    {"response_id": "P019", "question_id": "q-032", "fluency": 5, "terminology": 5},
+    {"response_id": "P020", "question_id": "q-032", "fluency": 5, "terminology": 5},
+    {"response_id": "P021", "question_id": "q-032", "fluency": 5, "terminology": 5},
+    {"response_id": "P022", "question_id": "q-040", "fluency": 5, "terminology": 5},
+    {"response_id": "P023", "question_id": "q-040", "fluency": 5, "terminology": 5},
+    {"response_id": "P024", "question_id": "q-040", "fluency": 5, "terminology": 5},
+    {"response_id": "P025", "question_id": "q-045", "fluency": 5, "terminology": 5},
+    {"response_id": "P026", "question_id": "q-045", "fluency": 5, "terminology": 5},
+    {"response_id": "P027", "question_id": "q-045", "fluency": 5, "terminology": 5},
+    {"response_id": "P028", "question_id": "q-047", "fluency": 5, "terminology": 5},
+    {"response_id": "P029", "question_id": "q-047", "fluency": 5, "terminology": 5},
+    {"response_id": "P030", "question_id": "q-047", "fluency": 5, "terminology": 5},
+    {"response_id": "P031", "question_id": "q-051", "fluency": 5, "terminology": 5},
+    {"response_id": "P032", "question_id": "q-051", "fluency": 5, "terminology": 5},
+    {"response_id": "P033", "question_id": "q-051", "fluency": 5, "terminology": 5},
+    {"response_id": "P034", "question_id": "q-056", "fluency": 5, "terminology": 5},
+    {"response_id": "P035", "question_id": "q-056", "fluency": 5, "terminology": 5},
+    {"response_id": "P036", "question_id": "q-056", "fluency": 5, "terminology": 5},
+    {"response_id": "P037", "question_id": "q-063", "fluency": 5, "terminology": 5},
+    {"response_id": "P038", "question_id": "q-063", "fluency": 5, "terminology": 5},
+    {"response_id": "P039", "question_id": "q-063", "fluency": 5, "terminology": 5},
+    {"response_id": "P040", "question_id": "q-064", "fluency": 5, "terminology": 5},
+    {"response_id": "P041", "question_id": "q-064", "fluency": 5, "terminology": 5},
+    {"response_id": "P042", "question_id": "q-064", "fluency": 5, "terminology": 5},
+    {"response_id": "P043", "question_id": "q-071", "fluency": 5, "terminology": 5},
+    {"response_id": "P044", "question_id": "q-071", "fluency": 5, "terminology": 5},
+    {"response_id": "P045", "question_id": "q-071", "fluency": 5, "terminology": 5},
+    {"response_id": "P046", "question_id": "q-079", "fluency": 5, "terminology": 5},
+    {"response_id": "P047", "question_id": "q-079", "fluency": 5, "terminology": 5},
+    {"response_id": "P048", "question_id": "q-079", "fluency": 5, "terminology": 5},
+    {"response_id": "P049", "question_id": "q-082", "fluency": 5, "terminology": 5},
+    {"response_id": "P050", "question_id": "q-082", "fluency": 5, "terminology": 5},
+    {"response_id": "P051", "question_id": "q-082", "fluency": 5, "terminology": 5},
+    {"response_id": "P052", "question_id": "q-083", "fluency": 5, "terminology": 5},
+    {"response_id": "P053", "question_id": "q-083", "fluency": 5, "terminology": 5},
+    {"response_id": "P054", "question_id": "q-083", "fluency": 5, "terminology": 5},
+    {"response_id": "P055", "question_id": "q-092", "fluency": 5, "terminology": 5},
+    {"response_id": "P056", "question_id": "q-092", "fluency": 5, "terminology": 5},
+    {"response_id": "P057", "question_id": "q-092", "fluency": 5, "terminology": 5},
+    {"response_id": "P058", "question_id": "q-098", "fluency": 5, "terminology": 5},
+    {"response_id": "P059", "question_id": "q-098", "fluency": 5, "terminology": 5},
+    {"response_id": "P060", "question_id": "q-098", "fluency": 5, "terminology": 5}
+  ]
+}

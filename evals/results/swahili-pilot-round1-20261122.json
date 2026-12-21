@@ -1,0 +1,614 @@
+{
+  "settings": {
+    "config_sha256": "d1341250f11e110d9acb8cb30f14b3d3c0ed00f6c600aae77a4effb05f002f25",
+    "max_output_tokens": 256,
+    "reasoning_effort": {
+      "gemini/gemini-3.5-flash-lite": null,
+      "openai/gpt-5.6-luna": "none",
+      "deepseek/deepseek-flash": "none"
+    }
+  },
+  "started_at": "2026-11-23T02:42:28.845707+00:00",
+  "answers": [
+    {
+      "question_id": "q-003",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kwa wastani, Februari ndiyo mwezi mkavu zaidi nchini Kenya, ikiwa na mvua takriban **24.16 mm**, ikifuatiwa na Septemba (**32.85 mm**) na Januari (**35.73 mm**). Takwimu hizi zinatokana na wastani wa kitaifa wa 1991–2020 kutoka *World Bank Climate Change Knowledge Portal*.",
+      "prompt_tokens": 179,
+      "completion_tokens": 80,
+      "estimated_cost_usd": 0.0001318,
+      "finish_reason": "stop",
+      "response_id": "P001"
+    },
+    {
+      "question_id": "q-003",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na data ya wastani wa mvua kwa mwezi kutoka 1991 hadi 2020, miezi mikavu zaidi nchini Kenya kwa wastani ni Januari (mm 35.73), Februari (mm 24.16), na Septemba (mm 32.85). Vyanzo vya World Bank Climate Change Knowledge Portal havijataja miezi mingine zaidi ya hii kuwa na ukame mkubwa kama ilivyoelezwa.",
+      "prompt_tokens": 203,
+      "completion_tokens": 107,
+      "estimated_cost_usd": 0.0003284,
+      "finish_reason": "stop",
+      "response_id": "P002"
+    },
+    {
+      "question_id": "q-003",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kwa wastani wa mvua ya kila mwezi nchini Kenya (1991–2020), miezi mikavu zaidi ni Februari (24.16 mm), Seputemba (32.85 mm) na Januari (35.73 mm). Takwimu hizi zinatoka kwenye World Bank Climate Change Knowledge Portal.",
+      "prompt_tokens": 179,
+      "completion_tokens": 76,
+      "estimated_cost_usd": 0.0001449,
+      "finish_reason": "stop",
+      "response_id": "P003"
+    },
+    {
+      "question_id": "q-006",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (AG_PRD_FIESMS), asilimia 57 ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa mwaka 2024.",
+      "prompt_tokens": 127,
+      "completion_tokens": 52,
+      "estimated_cost_usd": 0.0001005,
+      "finish_reason": "stop",
+      "response_id": "P004"
+    },
+    {
+      "question_id": "q-006",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (AG_PRD_FIESMS), asilimia 57 ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa mnamo mwaka 2024. Chanzo hiki hakitoi takwimu za miaka mingine zaidi ya 2024.",
+      "prompt_tokens": 125,
+      "completion_tokens": 79,
+      "estimated_cost_usd": 0.000235,
+      "finish_reason": "stop",
+      "response_id": "P005"
+    },
+    {
+      "question_id": "q-006",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Asilimia **57% ya Watanzania** walikabiliwa na uhaba wa chakula wa wastani au mkubwa mwaka **2024**, kwa mujibu wa **UN SDG database (AG_PRD_FIESMS)**.",
+      "prompt_tokens": 123,
+      "completion_tokens": 51,
+      "estimated_cost_usd": 8.58e-05,
+      "finish_reason": "stop",
+      "response_id": "P006"
+    },
+    {
+      "question_id": "q-011",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na World Bank report 27420049, matokeo ya mradi wa \"Agricultural Sector Development Project\" nchini Tanzania yalikuwa moderately unsatisfactory, huku hatari kwa matokeo ya maendeleo ikiwa high. Taarifa hiyo pia inaonyesha kuwa utendaji wa Benki ulikuwa moderately unsatisfactory na utendaji wa Borrower ulikuwa mod (haijakamilika). Hivyo, taarifa iliyotolewa haitoshelezi kujibu kikamilifu kama mradi ulifikia matokeo yake, lakini inaashiria matokeo yasiyoridhisha.",
+      "prompt_tokens": 185,
+      "completion_tokens": 151,
+      "estimated_cost_usd": 0.0002367,
+      "finish_reason": "stop",
+      "response_id": "P007"
+    },
+    {
+      "question_id": "q-011",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kwa ujumla, **Agricultural Sector Development Project** nchini Tanzania haikufikia matokeo yake kikamilifu; World Bank ilikadiria matokeo kuwa **“moderately unsatisfactory”** (yasiyoridhisha kwa kiwango cha wastani). Aidha, hatari kwa uendelevu wa matokeo ilikuwa kubwa, huku utendaji wa Benki ukiwa “moderately unsatisfactory” na taarifa iliyotolewa haikukamilisha tathmini ya utendaji wa Serikali. (World Bank report 27420049)",
+      "prompt_tokens": 190,
+      "completion_tokens": 112,
+      "estimated_cost_usd": 0.0001724,
+      "finish_reason": "stop",
+      "response_id": "P008"
+    },
+    {
+      "question_id": "q-011",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Ndiyo, ripoti inaonyesha matokeo (outcomes) ya mradi wa \"Agricultural Sector Development Project\" nchini Tanzania yalikuwa ya kutoridhisha kwa kiasi (moderately unsatisfactory). Pia, hatari kwa matokeo ya maendeleo (risk to development outcome) ilikuwa kubwa (high). Vifaa vilivyotolewa havisemi kama malengo yote ya mwisho yalifikiwa kikamilifu zaidi ya kutoa ukadiriaji huo.",
+      "prompt_tokens": 188,
+      "completion_tokens": 104,
+      "estimated_cost_usd": 0.0003164,
+      "finish_reason": "stop",
+      "response_id": "P009"
+    },
+    {
+      "question_id": "q-020",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kiwango cha uhaba wa chakula wa wastani au mkali nchini Kenya kilikuwa **71.7% mwaka 2024**. Mradi wa **Enhancing Agricultural Productivity Project** haukufikia lengo kikamilifu kwa kuwa matokeo yake yalikadiriwa kuwa *moderately unsatisfactory*, huku changamoto zikiwa katika mifumo ya ndani ya usambazaji wa pembejeo, upatikanaji wa mikopo ya kilimo, usaidizi wa mseto wa uzalishaji wakati wa dharura, na ujenzi wa uwezo ambao haukupewa uzito wa kutosha katika tathmini na utekelezaji wa mradi.",
+      "prompt_tokens": 234,
+      "completion_tokens": 143,
+      "estimated_cost_usd": 0.0002184,
+      "finish_reason": "stop",
+      "response_id": "P010"
+    },
+    {
+      "question_id": "q-020",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kiwango cha uhaba wa chakula (moderate or severe food insecurity) nchini Kenya kilikuwa asilimia 71.7 mwaka 2024 kulingana na hifadhidata ya UN SDG. Nyenzo zilizotolewa hazisemi kwa nini mradi wa \"Enhancing Agricultural Productivity Project\" haukufikia lengo, bali zinataja kuwa matokeo yake yalikuwa ya kuridhisha kwa kiasi fulani (moderately unsatisfactory) na kutoa masomo yaliyojifunza kama vile umuhimu wa usimamizi wa usambazaji wa pembejeo na kujenga uwezo.",
+      "prompt_tokens": 238,
+      "completion_tokens": 140,
+      "estimated_cost_usd": 0.0004214,
+      "finish_reason": "stop",
+      "response_id": "P011"
+    },
+    {
+      "question_id": "q-020",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kiwango cha uhaba wa chakula Kenya kilifikia asilimia 71.7 ya watu wenye uhaba wa chakula wa kati au mkubwa mwaka 2024, kwa mujibu wa UN SDG database (AG_PRD_FIESMS). Kuhusu mradi wa \"Enhancing Agricultural Productivity Project\", nyaraka zilizotolewa zinaonyesha kuwa matokeo yake yalikuwa \"moderately unsatisfactory\" na masomo yaliyopatikana yalihusisha usambazaji wa pembejeo kupitia mifumo ya ndani, mikopo ya kilimo, na uwekezaji katika ujenzi wa uwezo. Hata hivyo, nyaraka hizi hazitoi sababu mahususi zilizofafanua kwa nini mradi haukufikia lengo lake.",
+      "prompt_tokens": 231,
+      "completion_tokens": 203,
+      "estimated_cost_usd": 0.0003129,
+      "finish_reason": "stop",
+      "response_id": "P012"
+    },
+    {
+      "question_id": "q-023",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (SH_ACS_DTP3), asilimia 83 ya watoto wa Tanzania walipata dozi tatu za chanjo ya DTP mwaka 2024.",
+      "prompt_tokens": 116,
+      "completion_tokens": 46,
+      "estimated_cost_usd": 9e-05,
+      "finish_reason": "stop",
+      "response_id": "P013"
+    },
+    {
+      "question_id": "q-023",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Asilimia **83%** ya watoto wa Tanzania walipata dozi tatu za chanjo ya DTP mwaka **2024**, kulingana na **UN SDG database (SH_ACS_DTP3)**.",
+      "prompt_tokens": 118,
+      "completion_tokens": 48,
+      "estimated_cost_usd": 8.12e-05,
+      "finish_reason": "stop",
+      "response_id": "P014"
+    },
+    {
+      "question_id": "q-023",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (SH_ACS_DTP3), asilimia 83 ya watoto wa Tanzania walipata dozi tatu za chanjo ya DTP mnamo mwaka 2024. Chanjo hii inawakilisha huduma muhimu ya afya na kinga kwa watoto katika taifa hilo.",
+      "prompt_tokens": 116,
+      "completion_tokens": 77,
+      "estimated_cost_usd": 0.0002273,
+      "finish_reason": "stop",
+      "response_id": "P015"
+    },
+    {
+      "question_id": "q-027",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Asilimia **89.3%** ya kujifungua nchini Kenya ilihudhuriwa na wahudumu wa afya wenye ujuzi mwaka **2022**, kulingana na **UN SDG database (SH_STA_BRTC)**.",
+      "prompt_tokens": 121,
+      "completion_tokens": 52,
+      "estimated_cost_usd": 8.66e-05,
+      "finish_reason": "stop",
+      "response_id": "P016"
+    },
+    {
+      "question_id": "q-027",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (SH_STA_BRTC), asilimia 89.3 ya kujifungua nchini Kenya ilihudhuriwa na wahudumu wa afya wenye ujuzi mnamo mwaka wa 2022.",
+      "prompt_tokens": 124,
+      "completion_tokens": 62,
+      "estimated_cost_usd": 0.0001922,
+      "finish_reason": "stop",
+      "response_id": "P017"
+    },
+    {
+      "question_id": "q-027",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (SH_STA_BRTC), asilimia ya kujifungua nchini Kenya kunahudhuriwa na wahudumu wa afya wenye ujuzi ilikuwa 89.3% mwaka 2022.",
+      "prompt_tokens": 128,
+      "completion_tokens": 62,
+      "estimated_cost_usd": 0.0001128,
+      "finish_reason": "stop",
+      "response_id": "P018"
+    },
+    {
+      "question_id": "q-032",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Katika mradi wa \"Health Sector Support Project\" nchini Kenya, matokeo yalipatiwa daraja la kuridhisha kiasi (*moderately satisfactory*), na utendaji wa Benki pia ulikuwa wa kuridhisha kiasi (*moderately satisfactory*). Aidha, ubora wa ufuatiliaji na tathmini ulipokea daraja la wastani (*modest*). Vyanzo vilivyotolewa havisemi chochote zaidi kuhusu madaraja ya mradi huu.",
+      "prompt_tokens": 185,
+      "completion_tokens": 110,
+      "estimated_cost_usd": 0.0003305,
+      "finish_reason": "stop",
+      "response_id": "P019"
+    },
+    {
+      "question_id": "q-032",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Mradi wa **Health Sector Support Project** nchini Kenya ulipewa daraja la **“moderately satisfactory”** kwa matokeo (*outcome*) na utendaji wa Benki (*Bank performance*). Ubora wa ufuatiliaji na tathmini (*monitoring and evaluation*) ulikadiriwa kuwa **“modest”** (World Bank Report 31045861).",
+      "prompt_tokens": 183,
+      "completion_tokens": 81,
+      "estimated_cost_usd": 0.0001338,
+      "finish_reason": "stop",
+      "response_id": "P020"
+    },
+    {
+      "question_id": "q-032",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Mradi wa \"Health Sector Support Project\" nchini Kenya ulipewa daraja la \"moderately satisfactory\" kwa matokeo (outcome) na kwa utendaji wa Benki (Bank performance). Aidha, ubora wa ufuatiliaji na tathmini (monitoring and evaluation quality) ulikuwa \"modest\".",
+      "prompt_tokens": 182,
+      "completion_tokens": 75,
+      "estimated_cost_usd": 0.0001446,
+      "finish_reason": "stop",
+      "response_id": "P021"
+    },
+    {
+      "question_id": "q-040",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Nchini Tanzania, asilimia 85 ya kujifungua ilihudhuriwa na wahudumu wa afya wenye ujuzi mwaka 2022 (UN SDG database SH_STA_BRTC). Nyenzo zilizotolewa hazisemi kwa nini mradi wa Basic Health Services Project haukufikia lengo, lakini zinaeleza kuwa matokeo yake yalikuwa ya kuridhisha kwa kiasi kidogo na utendaji wa Benki ulikuwa hauridhishi (World Bank report 27412472).",
+      "prompt_tokens": 255,
+      "completion_tokens": 123,
+      "estimated_cost_usd": 0.000384,
+      "finish_reason": "stop",
+      "response_id": "P022"
+    },
+    {
+      "question_id": "q-040",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kwa mujibu wa UN SDG database (SH_STA_BRTC), asilimia 85 ya kujifungua nchini Tanzania mwaka 2022 kulihudhuriwa na wahudumu wa afya wenye ujuzi. Kuhusu mradi wa \"Basic Health Services Project\", nyenzo zilizotolewa zinaonyesha kuwa matokeo yake yalikuwa \"moderately unsatisfactory\" na kwamba njia ya mabadiliko ya \"performance-based financing (PBF)\" ilikuwa ndefu, ngumu na ghali. Hata hivyo, nyenzo hazitoi sababu mahususi zilizofanya mradi usifikie lengo lake.",
+      "prompt_tokens": 256,
+      "completion_tokens": 160,
+      "estimated_cost_usd": 0.0002688,
+      "finish_reason": "stop",
+      "response_id": "P023"
+    },
+    {
+      "question_id": "q-040",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Asilimia **85%** ya kujifungua nchini Tanzania ilihudhuriwa na wahudumu wa afya wenye ujuzi mwaka 2022. Mradi wa **Basic Health Services Project** haukufikia lengo kwa sababu utekelezaji wa **performance-based financing (PBF)** ulikuwa mrefu, mgumu na wa gharama kubwa; pia kulikuwa na changamoto katika kujenga mwafaka wa wadau, kutoa nafasi ya kutosha kwa mazungumzo, na kubadilika kwa utekelezaji kadiri muda ulivyopita.",
+      "prompt_tokens": 249,
+      "completion_tokens": 119,
+      "estimated_cost_usd": 0.0001926,
+      "finish_reason": "stop",
+      "response_id": "P024"
+    },
+    {
+      "question_id": "q-045",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (SE_PRE_PARTN), ushiriki wa elimu ya awali nchini Kenya ulikuwa asilimia 47.05388 mwaka 2009.",
+      "prompt_tokens": 122,
+      "completion_tokens": 52,
+      "estimated_cost_usd": 0.0001666,
+      "finish_reason": "stop",
+      "response_id": "P025"
+    },
+    {
+      "question_id": "q-045",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (SE_PRE_PARTN), ushiriki wa elimu ya awali nchini Kenya ulikuwa asilimia 47.05388 mwaka 2009.",
+      "prompt_tokens": 119,
+      "completion_tokens": 46,
+      "estimated_cost_usd": 9.09e-05,
+      "finish_reason": "stop",
+      "response_id": "P026"
+    },
+    {
+      "question_id": "q-045",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Ushiriki wa elimu ya awali nchini Kenya ulikuwa **47.05388% mwaka 2009**, kwa mujibu wa **UN SDG database (SE_PRE_PARTN)**.",
+      "prompt_tokens": 114,
+      "completion_tokens": 42,
+      "estimated_cost_usd": 7.32e-05,
+      "finish_reason": "stop",
+      "response_id": "P027"
+    },
+    {
+      "question_id": "q-047",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kiwango cha kumaliza shule ya msingi nchini Tanzania kilikuwa asilimia 59.70567 mwaka 2002 na kilipanda hadi kufikia asilimia 74.45085 mwaka 2022. Takwimu hizi zimetolewa kutoka kwenye hifadhidata ya UN SDG kupitia kiashiria cha SE_TOT_CPLR.",
+      "prompt_tokens": 142,
+      "completion_tokens": 93,
+      "estimated_cost_usd": 0.0002751,
+      "finish_reason": "stop",
+      "response_id": "P028"
+    },
+    {
+      "question_id": "q-047",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kiwango cha kumaliza shule ya msingi nchini Tanzania kiliongezeka kutoka asilimia 59.70567 mwaka 2002 hadi asilimia 74.45085 mwaka 2022, kulingana na UN SDG database (SE_TOT_CPLR). Hii inaonyesha ongezeko la takriban asilimia 14.7 katika kipindi cha miaka 20.",
+      "prompt_tokens": 134,
+      "completion_tokens": 102,
+      "estimated_cost_usd": 0.0001626,
+      "finish_reason": "stop",
+      "response_id": "P029"
+    },
+    {
+      "question_id": "q-047",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kiwango cha kumaliza elimu ya msingi nchini Tanzania kiliongezeka kutoka 59.71% mwaka 2002 hadi 74.45% mwaka 2022 (UN SDG database, SE_TOT_CPLR). Hii ni ongezeko la takribani asilimia 14.75.",
+      "prompt_tokens": 131,
+      "completion_tokens": 67,
+      "estimated_cost_usd": 0.0001066,
+      "finish_reason": "stop",
+      "response_id": "P030"
+    },
+    {
+      "question_id": "q-051",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Mradi wa **Zanzibar Basic Education Improvement Project** ulipewa daraja la kutoridhisha kwa kiasi kwa sababu haukufikia matokeo yaliyotarajiwa kwa kiwango cha kutosha, na utekelezaji wake haukuendana ipasavyo na malengo yaliyowekwa wakati wa tathmini ya awali. Ingawa kulikuwa na mrejesho na viashiria vya tahadhari vilivyoonyesha kuwa mafanikio hayakuwa kwenye mwelekeo sahihi, havikushughulikiwa mapema kwa kurekebisha mradi; pia kulikuwa na changamoto za kufikia matokeo yaliyotarajiwa na hatari kwa matokeo ya mazingira ya dunia ilikuwa kubwa (World Bank, report 19904998).",
+      "prompt_tokens": 220,
+      "completion_tokens": 155,
+      "estimated_cost_usd": 0.00023,
+      "finish_reason": "stop",
+      "response_id": "P031"
+    },
+    {
+      "question_id": "q-051",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Mradi wa \"Zanzibar Basic Education Improvement\" ulipewa daraja la kutoridhisha kwa kiasi (moderately unsatisfactory) kwa sababu matokeo yake hayakufikiwa kama ilivyotarajiwa. Ripoti inaeleza kuwa kulikuwa na mifumo ya maoni (feed-back loops) na ishara za tahadhari (red flags) zilizoonyesha kuwa upatikanaji wa matokeo haukuwa kwenye mstari, lakini ishara hizo zilipuuzwa kwa ajili ya vipaumbele vingine. Hata hivyo, nyenzo zilizotolewa hazitoi maelezo kamili kuhusu changamoto mahususi zilizokumba mradi katika kuoanisha matokeo yaliyotarajiwa.",
+      "prompt_tokens": 225,
+      "completion_tokens": 195,
+      "estimated_cost_usd": 0.0003015,
+      "finish_reason": "stop",
+      "response_id": "P032"
+    },
+    {
+      "question_id": "q-051",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Mradi wa \"Zanzibar Basic Education Improvement\" ulipokea daraja la kutoridhisha kwa kiasi kwa matokeo yake kwa sababu changamoto zilizowakabili zilifanya utendaji kazi wa Benki kuwa wa kiwango hicho. Aidha, ishara za onyo na mrejesho uliopatikana ziliwekwa kando ili kupendelea vipaumbele vingine badala ya kufanya marekebisho mapema. Nyenzo iliyotolewa haielezi maelezo zaidi zaidi ya hayo.",
+      "prompt_tokens": 223,
+      "completion_tokens": 119,
+      "estimated_cost_usd": 0.0003644,
+      "finish_reason": "stop",
+      "response_id": "P033"
+    },
+    {
+      "question_id": "q-056",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kiwango cha kumaliza shule ya msingi nchini Kenya kilikuwa **90.77656% mwaka 2024** (UN SDG database, SE_TOT_CPLR).  \n\nMradi wa **Free Primary Education Support Project** ulibaini kuwa matokeo yalikuwa ya kuridhisha, hatari kwa matokeo ya maendeleo ilikuwa ya wastani, na utendaji wa Benki pamoja na Serikali iliyokopa ulikuwa wa kuridhisha; pia ulisisitiza ufuatiliaji wa karibu shuleni na kujenga uwezo endelevu wa walimu na wakuu wa shule kuhusu uwajibikaji na uwazi (World Bank report 9799527).",
+      "prompt_tokens": 227,
+      "completion_tokens": 143,
+      "estimated_cost_usd": 0.000217,
+      "finish_reason": "stop",
+      "response_id": "P034"
+    },
+    {
+      "question_id": "q-056",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kiwango cha kumaliza shule ya msingi Kenya kilikuwa 90.77656% mwaka 2024 kulingana na UN SDG database (SE_TOT_CPLR). Mradi wa \"Free Primary Education Support Project\" ulibaini kuwa matokeo yalikuwa ya kuridhisha, hatari kwa matokeo ya maendeleo ilikuwa ya wastani, na utendaji wa Benki na Mkopaji ulikuwa wa kuridhisha. Mafunzo yaliyojitokeza ni pamoja na umuhimu wa ufuatiliaji wa karibu ngazi ya shule na kuendelea kujenga uwezo wa walimu na wakuu wa shule kuhusu uwajibikaji na uwazi.",
+      "prompt_tokens": 227,
+      "completion_tokens": 178,
+      "estimated_cost_usd": 0.0002817,
+      "finish_reason": "stop",
+      "response_id": "P035"
+    },
+    {
+      "question_id": "q-056",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kiwango cha kumaliza shule ya msingi nchini Kenya kilikuwa asilimia 90.77656 mwaka 2024. Kuhusu mradi wa Free Primary Education Support Project, ripoti ya Benki ya Dunia ilibaini kuwa matokeo yalikuwa ya kuridhisha, hatari kwa matokeo ya maendeleo ilikuwa ya wastani, na utendaji wa Benki na Mkopaji ulikuwa wa kuridhisha. Nyenzo iliyotolewa haielezi maelezo zaidi kuhusu mradi huo zaidi ya hayo.",
+      "prompt_tokens": 234,
+      "completion_tokens": 125,
+      "estimated_cost_usd": 0.0003827,
+      "finish_reason": "stop",
+      "response_id": "P036"
+    },
+    {
+      "question_id": "q-063",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Upatikanaji wa umeme ni mkubwa zaidi nchini Kenya kuliko Tanzania. Mwaka 2024, Kenya ilikuwa na kiwango cha 77%, ikilinganishwa na 52.4% Tanzania (UN SDG database, EG_ACS_ELEC).",
+      "prompt_tokens": 138,
+      "completion_tokens": 56,
+      "estimated_cost_usd": 9.48e-05,
+      "finish_reason": "stop",
+      "response_id": "P037"
+    },
+    {
+      "question_id": "q-063",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na data ya UN SDG database (EG_ACS_ELEC), upatikanaji wa umeme ni mkubwa zaidi Kenya, ambapo ulifikia 77% mwaka 2024, ikilinganishwa na Tanzania iliyofikia 52.4% mwaka huo huo.",
+      "prompt_tokens": 136,
+      "completion_tokens": 72,
+      "estimated_cost_usd": 0.0001272,
+      "finish_reason": "stop",
+      "response_id": "P038"
+    },
+    {
+      "question_id": "q-063",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (EG_ACS_ELEC), upatikanaji wa umeme ni mkubwa zaidi nchini Kenya kwa asilimia 77 mnamo 2024, ikilinganishwa na asilimia 52.4 nchini Tanzania kwa mwaka huo huo. Maendeleo haya ya nishati yanaonyesha tofauti za kiwango cha upatikanaji wa miundombinu kati ya nchi hizi mbili.",
+      "prompt_tokens": 137,
+      "completion_tokens": 106,
+      "estimated_cost_usd": 0.0003061,
+      "finish_reason": "stop",
+      "response_id": "P039"
+    },
+    {
+      "question_id": "q-064",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (SH_SAN_SAFE), ni asilimia 28.46079254 ya Watanzania wanaotumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama mwaka 2024.",
+      "prompt_tokens": 127,
+      "completion_tokens": 62,
+      "estimated_cost_usd": 0.0001125,
+      "finish_reason": "stop",
+      "response_id": "P040"
+    },
+    {
+      "question_id": "q-064",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (SH_SAN_SAFE), asilimia 28.46 ya Watanzania walitumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama mwaka 2024. Vyanzo vya mzunguko huu havikutoa taarifa zaidi kuhusu miaka mingine.",
+      "prompt_tokens": 127,
+      "completion_tokens": 80,
+      "estimated_cost_usd": 0.0002381,
+      "finish_reason": "stop",
+      "response_id": "P041"
+    },
+    {
+      "question_id": "q-064",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Asilimia **28.46%** ya Watanzania walitumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama mwaka **2024**, kulingana na **UN SDG database (SH_SAN_SAFE)**.",
+      "prompt_tokens": 119,
+      "completion_tokens": 51,
+      "estimated_cost_usd": 8.5e-05,
+      "finish_reason": "stop",
+      "response_id": "P042"
+    },
+    {
+      "question_id": "q-071",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Mradi wa \"Central Transport Corridor Project\" nchini Tanzania ulipewa daraja la \"moderately satisfactory\" kwa matokeo (outcomes), huku hatari kwa matokeo ya maendeleo (risk to development outcome) ikiwa \"substantial\". Aidha, utendaji wa Benki ulipewa daraja la \"moderately satisfactory\".",
+      "prompt_tokens": 196,
+      "completion_tokens": 81,
+      "estimated_cost_usd": 0.000156,
+      "finish_reason": "stop",
+      "response_id": "P043"
+    },
+    {
+      "question_id": "q-071",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Mradi wa **Central Transport Corridor Project** nchini Tanzania ulipewa daraja la **“Moderately Satisfactory”** kwa matokeo ya mradi (outcomes) na utendaji wa Benki. Hatari kwa matokeo ya maendeleo iliainishwa kuwa **“Substantial.”** *(World Bank Report 12633736)*",
+      "prompt_tokens": 196,
+      "completion_tokens": 70,
+      "estimated_cost_usd": 0.0001232,
+      "finish_reason": "stop",
+      "response_id": "P044"
+    },
+    {
+      "question_id": "q-071",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Katika ripoti ya Benki ya Dunia, matokeo (outcomes) ya mradi wa \"Central Transport Corridor Project\" nchini Tanzania yalitathminiwa na kupewa daraja la kuridhisha kwa kiasi (moderately satisfactory). Aidha, utendaji wa Benki na utendaji wa Mkopaji ulipata daraja la kuridhisha kwa kiasi, wakati hatari kwa matokeo ya maendeleo ilitajwa kuwa kubwa (substantial). Chanzo: World Bank report 12633736.",
+      "prompt_tokens": 197,
+      "completion_tokens": 118,
+      "estimated_cost_usd": 0.0003541,
+      "finish_reason": "stop",
+      "response_id": "P045"
+    },
+    {
+      "question_id": "q-079",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG, asilimia 35.8 ya Wakenya walitumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama mnamo 2024. Kuhusu mfuko wa \"Urban Water and Sanitation OBA Fund\", nyenzo iliyotolewa haielezi kilichofanywa na mfuko huo, bali inataja tu ukadiriaji wa mradi kuwa wenye kuridhisha.",
+      "prompt_tokens": 283,
+      "completion_tokens": 105,
+      "estimated_cost_usd": 0.0003474,
+      "finish_reason": "stop",
+      "response_id": "P046"
+    },
+    {
+      "question_id": "q-079",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Takwimu za UN SDG zinaonyesha kuwa asilimia 35.83 ya Wakenya walitumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama mwaka 2024. Kwa upande wa mfuko wa \"Urban Water and Sanitation OBA Fund\", ripoti ya World Bank inaeleza kuwa ulitoa huduma za maji na usafi wa mazingira kwa maeneo ya mijini yenye kipato cha chini kwa kutumia mfumo wa blended finance, huku matokeo na utendaji wa Benki yakionekana kuwa ya kuridhisha na ubora wa ufuatiliaji na tathmini (M and E) ukiwa mkubwa. Ripoti hiyo pia inabainisha kuwa mfumo wa kisheria na udhibiti unaounga mkono huduma za maji zinazojitegemea kifedha ni muhimu ili kuvutia mtaji wa sekta binafsi.",
+      "prompt_tokens": 280,
+      "completion_tokens": 239,
+      "estimated_cost_usd": 0.0003708,
+      "finish_reason": "stop",
+      "response_id": "P047"
+    },
+    {
+      "question_id": "q-079",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kwa mujibu wa UN SDG database, asilimia **35.83%** ya Wakenya walitumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama mwaka 2024. **Urban Water and Sanitation OBA Fund for Low Income Areas Project** iliwasilisha huduma za maji na usafi wa mazingira kwa maeneo ya mijini yenye kipato cha chini kupitia mfumo wa ufadhili mchanganyiko, na kusaidia kuchochea mtaji binafsi kupitia World Bank’s Maximizing Finance for Development (MFD); pia ilisisitiza umuhimu wa mfumo imara wa kisheria na udhibiti kwa utilities zinazojitegemea kifedha.",
+      "prompt_tokens": 271,
+      "completion_tokens": 146,
+      "estimated_cost_usd": 0.0002294,
+      "finish_reason": "stop",
+      "response_id": "P048"
+    },
+    {
+      "question_id": "q-082",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (SI_POV_DAY1), asilimia 45.5 ya Wakenya waliishi chini ya mstari wa umaskini wa kimataifa mwaka 2022. Hii ni data ya hivi karibuni iliyotolewa katika nyenzo.",
+      "prompt_tokens": 131,
+      "completion_tokens": 71,
+      "estimated_cost_usd": 0.0001245,
+      "finish_reason": "stop",
+      "response_id": "P049"
+    },
+    {
+      "question_id": "q-082",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG (SI_POV_DAY1), asilimia 45.5 ya Wakenya waliishi chini ya mstari wa umaskini wa kimataifa mwaka wa 2022.",
+      "prompt_tokens": 128,
+      "completion_tokens": 53,
+      "estimated_cost_usd": 0.0001709,
+      "finish_reason": "stop",
+      "response_id": "P050"
+    },
+    {
+      "question_id": "q-082",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Kulingana na data ya hivi karibuni ya UN SDG database (SI_POV_DAY1), asilimia **45.5% ya Wakenya** waliishi chini ya mstari wa umaskini wa kimataifa mwaka **2022**.",
+      "prompt_tokens": 127,
+      "completion_tokens": 55,
+      "estimated_cost_usd": 9.14e-05,
+      "finish_reason": "stop",
+      "response_id": "P051"
+    },
+    {
+      "question_id": "q-083",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Asilimia **26.4%** ya Watanzania waliishi chini ya mstari wa umaskini wa kitaifa mwaka **2018**, kwa mujibu wa **UN SDG database (SI_POV_NAHC)**.",
+      "prompt_tokens": 118,
+      "completion_tokens": 51,
+      "estimated_cost_usd": 8.48e-05,
+      "finish_reason": "stop",
+      "response_id": "P052"
+    },
+    {
+      "question_id": "q-083",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Kulingana na UN SDG database (SI_POV_NAHC), asilimia 26.4 ya Watanzania waliishi chini ya mstari wa umaskini wa kitaifa mwaka 2018. Takwimu hii ni ya mwaka 2018 tu, na material hayatoi takwimu zaidi za miaka mingine.",
+      "prompt_tokens": 119,
+      "completion_tokens": 81,
+      "estimated_cost_usd": 0.0001329,
+      "finish_reason": "stop",
+      "response_id": "P053"
+    },
+    {
+      "question_id": "q-083",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na hifadhidata ya UN SDG, asilimia 26.4 ya Watanzania waliishi chini ya mstari wa umaskini wa kitaifa mnamo mwaka 2018. Maendeleo haya yamepimwa kwa kutumia kiashirio cha SI_POV_NAHC.",
+      "prompt_tokens": 116,
+      "completion_tokens": 69,
+      "estimated_cost_usd": 0.0002073,
+      "finish_reason": "stop",
+      "response_id": "P054"
+    },
+    {
+      "question_id": "q-092",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Mafunzo yaliyotajwa ni kwamba muundo mzuri wa mradi wakati wa maandalizi, unaozingatia uzoefu wa miradi kama hiyo ndani na nje ya nchi, ni muhimu; hata hivyo, uwekezaji endelevu katika kuboresha mifumo ya utoaji huduma ni muhimu pia kwa utekelezaji wenye ufanisi. Pia, kuwahusisha wawakilishi wa jamii katika michakato ya ulengaji wa wanufaika wa uhamishaji fedha huongeza umiliki wa jamii.",
+      "prompt_tokens": 224,
+      "completion_tokens": 111,
+      "estimated_cost_usd": 0.000178,
+      "finish_reason": "stop",
+      "response_id": "P055"
+    },
+    {
+      "question_id": "q-092",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Samahani, nyenzo iliyotolewa haielezei mafunzo yaliyoripotiwa na mradi wa \"Cash Transfer for Orphans and Vulnerable Children\" nchini Kenya.",
+      "prompt_tokens": 221,
+      "completion_tokens": 40,
+      "estimated_cost_usd": 0.0001663,
+      "finish_reason": "stop",
+      "response_id": "P056"
+    },
+    {
+      "question_id": "q-092",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Mafunzo yaliyoripotiwa ni kwamba muundo mzuri wakati wa maandalizi, unaozingatia mafunzo kutoka shughuli nyingine zinazofanana ndani na nje ya nchi, ni muhimu; hata hivyo, uwekezaji endelevu katika kuboresha mifumo ya utoaji huduma ni muhimu pia kuhakikisha utekelezaji wenye ufanisi. Pia, kuhusisha wawakilishi wa jamii katika michakato ya ulengaji wa Cash Transfers huongeza umiliki na ushiriki wa jamii.",
+      "prompt_tokens": 223,
+      "completion_tokens": 151,
+      "estimated_cost_usd": 0.0002481,
+      "finish_reason": "stop",
+      "response_id": "P057"
+    },
+    {
+      "question_id": "q-098",
+      "model": "openai/gpt-5.6-luna",
+      "answer_sw": "Mwaka 2014, takriban 11% ya Watanzania walipokea msaada wa kijamii, kwa mujibu wa UN SDG database. Mradi wa **Productive Social Safety Net Project II** ulipata tathmini ya jumla ya kuridhisha, utendaji wa Benki ulikuwa wa kuridhisha, na ubora wa ufuatiliaji na tathmini ulikuwa wa kiwango kikubwa; hata hivyo, taarifa iliyotolewa haielezi idadi kamili ya wanufaika wala utekelezaji wa shughuli mahususi za mradi.",
+      "prompt_tokens": 231,
+      "completion_tokens": 124,
+      "estimated_cost_usd": 0.000195,
+      "finish_reason": "stop",
+      "response_id": "P058"
+    },
+    {
+      "question_id": "q-098",
+      "model": "deepseek/deepseek-flash",
+      "answer_sw": "Takwimu za UN SDG zinaonyesha kuwa asilimia 11 ya Watanzania walikuwa wakipokea msaada wa kijamii mwaka 2014, lakini idadi kamili ya watu haijatajwa kwenye nyenzo zilizotolewa. Kwa upande wa mradi wa \"Productive Social Safety Net Project II\", ripoti ya World Bank inaonyesha kuwa matokeo yake yalikuwa ya kuridhisha, utendaji wa Benki ulikuwa wa kuridhisha, na ubora wa ufuatiliaji na tathmini (M&E) ulikuwa mkubwa. Ripoti hiyo inapendekeza kuhakikisha ufadhili kamili kabla ya uidhinishaji ili kuendeleza manufaa na kuhimiza umiliki wa ndani, na kuzingatia Multiphase Programmatic Approach kwa programu kubwa za muda mrefu za ulinzi wa kijamii ili kupunguza mapungufu.",
+      "prompt_tokens": 232,
+      "completion_tokens": 242,
+      "estimated_cost_usd": 0.00036,
+      "finish_reason": "stop",
+      "response_id": "P059"
+    },
+    {
+      "question_id": "q-098",
+      "model": "gemini/gemini-3.5-flash-lite",
+      "answer_sw": "Kulingana na takwimu za hifadhi ya jamii, asilimia 11 ya Watanzania walipokea msaada wa kijamii mwaka 2014. Nyenzo iliyotolewa haielezi jinsi mradi wa Productive Social Safety Net ulivyofanya kazi, bali inataja tu ukadiriaji na mafunzo kutoka kwa ripoti ya Benki ya Dunia kuhusu awamu ya pili ya mradi huo.",
+      "prompt_tokens": 238,
+      "completion_tokens": 100,
+      "estimated_cost_usd": 0.0003214,
+      "finish_reason": "stop",
+      "response_id": "P060"
+    }
+  ]
+}

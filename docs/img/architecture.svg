@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1220" width="1800" height="1220">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <style>
+      text { font-family: Helvetica, Arial, sans-serif; fill: #1f2933; text-anchor: middle; }
+      .bold { font-weight: 700; }
+      .muted { fill: #6b7280; }
+      .white { fill: #ffffff; }
+      .line { stroke: #374151; stroke-width: 3; fill: none; }
+      .tool { fill: #f3f4f6; stroke: #6b7280; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1220" fill="#ffffff"/>
+
+  <text x="900" y="48" font-size="34" class="bold">DevAccess: how one Swahili turn is answered</text>
+
+  <!-- User input -->
+  <rect x="600" y="80" width="600" height="70" rx="12" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <text x="900" y="125" font-size="26">Swahili question or follow-up</text>
+  <line class="line" x1="900" y1="152" x2="900" y2="206" marker-end="url(#arrow)"/>
+
+  <!-- Supervisor -->
+  <rect x="150" y="210" width="1500" height="140" rx="14" fill="#e8eefc" stroke="#2f4bb3" stroke-width="3"/>
+  <text x="900" y="252" font-size="30" class="bold">Supervisor (LangGraph)</text>
+  <text x="900" y="292" font-size="22">Plans each turn and keeps conversation state: place, period, domain, sources cited</text>
+  <text x="900" y="326" font-size="22">Shared limits per turn: 16 model calls and an estimated $0.05 spend</text>
+
+  <!-- Supervisor to agents (results return to the Supervisor) -->
+  <line class="line" x1="321" y1="352" x2="321" y2="428" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line class="line" x1="707" y1="352" x2="707" y2="428" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line class="line" x1="1093" y1="352" x2="1093" y2="428" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <line class="line" x1="1479" y1="352" x2="1479" y2="428" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+  <text x="1461" y="398" font-size="20" class="muted" style="text-anchor: end" font-style="italic">thin? retrieve again</text>
+
+  <!-- Query Agent -->
+  <rect x="150" y="430" width="342" height="130" rx="12" fill="#fdf3dc" stroke="#b7791f" stroke-width="3"/>
+  <text x="321" y="472" font-size="26" class="bold">Query Agent</text>
+  <text x="321" y="506" font-size="20">Swahili to English request,</text>
+  <text x="321" y="534" font-size="20">splits tasks, flags ambiguity</text>
+
+  <!-- Data Agent -->
+  <rect x="536" y="430" width="342" height="130" rx="12" fill="#dff3f0" stroke="#1d7a6f" stroke-width="3"/>
+  <text x="707" y="472" font-size="26" class="bold">Data Agent</text>
+  <text x="707" y="506" font-size="20">Chooses indicator and place,</text>
+  <text x="707" y="534" font-size="20">reports gaps, never guesses</text>
+
+  <!-- Evidence Agent -->
+  <rect x="922" y="430" width="342" height="130" rx="12" fill="#e3f1df" stroke="#3b7d2c" stroke-width="3"/>
+  <text x="1093" y="472" font-size="26" class="bold">Evidence Agent</text>
+  <text x="1093" y="506" font-size="20">Finds and ranks report text,</text>
+  <text x="1093" y="534" font-size="20">returns passages and sources</text>
+
+  <!-- Verification Agent -->
+  <rect x="1308" y="430" width="342" height="130" rx="12" fill="#efe6f8" stroke="#6b3fa0" stroke-width="3"/>
+  <text x="1479" y="472" font-size="26" class="bold">Verification Agent</text>
+  <text x="1479" y="506" font-size="20">Checks each claim against</text>
+  <text x="1479" y="534" font-size="20">evidence; retries if thin</text>
+
+  <!-- Step badges -->
+  <circle cx="150" cy="430" r="20" fill="#1f2933"/><text x="150" y="438" font-size="22" class="bold white">1</text>
+  <circle cx="536" cy="430" r="20" fill="#1f2933"/><text x="536" y="438" font-size="22" class="bold white">2</text>
+  <circle cx="922" cy="430" r="20" fill="#1f2933"/><text x="922" y="438" font-size="22" class="bold white">2</text>
+  <circle cx="1308" cy="430" r="20" fill="#1f2933"/><text x="1308" y="438" font-size="22" class="bold white">3</text>
+
+  <!-- Notes under agents without external tools -->
+  <text x="321" y="640" font-size="20" class="muted" font-style="italic">Uses the model only</text>
+  <text x="1479" y="640" font-size="20" class="muted" font-style="italic">Reads the evidence returned</text>
+
+  <!-- Data tools -->
+  <line class="line" x1="707" y1="562" x2="707" y2="608" marker-end="url(#arrow)"/>
+  <rect class="tool" x="536" y="612" width="342" height="56" rx="8"/>
+  <text x="707" y="647" font-size="20">UN SDG indicators (API)</text>
+  <rect class="tool" x="536" y="684" width="342" height="56" rx="8"/>
+  <text x="707" y="719" font-size="20">World Bank climate (CCKP API)</text>
+  <rect class="tool" x="536" y="756" width="342" height="56" rx="8"/>
+  <text x="707" y="791" font-size="20">API responses cached on disk</text>
+
+  <!-- Evidence tools -->
+  <line class="line" x1="1093" y1="562" x2="1093" y2="608" marker-end="url(#arrow)"/>
+  <rect class="tool" x="922" y="612" width="342" height="56" rx="8"/>
+  <text x="1093" y="647" font-size="20">World Bank Documents API</text>
+  <rect class="tool" x="922" y="684" width="342" height="56" rx="8"/>
+  <text x="1093" y="719" font-size="20">IATI results (optional key)</text>
+  <rect class="tool" x="922" y="756" width="342" height="56" rx="8"/>
+  <text x="1093" y="791" font-size="20">Ranking: BM25 + BGE-M3 (local)</text>
+
+  <!-- Model routing -->
+  <rect class="tool" x="150" y="860" width="1500" height="60" rx="10" stroke-dasharray="10 6"/>
+  <text x="900" y="898" font-size="22">Every model call goes through LiteLLM. The model is set by configuration (DEVACCESS_MODEL).</text>
+
+  <!-- Verified claims go to answer generation -->
+  <path class="line" d="M150,280 L80,280 L80,1030 L146,1030" marker-end="url(#arrow)"/>
+  <text x="56" y="660" font-size="20" class="muted" font-style="italic" transform="rotate(-90 56 660)">verified claims</text>
+
+  <!-- Answer generation and output -->
+  <rect x="150" y="980" width="1100" height="100" rx="12" fill="#e6f4ea" stroke="#2f855a" stroke-width="3"/>
+  <text x="700" y="1022" font-size="26" class="bold">Grounded answer generation</text>
+  <text x="700" y="1056" font-size="22">Writes only the claims that passed verification, in Swahili, each with an English source</text>
+  <circle cx="150" cy="980" r="20" fill="#1f2933"/><text x="150" y="988" font-size="22" class="bold white">4</text>
+
+  <line class="line" x1="1252" y1="1030" x2="1326" y2="1030" marker-end="url(#arrow)"/>
+  <rect x="1330" y="980" width="320" height="100" rx="12" fill="#1f2933"/>
+  <text x="1490" y="1022" font-size="26" class="bold white">Swahili answer</text>
+  <text x="1490" y="1056" font-size="22" class="white">with citations</text>
+
+  <!-- Legend -->
+  <text x="900" y="1160" font-size="22" class="muted">Turn order: 1 rewrite the request, 2 retrieve data and documents, 3 verify claims, 4 write the answer</text>
+</svg>

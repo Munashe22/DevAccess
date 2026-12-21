@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 1600 880"><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9" fill="none" stroke="#536479" stroke-width="1.4"/></marker></defs><rect width="1600" height="880" fill="white"/><style>text{font-family:Arial,Helvetica,sans-serif;fill:#172b40} .title{font-weight:700;font-size:23px}.body{font-size:18px;fill:#43566b}.small{font-size:16px;fill:#536479}</style>
+<text x="55" y="55" class="title" text-anchor="start">DevAccess: evidence-grounded conversation</text>
+<text x="55" y="88" class="body" text-anchor="start">Plan the request, retrieve evidence, draft claims, and verify before rendering.</text>
+<rect x="270" y="140" width="1275" height="455" rx="22" fill="#f8fafc" stroke="#c3cfdb" stroke-width="1.6"/>
+<text x="300" y="176" class="title" text-anchor="start">SUPERVISOR  /  LangGraph orchestration</text>
+<text x="300" y="207" class="body" text-anchor="start">Shared per-turn limits: 16 model calls · $0.05 estimated budget · bounded retries</text>
+<rect x="30" y="345" width="205" height="118" rx="15" fill="#f2f5f8" stroke="#b5cbdc" stroke-width="1.6"/>
+<text x="132.5" y="379" class="title" text-anchor="middle">User question</text>
+<text x="132.5" y="411" class="body" text-anchor="middle">Swahili input</text>
+<text x="132.5" y="436" class="body" text-anchor="middle">or follow-up</text>
+<rect x="300" y="345" width="225" height="142" rx="15" fill="#edf5fa" stroke="#b5cbdc" stroke-width="1.6"/>
+<text x="412.5" y="379" class="title" text-anchor="middle">1  Query Agent</text>
+<text x="412.5" y="411" class="body" text-anchor="middle">Resolve context</text>
+<text x="412.5" y="436" class="body" text-anchor="middle">Create English tasks</text>
+<text x="412.5" y="461" class="body" text-anchor="middle">Route data / documents</text>
+<rect x="590" y="290" width="235" height="120" rx="15" fill="#eaf5f1" stroke="#9dcabb" stroke-width="1.6"/>
+<text x="707.5" y="324" class="title" text-anchor="middle">2  Data Agent</text>
+<text x="707.5" y="356" class="body" text-anchor="middle">UN SDG indicators</text>
+<text x="707.5" y="381" class="body" text-anchor="middle">World Bank climate</text>
+<rect x="590" y="445" width="235" height="120" rx="15" fill="#eaf5f1" stroke="#9dcabb" stroke-width="1.6"/>
+<text x="707.5" y="479" class="title" text-anchor="middle">2  Evidence Agent</text>
+<text x="707.5" y="511" class="body" text-anchor="middle">World Bank reports</text>
+<text x="707.5" y="536" class="body" text-anchor="middle">BM25 + BGE-M3</text>
+<rect x="890" y="345" width="235" height="142" rx="15" fill="#fdf5e7" stroke="#dbc49a" stroke-width="1.6"/>
+<text x="1007.5" y="379" class="title" text-anchor="middle">3  Draft claims</text>
+<text x="1007.5" y="411" class="body" text-anchor="middle">Swahili statements</text>
+<text x="1007.5" y="436" class="body" text-anchor="middle">Evidence IDs</text>
+<text x="1007.5" y="461" class="body" text-anchor="middle">Calculation specifications</text>
+<rect x="1190" y="345" width="315" height="142" rx="15" fill="#f1eef9" stroke="#bbb0d8" stroke-width="1.6"/>
+<text x="1347.5" y="379" class="title" text-anchor="middle">4  Verification Agent</text>
+<text x="1347.5" y="411" class="body" text-anchor="middle">Model: evidence support</text>
+<text x="1347.5" y="436" class="body" text-anchor="middle">Python: citations + calculations</text>
+<text x="1347.5" y="461" class="body" text-anchor="middle">Return verdicts / retry tasks</text>
+<path d="M235 404 H300" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M525 404 H555 V350 H590" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M555 404 V505 H590" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M825 350 H855 V404 H890" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M825 505 H855 V404" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1125 404 H1190" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="707" y="269" class="small" text-anchor="middle">Worker tasks execute sequentially</text>
+<path d="M1347 345 V245 H555 V404" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="1040" y="235" class="small" text-anchor="middle">Additional retrieval, if resources permit</text>
+<path d="M1420 487 V540 H1007 V487" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="1230" y="567" class="small" text-anchor="middle">One draft revision, if resources permit</text>
+<rect x="300" y="650" width="290" height="130" rx="15" fill="#edf5fa" stroke="#b5cbdc" stroke-width="1.6"/>
+<text x="445.0" y="684" class="title" text-anchor="middle">Conversation state</text>
+<text x="445.0" y="716" class="body" text-anchor="middle">Place, topic, period, history</text>
+<text x="445.0" y="741" class="body" text-anchor="middle">Context only; not evidence</text>
+<rect x="1190" y="650" width="315" height="130" rx="15" fill="#e5f3ef" stroke="#83b9a7" stroke-width="1.6"/>
+<text x="1347.5" y="684" class="title" text-anchor="middle">Cited Swahili answer</text>
+<text x="1347.5" y="716" class="body" text-anchor="middle">Deterministic rendering</text>
+<text x="1347.5" y="741" class="body" text-anchor="middle">Accepted claims + source labels</text>
+<path d="M1347 487 V650" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1410" y="623" class="small" text-anchor="middle">Supported claims</text>
+<path d="M1190 713 H590" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="885" y="700" class="small" text-anchor="middle">Update bounded conversation history</text>
+<path d="M445 650 V590 H280 V318 H412 V345" fill="none" stroke="#536479" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="7 6"/>
+<text x="755" y="622" class="small" text-anchor="middle">Tool outputs form the evidence pool used in drafting and verification.</text>
+<text x="55" y="825" class="small" text-anchor="start">All model calls use LiteLLM. Budget checks precede calls; a single call can exceed the estimate.</text>
+<text x="55" y="852" class="small" text-anchor="start">IATI is optional and disabled in the held-out evaluation. Dashed arrows indicate conditional or context paths.</text>
+</svg>

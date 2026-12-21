@@ -1,0 +1,1660 @@
+{
+  "label": "system",
+  "timestamp_utc": "20261029T024405Z",
+  "summary": {
+    "n": 19,
+    "successes": 16,
+    "score": 0.8421052631578947,
+    "confidence": 0.95,
+    "ci_low": 0.6243407235682331,
+    "ci_high": 0.9447962896007217,
+    "latency_p50_s": 12.372,
+    "latency_p95_s": 40.28,
+    "detail": {
+      "indicator_ok": {
+        "n": 19,
+        "rate": 0.8421052631578947,
+        "ci_low": 0.6243407235682331,
+        "ci_high": 0.9447962896007217
+      },
+      "value_ok": {
+        "n": 19,
+        "rate": 0.8421052631578947,
+        "ci_low": 0.6243407235682331,
+        "ci_high": 0.9447962896007217
+      },
+      "gap_ok": null,
+      "mean_steps": 3.3684210526315788,
+      "mean_cost_usd": 0.002062894736842105,
+      "total_cost_usd": 0.039195,
+      "stop_reasons": {
+        "reported": 19
+      },
+      "errors": 0
+    }
+  },
+  "records": [
+    {
+      "id": "q-003",
+      "input": "Ni miezi gani ni mikavu zaidi nchini Kenya kwa wastani?",
+      "expected": [
+        {
+          "api": "cckp",
+          "code": "KEN",
+          "variable": "pr",
+          "label": "mean monthly rainfall (mm)",
+          "region": "national",
+          "country": "Kenya",
+          "period": "1991-2020 average",
+          "months": {
+            "01": 35.73,
+            "02": 24.16,
+            "03": 59.38,
+            "04": 108.83,
+            "05": 75.35,
+            "06": 42.37,
+            "07": 42.28,
+            "08": 44.6,
+            "09": 32.85,
+            "10": 66.38,
+            "11": 106.43,
+            "12": 62.68
+          }
+        }
+      ],
+      "output": {
+        "answer_sw": "Nchini Kenya, miezi mikavu zaidi kwa wastani (kulingana na data ya 1991-2020 kutoka World Bank) ni Februari (milimita 24.16), ikifuatiwa na Septemba (milimita 32.85) na Januari (milimita 35.73).",
+        "values": [
+          {
+            "country": "Kenya",
+            "variable": "pr",
+            "value": 24.16,
+            "source": "cckp",
+            "month": "02"
+          },
+          {
+            "source": "cckp",
+            "country": "Kenya",
+            "month": "09",
+            "variable": "pr",
+            "value": 32.85
+          },
+          {
+            "value": 35.73,
+            "source": "cckp",
+            "country": "Kenya",
+            "month": "01",
+            "variable": "pr"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 2,
+        "cost_usd": 0.001198,
+        "prompt_tokens": 3414,
+        "completion_tokens": 230,
+        "latency_s": 12.372,
+        "tool_trace": [
+          {
+            "name": "get_climate_monthly",
+            "arguments": {
+              "variable": "pr",
+              "place": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": false,
+          "indicator_ok": false,
+          "value_ok": false,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": false,
+              "value_ok": false,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": false,
+      "latency_s": 12.372,
+      "error": null
+    },
+    {
+      "id": "q-005",
+      "input": "Joto huwa kali kiasi gani Dodoma katika mwaka mzima?",
+      "expected": [
+        {
+          "api": "cckp",
+          "code": "TZA.25748359",
+          "variable": "tas",
+          "label": "mean monthly temperature (C)",
+          "region": "Dodoma",
+          "country": "Tanzania",
+          "period": "1991-2020 average",
+          "months": {
+            "01": 23.33,
+            "02": 23.44,
+            "03": 23.26,
+            "04": 22.68,
+            "05": 21.86,
+            "06": 20.44,
+            "07": 19.67,
+            "08": 20.51,
+            "09": 21.91,
+            "10": 23.42,
+            "11": 24.24,
+            "12": 23.94
+          }
+        }
+      ],
+      "output": {
+        "answer_sw": "Dodoma ina wastani wa joto la kila mwezi kuanzia nyuzi joto 19.67 mwezi Julai hadi nyuzi joto 24.24 mwezi Novemba (wastani wa 1991-2020, World Bank Climate Change Knowledge Portal). Hizi hapa ni wastani wa joto kwa kila mwezi: Januari (23.33\u00b0C), Februari (23.44\u00b0C), Machi (23.26\u00b0C), Aprili (22.68\u00b0C), Mei (21.86\u00b0C), Juni (20.44\u00b0C), Julai (19.67\u00b0C), Agosti (20.51\u00b0C), Septemba (21.91\u00b0C), Oktoba (23.42\u00b0C), Novemba (24.24\u00b0C), na Desemba (23.94\u00b0C).",
+        "values": [
+          {
+            "value": 23.33,
+            "place_code": "TZA.25748359",
+            "source": "cckp",
+            "country": "Tanzania",
+            "month": "01",
+            "variable": "tas",
+            "units": "degrees C"
+          },
+          {
+            "variable": "tas",
+            "month": "02",
+            "country": "Tanzania",
+            "units": "degrees C",
+            "place_code": "TZA.25748359",
+            "source": "cckp",
+            "value": 23.44
+          },
+          {
+            "value": 23.26,
+            "source": "cckp",
+            "place_code": "TZA.25748359",
+            "variable": "tas",
+            "month": "03",
+            "country": "Tanzania",
+            "units": "degrees C"
+          },
+          {
+            "source": "cckp",
+            "month": "04",
+            "units": "degrees C",
+            "country": "Tanzania",
+            "place_code": "TZA.25748359",
+            "value": 22.68,
+            "variable": "tas"
+          },
+          {
+            "place_code": "TZA.25748359",
+            "value": 21.86,
+            "source": "cckp",
+            "variable": "tas",
+            "month": "05",
+            "country": "Tanzania",
+            "units": "degrees C"
+          },
+          {
+            "variable": "tas",
+            "units": "degrees C",
+            "country": "Tanzania",
+            "month": "06",
+            "place_code": "TZA.25748359",
+            "source": "cckp",
+            "value": 20.44
+          },
+          {
+            "variable": "tas",
+            "value": 19.67,
+            "source": "cckp",
+            "country": "Tanzania",
+            "month": "07",
+            "place_code": "TZA.25748359",
+            "units": "degrees C"
+          },
+          {
+            "month": "08",
+            "units": "degrees C",
+            "place_code": "TZA.25748359",
+            "source": "cckp",
+            "country": "Tanzania",
+            "value": 20.51,
+            "variable": "tas"
+          },
+          {
+            "value": 21.91,
+            "variable": "tas",
+            "country": "Tanzania",
+            "source": "cckp",
+            "place_code": "TZA.25748359",
+            "month": "09",
+            "units": "degrees C"
+          },
+          {
+            "source": "cckp",
+            "value": 23.42,
+            "country": "Tanzania",
+            "variable": "tas",
+            "place_code": "TZA.25748359",
+            "month": "10",
+            "units": "degrees C"
+          },
+          {
+            "month": "11",
+            "source": "cckp",
+            "country": "Tanzania",
+            "units": "degrees C",
+            "variable": "tas",
+            "place_code": "TZA.25748359",
+            "value": 24.24
+          },
+          {
+            "units": "degrees C",
+            "country": "Tanzania",
+            "month": "12",
+            "place_code": "TZA.25748359",
+            "variable": "tas",
+            "source": "cckp",
+            "value": 23.94
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 2,
+        "cost_usd": 0.002354,
+        "prompt_tokens": 3426,
+        "completion_tokens": 998,
+        "latency_s": 8.796,
+        "tool_trace": [
+          {
+            "name": "get_climate_monthly",
+            "arguments": {
+              "place": "Dodoma",
+              "variable": "tas"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 8.796,
+      "error": null
+    },
+    {
+      "id": "q-006",
+      "input": "Ni asilimia ngapi ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa hivi karibuni?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "AG_PRD_FIESMS",
+          "label": "moderate or severe food insecurity",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 57.0,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kufikia mwaka 2024, asilimia 57 ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa, kulingana na takwimu za UN SDG.",
+        "values": [
+          {
+            "year": 2024,
+            "value": 57,
+            "source": "sdg",
+            "units": "PERCENT",
+            "series": "AG_PRD_FIESMS",
+            "country": "Tanzania"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001661,
+        "prompt_tokens": 5588,
+        "completion_tokens": 176,
+        "latency_s": 11.007,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "food insecurity"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "AG_PRD_FIESMS"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 11.007,
+      "error": null
+    },
+    {
+      "id": "q-007",
+      "input": "Ni asilimia ngapi ya Wakenya wanakosa chakula cha kutosha kulingana na takwimu za hivi karibuni?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SN_ITK_DEFC",
+          "label": "prevalence of undernourishment",
+          "country": "Kenya",
+          "year": 2024,
+          "value": 34.9,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kulingana na takwimu za hivi karibuni za mwaka 2024, asilimia 71.7 ya Wakenya wanakabiliwa na uhaba wa chakula wa wastani au mkali (kulingana na hifadhidata ya UN SDG).",
+        "values": [
+          {
+            "source": "sdg",
+            "value": 71.7,
+            "year": 2024,
+            "country": "Kenya",
+            "units": "PERCENT",
+            "series": "AG_PRD_FIESMS"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001681,
+        "prompt_tokens": 5595,
+        "completion_tokens": 188,
+        "latency_s": 11.024,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "food insecurity"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "AG_PRD_FIESMS",
+              "country": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": false,
+          "indicator_ok": false,
+          "value_ok": false,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": false,
+              "value_ok": false,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": false,
+      "latency_s": 11.024,
+      "error": null
+    },
+    {
+      "id": "q-008",
+      "input": "Je, uhaba wa chakula ni mkubwa zaidi Kenya au Tanzania?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "AG_PRD_FIESMS",
+          "label": "moderate or severe food insecurity",
+          "country": "Kenya",
+          "year": 2024,
+          "value": 71.7,
+          "units": "PERCENT"
+        },
+        {
+          "api": "sdg",
+          "series": "AG_PRD_FIESMS",
+          "label": "moderate or severe food insecurity",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 57.0,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Uhaba wa chakula (kwa kipimo cha watu wenye uhaba wa wastani au mkubwa) ni mkubwa zaidi nchini Kenya kuliko Tanzania. Kulingana na takwimu za mwaka 2024, Kenya ina asilimia 71.7 ya watu wenye uhaba wa chakula, wakati Tanzania ina asilimia 57.0. Takwimu hizi zinatoka kwenye Hifadhidata ya Kimataifa ya SDG ya Umoja wa Mataifa.",
+        "values": [
+          {
+            "country": "Kenya",
+            "units": "PERCENT",
+            "source": "sdg",
+            "series": "AG_PRD_FIESMS",
+            "value": 71.7,
+            "year": 2024
+          },
+          {
+            "year": 2024,
+            "country": "Tanzania",
+            "value": 57,
+            "series": "AG_PRD_FIESMS",
+            "units": "PERCENT",
+            "source": "sdg"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 4,
+        "cost_usd": 0.002503,
+        "prompt_tokens": 8123,
+        "completion_tokens": 315,
+        "latency_s": 16.485,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "food insecurity"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "AG_PRD_FIESMS",
+              "country": "Kenya"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "AG_PRD_FIESMS"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            },
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 16.485,
+      "error": null
+    },
+    {
+      "id": "q-023",
+      "input": "Ni asilimia ngapi ya watoto wa Tanzania walipata dozi tatu za chanjo ya DTP?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SH_ACS_DTP3",
+          "label": "DTP3 immunization coverage",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 83.0,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Nchini Tanzania, asilimia 83 ya watoto walipata dozi tatu za chanjo ya DTP kufikia mwaka 2024, kulingana na UN SDG Global Database.",
+        "values": [
+          {
+            "source": "sdg",
+            "year": 2024,
+            "units": "PERCENT",
+            "country": "Tanzania",
+            "value": 83,
+            "series": "SH_ACS_DTP3"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001691,
+        "prompt_tokens": 5731,
+        "completion_tokens": 172,
+        "latency_s": 11.373,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "DTP3 immunization coverage"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "SH_ACS_DTP3"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 11.373,
+      "error": null
+    },
+    {
+      "id": "q-027",
+      "input": "Ni asilimia ngapi ya kujifungua nchini Kenya kunahudhuriwa na wahudumu wa afya wenye ujuzi?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SH_STA_BRTC",
+          "label": "births attended by skilled staff",
+          "country": "Kenya",
+          "year": 2022,
+          "value": 89.3,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Nchini Kenya, asilimia 89.3 ya kujifungua ilihudhuriwa na wahudumu wa afya wenye ujuzi kufikia mwaka 2022 (Chanzo: UN SDG Global Database).",
+        "values": [
+          {
+            "units": "PERCENT",
+            "year": 2022,
+            "country": "Kenya",
+            "series": "SH_STA_BRTC",
+            "value": 89.3,
+            "source": "sdg"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001681,
+        "prompt_tokens": 5661,
+        "completion_tokens": 177,
+        "latency_s": 11.053,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "births attended by skilled health personnel"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SH_STA_BRTC",
+              "country": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 11.053,
+      "error": null
+    },
+    {
+      "id": "q-041",
+      "input": "Kiwango cha hivi karibuni cha wanaomaliza shule ya msingi nchini Tanzania ni kiasi gani?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SE_TOT_CPLR",
+          "label": "primary completion rate",
+          "country": "Tanzania",
+          "year": 2022,
+          "value": 74.45085,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kiwango cha hivi karibuni cha wanaomaliza shule ya msingi nchini Tanzania ni asilimia 74.45 kwa mwaka 2022, kulingana na UN SDG Global Database.",
+        "values": [
+          {
+            "value": 74.45085,
+            "year": 2022,
+            "series": "SE_TOT_CPLR",
+            "units": "PERCENT",
+            "source": "sdg",
+            "country": "Tanzania"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001698,
+        "prompt_tokens": 5627,
+        "completion_tokens": 194,
+        "latency_s": 11.315,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "primary education completion rate"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "dimension_filters": {
+                "Education level": "PRIMAR"
+              },
+              "series_code": "SE_TOT_CPLR",
+              "country": "Tanzania"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 11.315,
+      "error": null
+    },
+    {
+      "id": "q-044",
+      "input": "Ni asilimia ngapi ya watoto wa Tanzania hushiriki katika elimu ya awali iliyoandaliwa?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SE_PRE_PARTN",
+          "label": "pre-primary participation",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 67.96568,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kufikia mwaka 2024, asilimia 67.97 ya watoto nchini Tanzania hushiriki katika elimu ya awali iliyoandaliwa (mwaka mmoja kabla ya umri rasmi wa kuanza shule ya msingi), kulingana na hifadhidata ya UN SDG.",
+        "values": [
+          {
+            "country": "Tanzania",
+            "units": "PERCENT",
+            "value": 67.96568,
+            "year": 2024,
+            "series": "SE_PRE_PARTN",
+            "source": "sdg"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 4,
+        "cost_usd": 0.002436,
+        "prompt_tokens": 8383,
+        "completion_tokens": 227,
+        "latency_s": 16.436,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "early childhood education participation"
+            },
+            "error": null
+          },
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "participation rate in organized learning"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "SE_PRE_PARTN"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 16.436,
+      "error": null
+    },
+    {
+      "id": "q-045",
+      "input": "Ushiriki wa elimu ya awali nchini Kenya ulikuwa kiasi gani mwaka 2009?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SE_PRE_PARTN",
+          "label": "pre-primary participation",
+          "country": "Kenya",
+          "year": 2009,
+          "value": 47.05388,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Ushiriki wa elimu ya awali (kujifunza kwa utaratibu mwaka mmoja kabla ya kuanza shule ya msingi) nchini Kenya ulikuwa asilimia 47.05 mwaka 2009, kulingana na hifadhidata ya UN SDG.",
+        "values": [
+          {
+            "country": "Kenya",
+            "source": "sdg",
+            "units": "PERCENT",
+            "value": 47.05388,
+            "year": 2009,
+            "series": "SE_PRE_PARTN"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 4,
+        "cost_usd": 0.002403,
+        "prompt_tokens": 8254,
+        "completion_tokens": 226,
+        "latency_s": 22.821,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "early childhood education participation"
+            },
+            "error": null
+          },
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "pre-primary education participation"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SE_PRE_PARTN",
+              "year": 2009,
+              "country": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 22.821,
+      "error": null
+    },
+    {
+      "id": "q-047",
+      "input": "Kiwango cha kumaliza shule ya msingi nchini Tanzania kimebadilikaje tangu mwaka 2002?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SE_TOT_CPLR",
+          "label": "primary completion rate",
+          "country": "Tanzania",
+          "first": {
+            "year": 2002,
+            "value": 59.70567,
+            "units": "PERCENT"
+          },
+          "latest": {
+            "year": 2022,
+            "value": 74.45085,
+            "units": "PERCENT"
+          },
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kiwango cha kumaliza shule ya msingi nchini Tanzania kimeongezeka kutoka asilimia 59.71 mwaka 2002 hadi asilimia 74.45 mwaka 2022 (Chanzo: UN SDG Global Database).",
+        "values": [
+          {
+            "country": "Tanzania",
+            "series": "SE_TOT_CPLR",
+            "source": "sdg",
+            "year": 2002,
+            "value": 59.70567,
+            "units": "PERCENT"
+          },
+          {
+            "series": "SE_TOT_CPLR",
+            "country": "Tanzania",
+            "units": "PERCENT",
+            "value": 74.45085,
+            "year": 2022,
+            "source": "sdg"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 5,
+        "cost_usd": 0.003065,
+        "prompt_tokens": 10432,
+        "completion_tokens": 305,
+        "latency_s": 26.002,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "primary completion rate"
+            },
+            "error": null
+          },
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "primary completion rate total"
+            },
+            "error": null
+          },
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "completion rate"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "year": 2002,
+              "dimension_filters": {
+                "Education level": "PRIMAR"
+              },
+              "country": "Tanzania",
+              "series_code": "SE_TOT_CPLR"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 26.002,
+      "error": null
+    },
+    {
+      "id": "q-061",
+      "input": "Ni asilimia ngapi ya Watanzania wana huduma ya umeme?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "EG_ACS_ELEC",
+          "label": "access to electricity",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 52.4,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kufikia mwaka 2024, asilimia 52.4 ya Watanzania wana huduma ya umeme, kulingana na UN SDG Global Database.",
+        "values": [
+          {
+            "units": "PERCENT",
+            "value": 52.4,
+            "source": "sdg",
+            "year": 2024,
+            "country": "Tanzania",
+            "series": "EG_ACS_ELEC"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001675,
+        "prompt_tokens": 5718,
+        "completion_tokens": 164,
+        "latency_s": 11.495,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "electricity access"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "EG_ACS_ELEC"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 11.496,
+      "error": null
+    },
+    {
+      "id": "q-063",
+      "input": "Je, upatikanaji wa umeme ni mkubwa zaidi Kenya au Tanzania?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "EG_ACS_ELEC",
+          "label": "access to electricity",
+          "country": "Kenya",
+          "year": 2024,
+          "value": 77.0,
+          "units": "PERCENT"
+        },
+        {
+          "api": "sdg",
+          "series": "EG_ACS_ELEC",
+          "label": "access to electricity",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 52.4,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Upatikanaji wa umeme ni mkubwa zaidi nchini Kenya. Kufikia mwaka 2024, asilimia 77 ya watu nchini Kenya wana umeme, ikilinganishwa na asilimia 52.4 nchini Tanzania (kulingana na takwimu za UN SDG).",
+        "values": [
+          {
+            "country": "Kenya",
+            "units": "PERCENT",
+            "series": "EG_ACS_ELEC",
+            "source": "sdg",
+            "value": 77,
+            "year": 2024
+          },
+          {
+            "value": 52.4,
+            "year": 2024,
+            "units": "PERCENT",
+            "series": "EG_ACS_ELEC",
+            "source": "sdg",
+            "country": "Tanzania"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 4,
+        "cost_usd": 0.002532,
+        "prompt_tokens": 8519,
+        "completion_tokens": 268,
+        "latency_s": 16.434,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "electricity access"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Kenya",
+              "series_code": "EG_ACS_ELEC"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "EG_ACS_ELEC"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            },
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 16.434,
+      "error": null
+    },
+    {
+      "id": "q-064",
+      "input": "Ni asilimia ngapi ya Watanzania hutumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SH_SAN_SAFE",
+          "label": "safely managed sanitation",
+          "country": "Tanzania",
+          "year": 2024,
+          "value": 28.46079254,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kufikia mwaka 2024, asilimia 28.46 ya Watanzania hutumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama, kulingana na hifadhidata ya UN SDG.",
+        "values": [
+          {
+            "value": 28.46079254,
+            "series": "SH_SAN_SAFE",
+            "country": "Tanzania",
+            "units": "PERCENT",
+            "year": 2024,
+            "source": "sdg"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001748,
+        "prompt_tokens": 5859,
+        "completion_tokens": 189,
+        "latency_s": 12.714,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "safely managed sanitation services"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SH_SAN_SAFE",
+              "country": "Tanzania"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 12.715,
+      "error": null
+    },
+    {
+      "id": "q-067",
+      "input": "Ni kiasi gani cha nishati ya mwisho ya Tanzania hutoka vyanzo mbadala, ikilinganishwa na Kenya?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "EG_FEC_RNEW",
+          "label": "renewable share of final energy",
+          "country": "Tanzania",
+          "year": 2023,
+          "value": 78.06,
+          "units": "PERCENT"
+        },
+        {
+          "api": "sdg",
+          "series": "EG_FEC_RNEW",
+          "label": "renewable share of final energy",
+          "country": "Kenya",
+          "year": 2023,
+          "value": 68.6,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kufikia mwaka 2023, sehemu ya nishati mbadala katika jumla ya matumizi ya nishati ya mwisho ilikuwa 78.06% nchini Tanzania na 68.6% nchini Kenya (kulingana na UN SDG Global Database). Hivyo, Tanzania ina asilimia kubwa zaidi ya nishati mbadala ikilinganishwa na Kenya.",
+        "values": [
+          {
+            "series": "EG_FEC_RNEW",
+            "source": "sdg",
+            "value": 78.06,
+            "year": 2023,
+            "country": "Tanzania",
+            "units": "PERCENT"
+          },
+          {
+            "country": "Kenya",
+            "year": 2023,
+            "units": "PERCENT",
+            "series": "EG_FEC_RNEW",
+            "source": "sdg",
+            "value": 68.6
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 4,
+        "cost_usd": 0.00265,
+        "prompt_tokens": 8807,
+        "completion_tokens": 299,
+        "latency_s": 16.21,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "renewable energy share in total final energy consumption"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "EG_FEC_RNEW"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "EG_FEC_RNEW",
+              "country": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            },
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 16.21,
+      "error": null
+    },
+    {
+      "id": "q-082",
+      "input": "Ni asilimia ngapi ya Wakenya wanaishi chini ya mstari wa umaskini wa kimataifa kulingana na data ya hivi karibuni?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SI_POV_DAY1",
+          "label": "below international poverty line",
+          "country": "Kenya",
+          "year": 2022,
+          "value": 45.5,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kulingana na data ya hivi karibuni ya mwaka 2022, asilimia 45.5 ya Wakenya wanaishi chini ya mstari wa umaskini wa kimataifa (kulingana na UN SDG Global Database).",
+        "values": [
+          {
+            "series": "SI_POV_DAY1",
+            "source": "sdg",
+            "country": "Kenya",
+            "value": 45.5,
+            "units": "PERCENT",
+            "year": 2022
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001662,
+        "prompt_tokens": 5569,
+        "completion_tokens": 180,
+        "latency_s": 11.715,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "poverty international poverty line"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SI_POV_DAY1",
+              "country": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 11.715,
+      "error": null
+    },
+    {
+      "id": "q-083",
+      "input": "Ni asilimia ngapi ya Watanzania wanaishi chini ya mstari wa umaskini wa kitaifa?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SI_POV_NAHC",
+          "label": "below national poverty line",
+          "country": "Tanzania",
+          "year": 2018,
+          "value": 26.4,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kulingana na takwimu za hivi karibuni kutoka UN SDG Global Database, asilimia 26.4 ya Watanzania waliishi chini ya mstari wa umaskini wa kitaifa mnamo mwaka 2018.",
+        "values": [
+          {
+            "value": 26.4,
+            "year": 2018,
+            "country": "Tanzania",
+            "series": "SI_POV_NAHC",
+            "source": "sdg",
+            "units": "PERCENT"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001638,
+        "prompt_tokens": 5454,
+        "completion_tokens": 183,
+        "latency_s": 10.677,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "poverty national poverty line"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SI_POV_NAHC",
+              "country": "Tanzania"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 10.677,
+      "error": null
+    },
+    {
+      "id": "q-085",
+      "input": "Je, umaskini wa kitaifa ni mkubwa zaidi Kenya au Tanzania?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SI_POV_NAHC",
+          "label": "below national poverty line",
+          "country": "Kenya",
+          "year": 2022,
+          "value": 39.8,
+          "units": "PERCENT"
+        },
+        {
+          "api": "sdg",
+          "series": "SI_POV_NAHC",
+          "label": "below national poverty line",
+          "country": "Tanzania",
+          "year": 2018,
+          "value": 26.4,
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Kulingana na takwimu za hivi karibuni, umaskini wa kitaifa ni mkubwa zaidi nchini Kenya (asilimia 39.8 mwaka 2022) ikilinganishwa na Tanzania (asilimia 26.4 mwaka 2018). Takwimu hizi zinatoka kwenye Hifadhidata ya Kimataifa ya SDG.",
+        "values": [
+          {
+            "units": "PERCENT",
+            "source": "sdg",
+            "country": "Kenya",
+            "year": 2022,
+            "value": 39.8,
+            "series": "SI_POV_NAHC"
+          },
+          {
+            "country": "Tanzania",
+            "value": 26.4,
+            "series": "SI_POV_NAHC",
+            "year": 2018,
+            "source": "sdg",
+            "units": "PERCENT"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 5,
+        "cost_usd": 0.003068,
+        "prompt_tokens": 10393,
+        "completion_tokens": 313,
+        "latency_s": 24.023,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "poverty headcount ratio"
+            },
+            "error": null
+          },
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "poverty headcount ratio at national poverty lines"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SI_POV_NAHC",
+              "country": "Kenya"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "country": "Tanzania",
+              "series_code": "SI_POV_NAHC"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": true,
+          "indicator_ok": true,
+          "value_ok": true,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            },
+            {
+              "indicator_ok": true,
+              "value_ok": true,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": true,
+      "latency_s": 24.023,
+      "error": null
+    },
+    {
+      "id": "q-087",
+      "input": "Wigo wa msaada wa kijamii nchini Kenya umebadilikaje kwa muda?",
+      "expected": [
+        {
+          "api": "sdg",
+          "series": "SI_COV_SOCAST",
+          "label": "social assistance coverage",
+          "country": "Kenya",
+          "first": {
+            "year": 2005,
+            "value": 20.0,
+            "units": "PERCENT"
+          },
+          "latest": {
+            "year": 2021,
+            "value": 5.0,
+            "units": "PERCENT"
+          },
+          "units": "PERCENT"
+        }
+      ],
+      "output": {
+        "answer_sw": "Nchini Kenya, wigo wa msaada wa kijamii (asilimia ya watu wanaofaidika na angalau faida moja ya ulinzi wa kijamii) umepungua kidogo kwa muda: ulikuwa asilimia 10.4 mwaka 2015, asilimia 10.1 mwaka 2019, na asilimia 9 mwaka 2021 (Chanzo: UN SDG Global Database).",
+        "values": [
+          {
+            "country": "Kenya",
+            "year": 2015,
+            "value": 10.4,
+            "source": "sdg",
+            "units": "PERCENT",
+            "series": "SI_COV_BENFTS"
+          },
+          {
+            "source": "sdg",
+            "country": "Kenya",
+            "units": "PERCENT",
+            "year": 2019,
+            "series": "SI_COV_BENFTS",
+            "value": 10.1
+          },
+          {
+            "units": "PERCENT",
+            "series": "SI_COV_BENFTS",
+            "value": 9,
+            "source": "sdg",
+            "year": 2021,
+            "country": "Kenya"
+          }
+        ],
+        "data_missing": false,
+        "stop_reason": "reported",
+        "steps": 3,
+        "cost_usd": 0.001851,
+        "prompt_tokens": 5497,
+        "completion_tokens": 318,
+        "latency_s": 40.28,
+        "tool_trace": [
+          {
+            "name": "search_sdg_series",
+            "arguments": {
+              "query": "social protection coverage"
+            },
+            "error": null
+          },
+          {
+            "name": "get_sdg_data",
+            "arguments": {
+              "series_code": "SI_COV_BENFTS",
+              "country": "Kenya"
+            },
+            "error": null
+          }
+        ],
+        "score": {
+          "correct": false,
+          "indicator_ok": false,
+          "value_ok": false,
+          "gap_ok": null,
+          "entries": [
+            {
+              "indicator_ok": false,
+              "value_ok": false,
+              "gap_ok": null
+            }
+          ]
+        }
+      },
+      "correct": false,
+      "latency_s": 40.28,
+      "error": null
+    }
+  ]
+}

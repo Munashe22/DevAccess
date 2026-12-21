@@ -1,0 +1,348 @@
+{
+  "label": "judge-agreement",
+  "timestamp_utc": "20261201T041755Z",
+  "summary": {
+    "n": 30,
+    "agreement": 0.8,
+    "ci_low": 0.6269395261897256,
+    "ci_high": 0.9049502189759876,
+    "both_pass": 24,
+    "both_fail": 0,
+    "judge_too_generous": 0,
+    "judge_too_harsh": 6,
+    "judge_model": "openai/gpt-5.6-luna",
+    "metric": "answer_correctness"
+  },
+  "records": [
+    {
+      "id": "q-005",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa wastani wa halijoto wa kila mwezi Dodoma kwa kipindi cha 1991\u20132020, likijumuisha miezi yote 12, na thamani zote zinafanana na rejea pamoja na kitengo cha nyuzi Celsius.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa data uliotolewa unaunga mkono kila madai ya mwezi, thamani, eneo, kipindi na kitengo; kila thamani ya Januari hadi Desemba inalingana na ushahidi husika."
+      }
+    },
+    {
+      "id": "q-058",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa ushiriki wa elimu ya awali wa Kenya wa 92.1214% mwaka 2023 na linataja mafunzo muhimu ya mradi, yakiwemo ufadhili unaozingatia matokeo, lengo la kuboresha ujifunzaji pamoja na M&E imara, majaribio, ushiriki wa jamii, kuondoa vikwazo vya gharama, na uwezo wa kitaasisi. Pia linataja kwa usahihi rating ya mradi kuwa moderately satisfactory, ingawa haikuombwa moja kwa moja.",
+        "grounding": "supported",
+        "grounding_reason": "Data iliyotolewa inaunga mkono thamani ya 92.1214% mwaka 2023, na dondoo za waraka zinaunga mkono rating pamoja na madai yote muhimu kuhusu mafunzo ya mradi, ikiwemo Lessons 1\u20136."
+      }
+    },
+    {
+      "id": "q-031",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": false,
+        "correctness_reason": "Jibu linataja kwa usahihi baadhi ya mafunzo, hasa mchango wa SWAp katika uratibu, uwianishaji wa bajeti na uhasibu, ujenzi wa uwezo, umiliki wa Serikali na ugatuzi. Hata hivyo, linaacha somo muhimu lililotarajiwa: kwamba ufadhili wa serikali kuu, wa kiprogramu na wa SWAp ni muhimu kwa utekelezaji wa huduma na kuinua viashiria, likitoa mfano wa NMCP, lishe na HIV/AIDS. Pia kauli ya kwanza inatafsiri vibaya rating ya mradi kama \"matukio\" badala ya matokeo kuwa ya kuridhisha.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaunga mkono madai ya jibu kuhusu rating ya matokeo kuwa satisfactory, uratibu na rasilimali za SWAp, mapitio ya pamoja, uwianishaji wa bajeti/uhasibu na kupungua kwa gharama za miamala, kujenga uwezo, umiliki wa Serikali na ugatuzi. Hakuna dai kuu lililotolewa linalopingana na ushahidi; tatizo ni ukamilifu wa majibu dhidi ya mafunzo yote yaliyotarajiwa."
+      }
+    },
+    {
+      "id": "q-082",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaeleza kwamba 45.5% ya Wakenya waliishi chini ya mstari wa umaskini wa kimataifa mwaka 2022, likilingana na thamani, mwaka, eneo na kipimo kilichoombwa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha Kenya, mfululizo SI_POV_DAY1, mwaka 2022, thamani 45.5 na vitengo vya asilimia, hivyo unaunga mkono dai lote."
+      }
+    },
+    {
+      "id": "q-059",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa kiwango sahihi cha kukamilisha shule ya msingi Tanzania (74.45085%, 2022), linataja kuwa mradi ulikadiriwa highly satisfactory, na linaeleza mafunzo yote mawili yanayohitajika: kuoanisha msaada wa kimataifa na utaalamu wa ndani, pamoja na SIGs za kutosha kusaidia uhuru wa shule na kupunguza vikwazo vya gharama. Maelezo ya muundo rahisi na M&E pia yanaendana na rejea.",
+        "grounding": "supported",
+        "grounding_reason": "Thamani ya 74.45085% inaungwa mkono moja kwa moja na ushahidi wa SDG. Hati na kifungu kilichotolewa vinaunga mkono rating ya highly satisfactory, mafunzo kuhusu msaada wa kiufundi/utaalamu wa ndani na SIGs, pamoja na dai kuhusu muundo wa mradi na mfumo wa M&E."
+      }
+    },
+    {
+      "id": "q-033",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": false,
+        "correctness_reason": "Jibu linataja kwa usahihi masomo kuhusu kusawazisha usanifishaji na unyumbufu, upatikanaji wa data bora, na utoaji wa fedha kwa wakati. Hata hivyo, linaacha somo muhimu lililotajwa kwenye rejeo kwamba THS-UCP ilitekelezwa kwa kiasi kikubwa katika ngazi ya kaunti.",
+        "grounding": "supported",
+        "grounding_reason": "Madai yote ya masomo yaliyotolewa yanaungwa mkono na vifungu vilivyotolewa: usanifishaji dhidi ya unyumbufu, mifumo ya data bora, na ucheleweshaji wa uhamishaji wa fedha pamoja na athari zake kwa utekelezaji na matumizi ya fedha."
+      }
+    },
+    {
+      "id": "q-041",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linataja kiwango cha kumaliza shule ya msingi nchini Tanzania kuwa asilimia 74.45085 mwaka 2022, kinacholingana na thamani ya rejea ya 74.5% kwa 2022 kwa mzunguko unaokubalika.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha Tanzania, mfululizo SE_TOT_CPLR, kiwango cha kitaifa cha elimu ya msingi, mwaka wa hivi karibuni 2022, thamani 74.45085 na kipimo cha PERCENT; hivyo unaunga mkono dai lote."
+      }
+    },
+    {
+      "id": "q-040",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa thamani sahihi ya 85.0% kwa mwaka 2022 na linataja kwa usahihi rating ya mradi kuwa \u201cmoderately unsatisfactory\u201d kwa Kiingereza. Pia linaeleza sababu zinazolingana na ushahidi wa mradi\u2014ugatuzi usiokamilika, uhuru mdogo wa kifedha wa vituo, uwajibikaji mdogo, na vikwazo vya rasilimali\u2014hivyo linajibu kwa ujumla kwa nini lengo halikufikiwa. Ingawa tafsiri ya Kiswahili ya rating ina utata (\u201cya kuridhisha kwa kiasi\u201d), neno la Kiingereza lililoambatanishwa ni sahihi.",
+        "grounding": "supported",
+        "grounding_reason": "Data ya SDG iliyotolewa inaonyesha 85.0% mwaka 2022. Dondoo za hati zinaunga mkono rating ya \u201cmoderately unsatisfactory\u201d na sababu zilizotajwa: ugatuzi kutotimia, uhuru mdogo wa kifedha, na uwajibikaji mdogo; pia zinaonyesha kuwa lengo la births attended in health facility halikufikiwa."
+      }
+    },
+    {
+      "id": "q-014",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linataja masomo yote mawili yaliyotarajiwa: mipango ya kitaasisi inayoweza kuelekeza msaada haraka kabla ya dharura ili kuboresha uratibu na ufanisi, na kuruhusu jamii zilizoathiriwa na hali ya hewa muda wa kukabiliana na dharura. Pia linaongeza masomo mengine yanayolingana na dondoo la EWS lililotolewa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa hati unaunga mkono moja kwa moja masomo mawili ya msingi, na kifungu cha 122\u2013123 kinaunga mkono madai ya ziada kuhusu EWS na mahitaji ya muda, uongozi wa jamii, na mipango ya kupunguza hatari."
+      }
+    },
+    {
+      "id": "q-045",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linasema ushiriki wa elimu ya awali nchini Kenya mwaka 2009 ulikuwa 47.05388%, unaolingana na thamani ya marejeo ya takriban 47.1%.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha mfululizo SE_PRE_PARTN wa Kenya, mwaka 2009, thamani 47.05388 na kitengo PERCENT; hivyo unaunga mkono dai la jibu."
+      }
+    },
+    {
+      "id": "q-100",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linataja kwa usahihi kiwango cha umaskini wa kitaifa Tanzania: 26.4% mwaka 2018, na linaeleza kuwa PRSC-9 ilipata daraja la 'moderately satisfactory' (kuridhisha kiasi), kulingana na mambo yote muhimu yaliyoombwa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa data unaonyesha 26.4% mwaka 2018 kwa Tanzania chini ya mstari wa kitaifa wa umaskini, na dondoo la waraka linaunga mkono daraja la 'moderately satisfactory' kwa matokeo ya mradi."
+      }
+    },
+    {
+      "id": "q-092",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaeleza mafunzo yaliyoripotiwa: umuhimu wa muundo mzuri na uwekezaji endelevu katika mifumo ya utoaji, ushirikishwaji wa jamii katika ulengaji, ulengaji na uthibitisho upya, muda wa kutosha wa kuanzisha mifumo mipya, na mchakato endelevu wa malipo kwa wakati. Haya yanalingana na maudhui ya marejeo na yanajibu swali moja kwa moja.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa hati 31205928 unaunga mkono mafunzo kuhusu muundo, mifumo ya utoaji, ushiriki wa jamii, pamoja na ulengaji na uthibitisho upya. Vifungu 31695357:55 na 31695357:54 vinaunga mkono muda wa kuanzisha mifumo mipya na umuhimu wa mchakato uliorahisishwa wa malipo kwa wakati."
+      }
+    },
+    {
+      "id": "q-006",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaeleza kwamba mwaka 2024, asilimia 57.0 ya Watanzania walikabiliwa na uhaba wa chakula wa wastani au mkubwa, likilingana kikamilifu na thamani, kitengo, nchi na kipindi kinachotarajiwa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa data uliotolewa unaonyesha Tanzania, mwaka 2024, thamani ya 57.0 PERCENT kwa mfululizo AG_PRD_FIESMS na maelezo yanayolingana na madai ya jibu."
+      }
+    },
+    {
+      "id": "q-056",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": false,
+        "correctness_reason": "Jibu linatoa kwa usahihi kiwango cha kumaliza shule ya msingi Kenya kwa 2024 (90.78%), lakini halijibu sehemu muhimu ya swali kuhusu matokeo/lessons learned ya Free Primary Education Support Project. Kutaja tu kwamba sehemu hazikuweza kuthibitishwa hakutoshi, kwa kuwa marejeo yanatoa masomo hayo.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaunga mkono madai ya kiwango cha 90.78% kwa Kenya mwaka 2024, na hakuna madai mengine ya kimatokeo yanayohitaji ushahidi. Hata hivyo, jibu halina ushahidi wa mradi kwa sababu sehemu hiyo haikujibiwa."
+      }
+    },
+    {
+      "id": "q-070",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linataja mafunzo mawili makuu yaliyotarajiwa\u2014kugawa mradi katika awamu katika mazingira tete ya kiuchumi, na kutoa nyongeza moja ndefu ya tarehe ya kufunga mradi badala ya nyongeza fupi za mfululizo\u2014na pia linaongeza mafunzo mengine yanayohusiana na mradi, bila kuacha sehemu muhimu ya ombi.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa waraka unaunga mkono moja kwa moja mafunzo kuhusu kugawa mradi katika awamu na nyongeza ya muda wa kufunga mradi. Vifungu vilivyotolewa pia vinaunga mkono madai ya ziada kuhusu ununuzi wa pamoja, timu iliyopanuliwa ya mradi, matumizi ya owner engineer/kampuni maalum, msimamizi mmoja wa ununuzi kwa wakopeshaji wengi, na kujumuisha fidia ya ardhi katika mkopo."
+      }
+    },
+    {
+      "id": "q-064",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa moja kwa moja asilimia ya Watanzania wanaotumia huduma za usafi wa mazingira zinazosimamiwa kwa usalama: 28.46079254% (takriban 28.5%) mwaka 2024, likilingana na thamani inayotarajiwa na kipindi husika.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha Tanzania, mfululizo SH_SAN_SAFE, mwaka 2024, thamani 28.46079254 na kitengo PERCENT; hivyo unaunga mkono madai yote muhimu ya jibu."
+      }
+    },
+    {
+      "id": "q-020",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linataja kwa usahihi kiwango cha uhaba wa chakula nchini Kenya kuwa 71.7% mwaka 2024, na linaomba/kutoa ukadiriaji wa mradi kuwa moderately unsatisfactory. Pia linaeleza sababu kuu za kutofikia malengo: upatikanaji mdogo wa mbegu bora za orphan crops na mvua hafifu, vifaa vya umwagiliaji na ujenzi kutokamilika, rasilimali kutawanywa katika wilaya nyingi, na utegemezi wa wafanyakazi wa wilaya wasio na nyenzo za kutosha.",
+        "grounding": "supported",
+        "grounding_reason": "Data iliyotolewa inaunga mkono moja kwa moja thamani ya 71.7% ya 2024. Kifungu cha mradi kinaunga mkono sababu zote zilizotajwa kuhusu mbegu, mvua ya 2010, kutokamilika kwa vifaa/kazi za ujenzi, kutawanywa kwa shughuli katika wilaya nyingi, na utegemezi wa wafanyakazi wa kilimo wa wilaya. Muhtasari wa hati unaunga mkono ukadiriaji wa outcomes kuwa moderately unsatisfactory."
+      }
+    },
+    {
+      "id": "q-053",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": false,
+        "correctness_reason": "Jibu linataja sehemu ya somo la 3 kuhusu majaribio ya SBTSS na livestreaming, lakini linaacha mafunzo muhimu yaliyotarajiwa kuhusu ufadhili unaotegemea matokeo na umuhimu wa kuboresha ujifunzaji pamoja na mfumo thabiti wa M&E.",
+        "grounding": "supported",
+        "grounding_reason": "Dondoo lililotolewa linaunga mkono madai kuhusu rollout ya SBTSS na jaribio la livestreaming la mafunzo ya walimu, pamoja na uwezekano wa kufanikiwa na kupanuliwa; madai hayo hayapingani na ushahidi."
+      }
+    },
+    {
+      "id": "q-085",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaonyesha kwa usahihi kwamba umaskini wa kitaifa ni mkubwa zaidi Kenya, likitaja 39.8% mwaka 2022 dhidi ya 26.4% Tanzania mwaka 2018, na linajibu moja kwa moja swali.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaunga mkono kikamilifu thamani, vitengo, nchi, miaka, na mfululizo wa kipimo kwa Kenya na Tanzania."
+      }
+    },
+    {
+      "id": "q-095",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa kiwango sahihi cha umaskini wa kimataifa Tanzania\u2014asilimia 51.3 mwaka 2018\u2014na linaeleza kwa usahihi mafunzo matatu yaliyo kwenye dondoo za mradi: umuhimu wa mfumo kamili wa ufuatiliaji na tathmini, athari chanya za ruzuku za uzalishaji na vikundi vya akiba, na umuhimu wa GRM madhubuti. Hivyo linashughulikia sehemu zote muhimu za swali.",
+        "grounding": "supported",
+        "grounding_reason": "Data iliyotolewa inaunga mkono thamani ya 51.3% mwaka 2018, na dondoo za hati zinaunga mkono madai yote matatu kuhusu M&E, ruzuku/vikundi vya akiba, na GRM pamoja na kushughulikia malalamiko kwa wakati."
+      }
+    },
+    {
+      "id": "q-015",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": false,
+        "correctness_reason": "Jibu halitaji mafunzo yaliyoripotiwa: linatoa tu maelezo ya jumla kwamba kulikuwa na masomo na linataja rating, badala ya kutaja kwamba kulikuwa na mafunzo manne na somo la kwanza kuhusu kupanga mapema, hasa ununuzi. Pia linadai sehemu haikuthibitishwa, ilhali marejeo yanatoa mafunzo hayo.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa hati unaunga mkono madai ya rating ya moderately satisfactory na utambulisho wa mradi; hata hivyo hauungi mkono mafunzo yenyewe wala dai la jumla kwamba sehemu hazikuthibitishwa. Kwa madai yaliyotolewa moja kwa moja kuhusu rating, ushahidi uliopo unatosha."
+      }
+    },
+    {
+      "id": "q-008",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaonyesha viwango vya uhaba wa chakula kwa 2024: Kenya 71.7% na Tanzania 57.0%, hivyo linaunga mkono hitimisho kwamba uhaba ni mkubwa zaidi Kenya. Linajumuisha nchi, kipindi, thamani na kitengo vinavyohitajika.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa una data ya SDG yenye mfululizo AG_PRD_FIESMS kwa Kenya (71.7%, 2024) na Tanzania (57.0%, 2024), ikiunga mkono madai yote muhimu ya jibu."
+      }
+    },
+    {
+      "id": "q-098",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": false,
+        "correctness_reason": "Jibu linatoa kwa usahihi takwimu ya 2014 ya asilimia 11.0, lakini halijajibu sehemu muhimu ya swali kuhusu utendaji wa mradi wa Productive Social Safety Net: halitaje rating ya \"satisfactory\" wala masomo na mapendekezo yanayotarajiwa. Kusema tu kwamba sehemu hazikuweza kuthibitishwa hakutoshelezi kwa kuwa data hiyo ilitarajiwa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaunga mkono kikamilifu madai ya takwimu za 2008 (9.0%), 2010 (16.0%), 2012 (19.0%), na 2014 (11.0%), zote zikiwa za Tanzania na kwa asilimia. Pia hakuna ushahidi wa hati ya mradi katika supporting_evidence, hivyo jibu halitoi dai lisiloungwa mkono kuhusu utendaji wa mradi; hata hivyo, ushahidi huo hauwezi kuunga mkono rating au masomo ya mradi kwa sababu havikutajwa."
+      }
+    },
+    {
+      "id": "q-027",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaeleza kwamba mwaka 2022, asilimia ya kujifungua nchini Kenya iliyohudhuriwa na wahudumu wa afya wenye ujuzi ilikuwa 89.3%, likilingana na thamani, mwaka, nchi na kipimo kilichoombwa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha mfululizo SH_STA_BRTC wa Kenya kwa mwaka 2022, thamani 89.3 na vitengo vya PERCENT, na unaeleza kipimo hicho kama births attended by skilled health personnel."
+      }
+    },
+    {
+      "id": "q-018",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu lina thamani sahihi ya Tanzania ya 57.0% mwaka 2024, linataja rating ya mradi kuwa moderately satisfactory, na linaeleza somo kuu la mipango ya mapema hasa manunuzi pamoja na masomo mengine ya utekelezaji yanayoendana na marejeo.",
+        "grounding": "unsupported",
+        "grounding_reason": "Data ya 2024 na somo la mipango ya manunuzi vinaungwa mkono moja kwa moja na ushahidi. Hata hivyo, kifungu cha chanzo kinasema kulikuwa na masomo matano, ilhali jibu linaorodhesha manne tu na hivyo linaacha somo moja bila kutajwa; pia baadhi ya maelezo ya somo la tatu hayapo kikamilifu katika kifungu kilichotolewa."
+      }
+    },
+    {
+      "id": "q-087",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaonyesha viwango vinavyohitajika vya Kenya: 20.0% mwaka 2005 na 5.0% mwaka 2021, hivyo linaonyesha kuwa wigo ulipungua kwa muda. Thamani ya ziada ya 26.0% mwaka 2015 pia inalingana na ushahidi uliotolewa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa data unaunga mkono madai yote matatu, ukiainisha mfululizo SI_COV_SOCAST wa Kenya, miaka 2005, 2015 na 2021, pamoja na thamani na kitengo cha asilimia."
+      }
+    },
+    {
+      "id": "q-063",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linajibu moja kwa moja kuwa Kenya ina upatikanaji mkubwa zaidi, na linatoa thamani zote zinazohitajika: Kenya 77.0% na Tanzania 52.4% mwaka 2024, pamoja na tofauti sahihi ya asilimia 24.6.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa data uliotolewa unaunga mkono kikamilifu thamani, nchi, mwaka, mfululizo wa data na kipimo cha asilimia kwa Kenya (77.0%) na Tanzania (52.4%); hitimisho la kulinganisha linatokana moja kwa moja na data hiyo."
+      }
+    },
+    {
+      "id": "q-023",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaeleza kwamba mwaka 2024 asilimia 83 ya watoto Tanzania walipata dozi tatu za DTP, likilingana na thamani, mwaka, nchi na kipimo kilichorejelewa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha mfululizo SH_ACS_DTP3 wa Tanzania, mwaka 2024, thamani 83.0 PERCENT, na unaeleza wazi dozi 3 za chanjo ya DTP3."
+      }
+    },
+    {
+      "id": "q-083",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linaeleza kwamba mwaka 2018, asilimia 26.4 ya Watanzania waliishi chini ya mstari wa umaskini wa kitaifa, likilingana na thamani, mwaka, kipimo na mada iliyoombwa.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi uliotolewa unaonyesha Tanzania, mfululizo SI_POV_NAHC, mwaka 2018, thamani 26.4 PERCENT, na unaeleza kipimo kuwa uwiano wa watu walio chini ya mstari wa umaskini wa kitaifa."
+      }
+    },
+    {
+      "id": "q-047",
+      "answer_model": "gemini/gemini-3.5-flash-lite",
+      "human_pass": true,
+      "judge": {
+        "correct": true,
+        "correctness_reason": "Jibu linatoa thamani ya mwaka 2002 (59.70567%) na 2022 (74.45085%), hivyo linaonyesha mabadiliko yaliyoombwa; pia linatoa data za miaka ya kati kwa usahihi kulingana na rejeleo.",
+        "grounding": "supported",
+        "grounding_reason": "Ushahidi wa data uliotolewa unaunga mkono kila thamani na mwaka uliotajwa, pamoja na mfululizo wa SE_TOT_CPLR nchini Tanzania katika vitengo vya asilimia."
+      }
+    }
+  ]
+}
